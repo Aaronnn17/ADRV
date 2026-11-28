@@ -201,7 +201,7 @@
             "homeTeam": "Real Betis Balompié",
             "awayTeam": "Rayo Vallecano de Madrid",
             "homeScore": 0,
-            "awayScore": 0,
+            "awayScore": 1,
             "status": "UPCOMING",
             "statusApi": "IN_PLAY",
             "dateText": "2026-11-28T13:00:00Z",
