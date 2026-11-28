@@ -38,14 +38,14 @@
             "teamName": "Real Madrid CF",
             "shortName": "Real Madrid",
             "crest": "https://crests.football-data.org/86.png",
-            "playedGames": 13,
+            "playedGames": 14,
             "won": 11,
             "draw": 0,
-            "lost": 2,
+            "lost": 3,
             "points": 33,
-            "goalsFor": 33,
-            "goalsAgainst": 11,
-            "goalDifference": 22
+            "goalsFor": 34,
+            "goalsAgainst": 13,
+            "goalDifference": 21
         },
         {
             "position": 4,
@@ -105,6 +105,20 @@
         },
         {
             "position": 8,
+            "teamName": "Deportivo Alavés",
+            "shortName": "Alavés",
+            "crest": "https://crests.football-data.org/263.png",
+            "playedGames": 14,
+            "won": 5,
+            "draw": 4,
+            "lost": 5,
+            "points": 19,
+            "goalsFor": 20,
+            "goalsAgainst": 19,
+            "goalDifference": 1
+        },
+        {
+            "position": 9,
             "teamName": "Sevilla FC",
             "shortName": "Sevilla FC",
             "crest": "https://crests.football-data.org/559.png",
@@ -116,20 +130,6 @@
             "goalsFor": 18,
             "goalsAgainst": 20,
             "goalDifference": -2
-        },
-        {
-            "position": 9,
-            "teamName": "Deportivo Alavés",
-            "shortName": "Alavés",
-            "crest": "https://crests.football-data.org/263.png",
-            "playedGames": 13,
-            "won": 4,
-            "draw": 4,
-            "lost": 5,
-            "points": 16,
-            "goalsFor": 18,
-            "goalsAgainst": 18,
-            "goalDifference": 0
         },
         {
             "position": 10,
