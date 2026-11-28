@@ -21,6 +21,20 @@
         },
         {
             "position": 2,
+            "teamName": "Club Atlético de Madrid",
+            "shortName": "Atleti",
+            "crest": "https://crests.football-data.org/78.png",
+            "playedGames": 14,
+            "won": 11,
+            "draw": 1,
+            "lost": 2,
+            "points": 34,
+            "goalsFor": 29,
+            "goalsAgainst": 12,
+            "goalDifference": 17
+        },
+        {
+            "position": 3,
             "teamName": "Real Madrid CF",
             "shortName": "Real Madrid",
             "crest": "https://crests.football-data.org/86.png",
@@ -32,20 +46,6 @@
             "goalsFor": 33,
             "goalsAgainst": 11,
             "goalDifference": 22
-        },
-        {
-            "position": 3,
-            "teamName": "Club Atlético de Madrid",
-            "shortName": "Atleti",
-            "crest": "https://crests.football-data.org/78.png",
-            "playedGames": 13,
-            "won": 10,
-            "draw": 1,
-            "lost": 2,
-            "points": 31,
-            "goalsFor": 26,
-            "goalsAgainst": 10,
-            "goalDifference": 16
         },
         {
             "position": 4,
@@ -262,14 +262,14 @@
             "teamName": "Elche CF",
             "shortName": "Elche",
             "crest": "https://crests.football-data.org/285.png",
-            "playedGames": 13,
+            "playedGames": 14,
             "won": 2,
             "draw": 5,
-            "lost": 6,
+            "lost": 7,
             "points": 11,
-            "goalsFor": 15,
-            "goalsAgainst": 21,
-            "goalDifference": -6
+            "goalsFor": 17,
+            "goalsAgainst": 24,
+            "goalDifference": -7
         },
         {
             "position": 20,
