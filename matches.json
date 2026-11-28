@@ -203,7 +203,7 @@
             "homeScore": 0,
             "awayScore": 0,
             "status": "UPCOMING",
-            "statusApi": "IN_PLAY",
+            "statusApi": "PAUSED",
             "dateText": "2026-11-28T13:00:00Z",
             "competition": "Primera Division",
             "round": "Jornada 14",
