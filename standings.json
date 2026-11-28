@@ -91,6 +91,20 @@
         },
         {
             "position": 7,
+            "teamName": "Athletic Club",
+            "shortName": "Athletic",
+            "crest": "https://crests.football-data.org/77.png",
+            "playedGames": 13,
+            "won": 5,
+            "draw": 4,
+            "lost": 4,
+            "points": 19,
+            "goalsFor": 19,
+            "goalsAgainst": 15,
+            "goalDifference": 4
+        },
+        {
+            "position": 8,
             "teamName": "Sevilla FC",
             "shortName": "Sevilla FC",
             "crest": "https://crests.football-data.org/559.png",
@@ -102,20 +116,6 @@
             "goalsFor": 18,
             "goalsAgainst": 20,
             "goalDifference": -2
-        },
-        {
-            "position": 8,
-            "teamName": "Athletic Club",
-            "shortName": "Athletic",
-            "crest": "https://crests.football-data.org/77.png",
-            "playedGames": 12,
-            "won": 4,
-            "draw": 4,
-            "lost": 4,
-            "points": 16,
-            "goalsFor": 15,
-            "goalsAgainst": 12,
-            "goalDifference": 3
         },
         {
             "position": 9,
@@ -276,14 +276,14 @@
             "teamName": "Málaga CF",
             "shortName": "Málaga",
             "crest": "https://crests.football-data.org/84.png",
-            "playedGames": 13,
+            "playedGames": 14,
             "won": 0,
             "draw": 5,
-            "lost": 8,
+            "lost": 9,
             "points": 5,
-            "goalsFor": 9,
-            "goalsAgainst": 24,
-            "goalDifference": -15
+            "goalsFor": 12,
+            "goalsAgainst": 28,
+            "goalDifference": -16
         }
     ]
 }
