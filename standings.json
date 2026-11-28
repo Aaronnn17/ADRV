@@ -52,14 +52,14 @@
             "teamName": "Real Betis Balompié",
             "shortName": "Real Betis",
             "crest": "https://crests.football-data.org/90.png",
-            "playedGames": 13,
+            "playedGames": 14,
             "won": 8,
             "draw": 3,
-            "lost": 2,
+            "lost": 3,
             "points": 27,
             "goalsFor": 21,
-            "goalsAgainst": 16,
-            "goalDifference": 5
+            "goalsAgainst": 17,
+            "goalDifference": 4
         },
         {
             "position": 5,
@@ -175,6 +175,20 @@
         },
         {
             "position": 13,
+            "teamName": "Rayo Vallecano de Madrid",
+            "shortName": "Rayo Vallecano",
+            "crest": "https://crests.football-data.org/87.png",
+            "playedGames": 13,
+            "won": 4,
+            "draw": 3,
+            "lost": 6,
+            "points": 15,
+            "goalsFor": 16,
+            "goalsAgainst": 22,
+            "goalDifference": -6
+        },
+        {
+            "position": 14,
             "teamName": "CA Osasuna",
             "shortName": "Osasuna",
             "crest": "https://crests.football-data.org/79.png",
@@ -188,7 +202,7 @@
             "goalDifference": -10
         },
         {
-            "position": 14,
+            "position": 15,
             "teamName": "RC Celta de Vigo",
             "shortName": "Celta",
             "crest": "https://crests.football-data.org/558.png",
@@ -202,7 +216,7 @@
             "goalDifference": -1
         },
         {
-            "position": 15,
+            "position": 16,
             "teamName": "Levante UD",
             "shortName": "Levante",
             "crest": "https://crests.football-data.org/88.png",
@@ -213,20 +227,6 @@
             "points": 12,
             "goalsFor": 18,
             "goalsAgainst": 25,
-            "goalDifference": -7
-        },
-        {
-            "position": 16,
-            "teamName": "Rayo Vallecano de Madrid",
-            "shortName": "Rayo Vallecano",
-            "crest": "https://crests.football-data.org/87.png",
-            "playedGames": 12,
-            "won": 3,
-            "draw": 3,
-            "lost": 6,
-            "points": 12,
-            "goalsFor": 15,
-            "goalsAgainst": 22,
             "goalDifference": -7
         },
         {
