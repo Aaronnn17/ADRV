@@ -133,6 +133,20 @@
         },
         {
             "position": 10,
+            "teamName": "Villarreal CF",
+            "shortName": "Villarreal",
+            "crest": "https://crests.football-data.org/94.png",
+            "playedGames": 14,
+            "won": 5,
+            "draw": 3,
+            "lost": 6,
+            "points": 18,
+            "goalsFor": 21,
+            "goalsAgainst": 19,
+            "goalDifference": 2
+        },
+        {
+            "position": 11,
             "teamName": "CA Osasuna",
             "shortName": "Osasuna",
             "crest": "https://crests.football-data.org/79.png",
@@ -144,20 +158,6 @@
             "goalsFor": 14,
             "goalsAgainst": 24,
             "goalDifference": -10
-        },
-        {
-            "position": 11,
-            "teamName": "Villarreal CF",
-            "shortName": "Villarreal",
-            "crest": "https://crests.football-data.org/94.png",
-            "playedGames": 13,
-            "won": 4,
-            "draw": 3,
-            "lost": 6,
-            "points": 15,
-            "goalsFor": 19,
-            "goalsAgainst": 18,
-            "goalDifference": 1
         },
         {
             "position": 12,
@@ -206,14 +206,14 @@
             "teamName": "RC Celta de Vigo",
             "shortName": "Celta",
             "crest": "https://crests.football-data.org/558.png",
-            "playedGames": 13,
+            "playedGames": 14,
             "won": 2,
             "draw": 7,
-            "lost": 4,
+            "lost": 5,
             "points": 13,
-            "goalsFor": 11,
-            "goalsAgainst": 12,
-            "goalDifference": -1
+            "goalsFor": 12,
+            "goalsAgainst": 14,
+            "goalDifference": -2
         },
         {
             "position": 16,
