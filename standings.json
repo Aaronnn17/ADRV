@@ -10,14 +10,14 @@
             "teamName": "FC Barcelona",
             "shortName": "Barça",
             "crest": "https://crests.football-data.org/81.png",
-            "playedGames": 13,
-            "won": 12,
+            "playedGames": 14,
+            "won": 13,
             "draw": 0,
             "lost": 1,
-            "points": 36,
-            "goalsFor": 51,
-            "goalsAgainst": 15,
-            "goalDifference": 36
+            "points": 39,
+            "goalsFor": 56,
+            "goalsAgainst": 16,
+            "goalDifference": 40
         },
         {
             "position": 2,
@@ -178,14 +178,14 @@
             "teamName": "RC Deportivo La Coruña",
             "shortName": "Deportivo",
             "crest": "https://crests.football-data.org/560.png",
-            "playedGames": 13,
+            "playedGames": 14,
             "won": 3,
             "draw": 6,
-            "lost": 4,
+            "lost": 5,
             "points": 15,
-            "goalsFor": 16,
-            "goalsAgainst": 17,
-            "goalDifference": -1
+            "goalsFor": 17,
+            "goalsAgainst": 22,
+            "goalDifference": -5
         },
         {
             "position": 14,
