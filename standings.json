@@ -63,20 +63,34 @@
         },
         {
             "position": 5,
-            "teamName": "Real Sociedad de Fútbol",
-            "shortName": "Real Sociedad",
-            "crest": "https://crests.football-data.org/92.png",
-            "playedGames": 13,
-            "won": 7,
-            "draw": 1,
-            "lost": 5,
+            "teamName": "Sevilla FC",
+            "shortName": "Sevilla FC",
+            "crest": "https://crests.football-data.org/559.png",
+            "playedGames": 14,
+            "won": 6,
+            "draw": 4,
+            "lost": 4,
             "points": 22,
-            "goalsFor": 23,
-            "goalsAgainst": 23,
+            "goalsFor": 22,
+            "goalsAgainst": 22,
             "goalDifference": 0
         },
         {
             "position": 6,
+            "teamName": "Real Sociedad de Fútbol",
+            "shortName": "Real Sociedad",
+            "crest": "https://crests.football-data.org/92.png",
+            "playedGames": 14,
+            "won": 7,
+            "draw": 1,
+            "lost": 6,
+            "points": 22,
+            "goalsFor": 25,
+            "goalsAgainst": 27,
+            "goalDifference": -2
+        },
+        {
+            "position": 7,
             "teamName": "Real Racing Club de Santander",
             "shortName": "Santander",
             "crest": "https://crests.football-data.org/5335.png",
@@ -90,7 +104,7 @@
             "goalDifference": -10
         },
         {
-            "position": 7,
+            "position": 8,
             "teamName": "Athletic Club",
             "shortName": "Athletic",
             "crest": "https://crests.football-data.org/77.png",
@@ -104,7 +118,7 @@
             "goalDifference": 4
         },
         {
-            "position": 8,
+            "position": 9,
             "teamName": "Deportivo Alavés",
             "shortName": "Alavés",
             "crest": "https://crests.football-data.org/263.png",
@@ -116,20 +130,6 @@
             "goalsFor": 20,
             "goalsAgainst": 19,
             "goalDifference": 1
-        },
-        {
-            "position": 9,
-            "teamName": "Sevilla FC",
-            "shortName": "Sevilla FC",
-            "crest": "https://crests.football-data.org/559.png",
-            "playedGames": 13,
-            "won": 5,
-            "draw": 4,
-            "lost": 4,
-            "points": 19,
-            "goalsFor": 18,
-            "goalsAgainst": 20,
-            "goalDifference": -2
         },
         {
             "position": 10,
