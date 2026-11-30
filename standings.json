@@ -147,6 +147,20 @@
         },
         {
             "position": 11,
+            "teamName": "RCD Espanyol de Barcelona",
+            "shortName": "Espanyol",
+            "crest": "https://crests.football-data.org/80.png",
+            "playedGames": 14,
+            "won": 4,
+            "draw": 4,
+            "lost": 6,
+            "points": 16,
+            "goalsFor": 14,
+            "goalsAgainst": 14,
+            "goalDifference": 0
+        },
+        {
+            "position": 12,
             "teamName": "CA Osasuna",
             "shortName": "Osasuna",
             "crest": "https://crests.football-data.org/79.png",
@@ -158,20 +172,6 @@
             "goalsFor": 14,
             "goalsAgainst": 24,
             "goalDifference": -10
-        },
-        {
-            "position": 12,
-            "teamName": "RCD Espanyol de Barcelona",
-            "shortName": "Espanyol",
-            "crest": "https://crests.football-data.org/80.png",
-            "playedGames": 13,
-            "won": 4,
-            "draw": 3,
-            "lost": 6,
-            "points": 15,
-            "goalsFor": 14,
-            "goalsAgainst": 14,
-            "goalDifference": 0
         },
         {
             "position": 13,
@@ -231,6 +231,20 @@
         },
         {
             "position": 17,
+            "teamName": "Getafe CF",
+            "shortName": "Getafe",
+            "crest": "https://crests.football-data.org/82.png",
+            "playedGames": 14,
+            "won": 3,
+            "draw": 4,
+            "lost": 7,
+            "points": 13,
+            "goalsFor": 8,
+            "goalsAgainst": 21,
+            "goalDifference": -13
+        },
+        {
+            "position": 18,
             "teamName": "Levante UD",
             "shortName": "Levante",
             "crest": "https://crests.football-data.org/88.png",
@@ -242,20 +256,6 @@
             "goalsFor": 18,
             "goalsAgainst": 25,
             "goalDifference": -7
-        },
-        {
-            "position": 18,
-            "teamName": "Getafe CF",
-            "shortName": "Getafe",
-            "crest": "https://crests.football-data.org/82.png",
-            "playedGames": 13,
-            "won": 3,
-            "draw": 3,
-            "lost": 7,
-            "points": 12,
-            "goalsFor": 8,
-            "goalsAgainst": 21,
-            "goalDifference": -13
         },
         {
             "position": 19,
