@@ -1,5 +1,5 @@
 {
-    "actualizado_en": "2026-11-30T10:01:01.320974+01:00",
+    "actualizado_en": "2026-11-30T11:01:06.579135+01:00",
     "disponible": true,
     "partido": {
         "id": "match_564777",
@@ -36,9 +36,9 @@
     },
     "resumen_dia": {
         "temp_max": 12.1,
-        "temp_min": 3.5,
+        "temp_min": 2.9,
         "sensacion_max": 10.1,
-        "sensacion_min": 1.2,
+        "sensacion_min": 0.7,
         "prob_lluvia_max": 0,
         "precipitacion_total_mm": 0.0,
         "viento_max_kmh": 6.0,
