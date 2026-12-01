@@ -1,7 +1,21 @@
 {
-    "updatedAt": "2026-12-01T17:34:03.703948",
+    "updatedAt": "2026-12-01T18:00:47.259020",
     "totalNews": 60,
     "news": [
+        {
+            "id": "7adbb0bb-16aa-4294-9ed7-71f1c2a70ffe",
+            "title": "Información de las entradas para el Villarreal CF - Rayo Vallecano",
+            "link": "https://www.rayovallecano.es/noticias/informacion-de-las-entradas-para-el-villarreal-cf-rayo-vallecano-2026",
+            "published": "Tue, 01 Dec 2026 17:22:56 +0000",
+            "summary": "",
+            "content": "<p style=\"text-align: justify;\">El <strong>Rayo Vallecano</strong> informa que las entradas para el partido ante el <strong>Villarreal CF</strong>, del sábado 12 de diciembre en el <strong>Estadio de la Cerámica</strong>, se podrán adquirir<strong> </strong>en la taquilla central del Estadio de Vallecas<strong> </strong>el<strong> </strong>miércoles 2 de diciembre en horario de 11:00 a 19:00 horas.</p>\n<p style=\"text-align: justify;\">El precio de cada entrada será de<strong> 35 €. </strong>Deberá presentarse DNI y correo electónico en el momento de la compra.</p>",
+            "categories": [
+                "primer equipo",
+                "afición"
+            ],
+            "image": "https://statics-maker.llt-services.com/ray/images/2025/11/01/original/9cf67a8e-6821-4a8c-88e5-174a6c8c643e-800.jpg",
+            "fuente": "Oficial"
+        },
         {
             "id": "https://unionrayo.es/?p=404378",
             "title": "El Rayo busca prolongar su buena racha copera con Soto Grado: cuatro victorias en cuatro partidos",
@@ -619,19 +633,6 @@
                 "club"
             ],
             "image": "https://statics-maker.llt-services.com/ray/images/2023/06/09/optimized/3c0ea6c4-1260-4d16-9fc4-06053d190d83-404.jpg",
-            "fuente": "Oficial"
-        },
-        {
-            "id": "e5efff70-684c-419d-9eed-c02b9a57a0dd",
-            "title": "Información de las entradas para el Rayo Vallecano - Elche CF",
-            "link": "https://www.rayovallecano.es/noticias/informacion-de-las-entradas-para-el-rayo-vallecano-elche-cf-2026",
-            "published": "Thu, 22 Oct 2026 13:31:41 +0000",
-            "summary": "",
-            "content": "<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Información de las entradas para el Rayo Vallecano - Elche CF de la jornada 10 de LALIGA EA SPORTS del sábado 24 de octubre en el Estadio de Vallecas.</span></p>",
-            "categories": [
-                "afición"
-            ],
-            "image": "https://statics-maker.llt-services.com/ray/images/2025/08/29/original/d9d97791-8413-44ae-9474-a8fc7fee9392-110.jpg",
             "fuente": "Oficial"
         },
         {
