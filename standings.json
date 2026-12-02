@@ -10,14 +10,14 @@
             "teamName": "FC Barcelona",
             "shortName": "Barça",
             "crest": "https://crests.football-data.org/81.png",
-            "playedGames": 14,
-            "won": 13,
+            "playedGames": 15,
+            "won": 14,
             "draw": 0,
             "lost": 1,
-            "points": 39,
-            "goalsFor": 56,
-            "goalsAgainst": 16,
-            "goalDifference": 40
+            "points": 42,
+            "goalsFor": 58,
+            "goalsAgainst": 17,
+            "goalDifference": 41
         },
         {
             "position": 2,
@@ -38,14 +38,14 @@
             "teamName": "Club Atlético de Madrid",
             "shortName": "Atleti",
             "crest": "https://crests.football-data.org/78.png",
-            "playedGames": 14,
+            "playedGames": 15,
             "won": 11,
             "draw": 1,
-            "lost": 2,
+            "lost": 3,
             "points": 34,
-            "goalsFor": 29,
-            "goalsAgainst": 12,
-            "goalDifference": 17
+            "goalsFor": 30,
+            "goalsAgainst": 14,
+            "goalDifference": 16
         },
         {
             "position": 4,
