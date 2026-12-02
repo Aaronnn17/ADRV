@@ -1,7 +1,34 @@
 {
-    "updatedAt": "2026-12-02T02:30:48.449188",
+    "updatedAt": "2026-12-02T03:01:17.071004",
     "totalNews": 60,
     "news": [
+        {
+            "id": "2bb7d71b-d23f-4f66-90fb-239dba2e7da3",
+            "title": "Beñat San José: Muy fastidiados por la eliminación",
+            "link": "https://www.rayovallecano.es/noticias/benat-san-jose-muy-fastidiados-por-la-eliminacion",
+            "published": "Wed, 02 Dec 2026 02:34:33 +0000",
+            "summary": "",
+            "content": "<p style=\"text-align: justify;\">Valoraciones de Beñat San José en rueda de prensa tras la eliminación, en la tanda de penaltis, ante el CE Europa.</p>",
+            "categories": [
+                "primer equipo",
+                "Ruedas de prensa"
+            ],
+            "image": "https://statics-maker.llt-services.com/ray/images/2026/12/02/original/4f13d40f-3ecc-409c-a65e-d2ec184cee08-470.jpg",
+            "fuente": "Oficial"
+        },
+        {
+            "id": "79efb734-e9b2-4e3d-b0ad-65d623680692",
+            "title": "El CE Europa logra la clasificación en la tanda de penaltis",
+            "link": "https://www.rayovallecano.es/noticias/el-ce-europa-logra-la-clasificacion-en-la-tanda-de-penaltis",
+            "published": "Wed, 02 Dec 2026 02:21:48 +0000",
+            "summary": "Victoria del CE Europa en los penaltis ante el Rayo Vallecano en un partido que finalizó con 4-4 en el marcador.",
+            "content": "<p style=\"text-align: justify;\">El CE Europa se clasificó para la siguiente ronda de la Copa del Rey tras imponerse al Rayo Vallecano en la tanda de penaltis en un encuentro que finalizó con empate a cuatro en el marcador.</p>\n<p style=\"text-align: justify;\">El partido comenzó con más llegadas del Rayo. Alemão y Nteka serían los primeros en buscar la meta local con dos buenas ocasiones. En el minuto 20, Nteka firmaba el primero con la izquieda, tras un buen control con el pecho. Poco después Dani sería el protagonista con una gran parada en un remate de Zay. Ya en el minuto 32, Alemão subía el 0-2 con una vaselina ante la salida de García. Dos minutos más tarde, Teto recortaba distancias con un remate cruzado desde dentro del área. </p>\n<p style=\"text-align: justify;\">En los primeros minutos tras la reanudación, Cárdenas en una gran parada y Pelayo en un remate que se fue por poco, serían los protagonistas. En en minuto 56, Mujaid marcaba de cabeza el 1-3 a pase de Tsitaishvili. De nuevo el Europa recortaría distancias y lo haría solo tres minutos más tarde por mediación de Khalid.</p>\n<p style=\"text-align: justify;\">En la recta final el Europa conseguiría dos tantos más por mediación de Khalid para ponerse por delante en la eliminatoria (77' y 88').</p>\n<p style=\"text-align: justify;\">En el tiempo de descuento un córner sacado por Isi era rematado de cabeza por Kumbulla para firmar el 4-4 y mandar la eliminatoria a la prórroga.</p>\n<p style=\"text-align: justify;\">En el tiempo extra el colegiado anulaba un gol legal a Jorge de Frutos por un fuera de juego inexistente de Tsitaishvili.</p>\n<p style=\"text-align: justify;\">Tras la prórroga llegarían los penaltis en los que el Europa terminaría consiguiendo la clasificación (4-3).</p>\n<p> </p>\n<p> </p>\n<p> </p>",
+            "categories": [
+                "Crónica"
+            ],
+            "image": "https://statics-maker.llt-services.com/ray/images/2026/12/02/original/4a6a8f31-f1d5-4bf0-8967-e5abfce07cd0-233.jpg",
+            "fuente": "Oficial"
+        },
         {
             "id": "https://unionrayo.es/kumbulla-salva-al-rayo-en-el-descuento-y-evita-la-eliminacion-ante-el-ce-europa/",
             "title": "Kumbulla salva al Rayo en el descuento y evita la eliminación ante el CE Europa",
@@ -607,32 +634,6 @@
                 "club"
             ],
             "image": "https://statics-maker.llt-services.com/ray/images/2026/10/24/original/37208ec7-971a-4134-8e15-62f902a93c01-937.jpg",
-            "fuente": "Oficial"
-        },
-        {
-            "id": "55895178-d53f-4304-9f95-ecc201d50fe1",
-            "title": "Taquillas cerradas este sábado",
-            "link": "https://www.rayovallecano.es/noticias/taquillas-cerradas-este-sabado",
-            "published": "Fri, 23 Oct 2026 16:44:29 +0000",
-            "summary": "",
-            "content": "<p style=\"text-align: justify;\">El Rayo Vallecano informa que, por imposición policial, las taquillas del Estadio de Vallecas deberán permanecer cerradas mañana, día del partido ante el Elche CF.</p>\n<p style=\"text-align: justify;\">Para tratar de paliar las molestias que esta situación pueda ocasionar a nuestros aficionados, las taquillas ampliarán hoy su horario de apertura hasta las 23:59 horas.</p>",
-            "categories": [
-                "afición"
-            ],
-            "image": "https://statics-maker.llt-services.com/ray/images/2026/10/23/original/a8068ced-7745-4494-b494-162878e59fa8-214.jpg",
-            "fuente": "Oficial"
-        },
-        {
-            "id": "39184d58-893b-49b1-99a9-712bbcbbc959",
-            "title": "Comunicado oficial",
-            "link": "https://www.rayovallecano.es/noticias/comunicado-oficial-rayo-vallecano-de-madrid",
-            "published": "Fri, 23 Oct 2026 06:59:05 +0000",
-            "summary": "",
-            "content": "<p style=\"text-align: justify;\">Rayo Vallecano de Madrid lamenta profundamente el perjuicio que ha sufrido nuestra afición, y nuestro Club por el cierre total y absolutamente injustificado de nuestro estadio, que nos ha llevado a disputar tres partidos en el Estadio Municipal Ontime Butarque y se reserva las actuaciones que considere necesarias contra los culpables de dicha actuación.</p>\n<p style=\"text-align: justify;\">Tras una profunda reflexión, el Club entiende el dolor de nuestra afición por haber tenido que ver como su equipo jugaba de local en un estadio que no es el Estadio de Vallecas, su estadio. Lamentamos profunda y sinceramente el perjuicio que, por el cierre total y absolutamente injustificado que nos fue impuesto, ha sufrido la afición y el propio Club en los partidos que nos enfrentaron a Alavés, Real Racing Club de Santander y RCD Espanyol de Barcelona. Por todo ello, y pese a haber cumplido con las condiciones legales especificadas en el abono, el Club ha decidido compensar a los abonados que, por causas total y absolutamente ajenas a ellos no hicieron uso de su abono, con la devolución de la parte proporcional correspondiente a dichos encuentros. Esta compensación se producirá antes del 31 de diciembre de 2026. En los próximos días comunicaremos de qué forma se llevará a cabo.</p>\n<p style=\"text-align: justify;\">Esta actuación se produce en un marco de comprensión de la situación, escucha activa de la afición y como gesto de acercamiento entre las partes. Es la respuesta a la situación absolutamente injusta que se ha producido hacia nuestro club.</p>\n<p style=\"text-align: justify;\">Además, estamos en condiciones de anunciar que las equipaciones de la próxima temporada, 27/28 contarán con la franja como protagonista. </p>\n<p style=\"text-align: justify;\">Estas dos actuaciones suponen un paso adelante por parte del Club con la firme intención de lograr una normalidad que permita al equipo competir en las mejores condiciones posibles con el apoyo incondicional de su afición. Y que sirva también como semilla para que la plantilla, el Club y la afición persigan el mismo objetivo, que no puede ser otro que el éxito deportivo de nuestro equipo.</p>",
-            "categories": [
-                "club"
-            ],
-            "image": "https://statics-maker.llt-services.com/ray/images/2023/06/09/optimized/3c0ea6c4-1260-4d16-9fc4-06053d190d83-404.jpg",
             "fuente": "Oficial"
         },
         {
