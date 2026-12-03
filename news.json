@@ -1,7 +1,21 @@
 {
-    "updatedAt": "2026-12-03T07:00:49.886444",
+    "updatedAt": "2026-12-03T07:30:44.771514",
     "totalNews": 60,
     "news": [
+        {
+            "id": "d7915775-a6f8-475a-96e6-f6692571a13d",
+            "title": "Entradas para el Rayo Vallecano - Levante UD",
+            "link": "https://www.rayovallecano.es/noticias/entradas-para-el-rayo-vallecano-levante-ud-2026",
+            "published": "Thu, 03 Dec 2026 07:00:00 +0000",
+            "summary": "",
+            "content": "<p style=\"text-align: justify;\">Información de las entradas para el <strong>Rayo Vallecano - Levante UD</strong> de la jornada 15 de LALIGA EA SPORTS que se disputará el sábado 5 de diciembre en el Estadio de Vallecas.</p>",
+            "categories": [
+                "afición",
+                "entradas"
+            ],
+            "image": "https://statics-maker.llt-services.com/ray/images/2025/08/29/original/d9d97791-8413-44ae-9474-a8fc7fee9392-110.jpg",
+            "fuente": "Oficial"
+        },
         {
             "id": "https://unionrayo.es/la-comunidad-de-madrid-rechaza-la-peticion-del-rayo-para-apartar-a-mariano-de-paco-del-expediente-de-vallecas/",
             "title": "La Comunidad de Madrid rechaza la petición del Rayo para apartar a Mariano de Paco del expediente de Vallecas",
@@ -619,21 +633,6 @@
             "content": "<p style=\"text-align: justify;\">Valoraciones de Beñat San José tras el Rayo Vallecano 0 - Elche CF 3 de la jornada 10 de LALIGA EA SPORTS 2026-27.</p>",
             "categories": [],
             "image": "https://statics-maker.llt-services.com/ray/images/2026/10/24/original/eaedf852-586e-47cc-b6fc-43d4a5678867-47.jpg",
-            "fuente": "Oficial"
-        },
-        {
-            "id": "1d0626f3-48f7-4dc3-98b4-457080876f5b",
-            "title": "Rayo Vallecano 0 - Elche CF 3",
-            "link": "https://www.rayovallecano.es/noticias/rayo-vallecano-0-elche-cf-3",
-            "published": "Sat, 24 Oct 2026 18:29:47 +0000",
-            "summary": "",
-            "content": "<p style=\"text-align: justify;\">Derrota del Rayo Vallecano por 0-3 ante el Elche CF en la jornada 10 de LALIGA EA SPORTS disputada en Vallecas.</p>\n<p style=\"text-align: justify;\">El partido comenzó mejor para el Rayo, que salió decidido a buscar desde el inicio el primer gol de la tarde. Unai Lópéz y Sergio Camello serían los primeros en intentarlo, pero se encontrarían con la respuesta bajo palos de Dituro.</p>\n<p style=\"text-align: justify;\">Ya en el minuto 23, sería el Elche quien se adelantaría en el marcador gracias al gol de penalti de Redondo en el minuto 23. Unos minutos después, en el 35, Fer Niño hacía el segundo para los visitantes también desde los once metros. Antes del descanso, el Rayo no pudo aprovechar un nuevo penalti decretado por el colegiado, pero el disparo de Pathé Ciss se estrellaría en el larguero.</p>\n<p style=\"text-align: justify;\">La segunda mitad comenzó con el Rayo volcado para buscar acercarse en el marcador, pero sería el Elche el que ampliaría la ventaja en el minuto 67 gracias al gol de Germán Valera.</p>\n<p style=\"text-align: justify;\">Pese a lo abusltado del resultado el equipo de Beñat lo intentaría hasta el final, aunque sin contrar el premio del gol.</p>",
-            "categories": [
-                "primer equipo",
-                "Crónica",
-                "club"
-            ],
-            "image": "https://statics-maker.llt-services.com/ray/images/2026/10/24/original/37208ec7-971a-4134-8e15-62f902a93c01-937.jpg",
             "fuente": "Oficial"
         },
         {
