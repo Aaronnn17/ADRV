@@ -1,7 +1,21 @@
 {
-    "updatedAt": "2026-12-04T14:01:10.247521",
+    "updatedAt": "2026-12-04T14:30:51.402920",
     "totalNews": 60,
     "news": [
+        {
+            "id": "b2c92780-5365-4328-a553-a78443ada09b",
+            "title": "Beñat San José: Estamos muy enfocados en el partido contra el Levante",
+            "link": "https://www.rayovallecano.es/noticias/benat-san-jose-estamos-muy-enfocados-en-el-partido-contra-el-levante",
+            "published": "Fri, 04 Dec 2026 14:19:34 +0000",
+            "summary": "Rueda de prensa de Beñat San José en la previa del Rayo Vallecano - Levante UD.",
+            "content": "<p style=\"text-align: justify;\">Valoraciones de Beñat San José analizando en rueda de prensa el partido entre el Rayo Vallecano y el Levante UD de la jornada 15 de LALIGA EA SPORTS.</p>",
+            "categories": [
+                "primer equipo",
+                "Ruedas de prensa"
+            ],
+            "image": "https://statics-maker.llt-services.com/ray/images/2026/12/04/original/478a06d6-adee-4853-af51-f46be5c452e1-453.jpg",
+            "fuente": "Oficial"
+        },
         {
             "id": "https://unionrayo.es/?p=404511",
             "title": "Moisés Ichaso, nuevo entrenador del Rayo Femenino",
@@ -637,17 +651,6 @@
             ],
             "image": "",
             "fuente": "Matagigantes"
-        },
-        {
-            "id": "fbbad2f1-000f-429d-b1bb-43e86f1abc87",
-            "title": "Beñat San José: Hoy no nos ha salido nada y a ellos les ha salido todo",
-            "link": "https://www.rayovallecano.es/noticias/benat-san-jose-hoy-no-nos-ha-salido-nada-y-a-ellos-les-ha-salido-todo",
-            "published": "Sat, 24 Oct 2026 19:16:19 +0000",
-            "summary": "",
-            "content": "<p style=\"text-align: justify;\">Valoraciones de Beñat San José tras el Rayo Vallecano 0 - Elche CF 3 de la jornada 10 de LALIGA EA SPORTS 2026-27.</p>",
-            "categories": [],
-            "image": "https://statics-maker.llt-services.com/ray/images/2026/10/24/original/eaedf852-586e-47cc-b6fc-43d4a5678867-47.jpg",
-            "fuente": "Oficial"
         },
         {
             "id": "https://matagigantes.net/?p=43539",
