@@ -10,14 +10,14 @@
             "teamName": "FC Barcelona",
             "shortName": "Barça",
             "crest": "https://crests.football-data.org/81.png",
-            "playedGames": 15,
-            "won": 14,
+            "playedGames": 16,
+            "won": 15,
             "draw": 0,
             "lost": 1,
-            "points": 42,
-            "goalsFor": 58,
-            "goalsAgainst": 17,
-            "goalDifference": 41
+            "points": 45,
+            "goalsFor": 62,
+            "goalsAgainst": 18,
+            "goalDifference": 44
         },
         {
             "position": 2,
@@ -206,14 +206,14 @@
             "teamName": "RC Celta de Vigo",
             "shortName": "Celta",
             "crest": "https://crests.football-data.org/558.png",
-            "playedGames": 14,
+            "playedGames": 15,
             "won": 2,
             "draw": 7,
-            "lost": 5,
+            "lost": 6,
             "points": 13,
-            "goalsFor": 12,
-            "goalsAgainst": 14,
-            "goalDifference": -2
+            "goalsFor": 13,
+            "goalsAgainst": 18,
+            "goalDifference": -5
         },
         {
             "position": 16,
