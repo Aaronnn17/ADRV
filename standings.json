@@ -108,14 +108,14 @@
             "teamName": "Real Racing Club de Santander",
             "shortName": "Santander",
             "crest": "https://crests.football-data.org/5335.png",
-            "playedGames": 14,
+            "playedGames": 15,
             "won": 6,
             "draw": 2,
-            "lost": 6,
+            "lost": 7,
             "points": 20,
-            "goalsFor": 23,
-            "goalsAgainst": 33,
-            "goalDifference": -10
+            "goalsFor": 24,
+            "goalsAgainst": 35,
+            "goalDifference": -11
         },
         {
             "position": 9,
@@ -147,6 +147,20 @@
         },
         {
             "position": 11,
+            "teamName": "RC Deportivo La Coruña",
+            "shortName": "Deportivo",
+            "crest": "https://crests.football-data.org/560.png",
+            "playedGames": 15,
+            "won": 4,
+            "draw": 6,
+            "lost": 5,
+            "points": 18,
+            "goalsFor": 19,
+            "goalsAgainst": 23,
+            "goalDifference": -4
+        },
+        {
+            "position": 12,
             "teamName": "RCD Espanyol de Barcelona",
             "shortName": "Espanyol",
             "crest": "https://crests.football-data.org/80.png",
@@ -160,7 +174,7 @@
             "goalDifference": 0
         },
         {
-            "position": 12,
+            "position": 13,
             "teamName": "CA Osasuna",
             "shortName": "Osasuna",
             "crest": "https://crests.football-data.org/79.png",
@@ -172,20 +186,6 @@
             "goalsFor": 14,
             "goalsAgainst": 24,
             "goalDifference": -10
-        },
-        {
-            "position": 13,
-            "teamName": "RC Deportivo La Coruña",
-            "shortName": "Deportivo",
-            "crest": "https://crests.football-data.org/560.png",
-            "playedGames": 14,
-            "won": 3,
-            "draw": 6,
-            "lost": 5,
-            "points": 15,
-            "goalsFor": 17,
-            "goalsAgainst": 22,
-            "goalDifference": -5
         },
         {
             "position": 14,
