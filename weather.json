@@ -1,5 +1,5 @@
 {
-    "actualizado_en": "2026-12-05T06:31:19.603768+01:00",
+    "actualizado_en": "2026-12-05T06:46:15.854153+01:00",
     "disponible": true,
     "partido": {
         "id": "match_564777",
@@ -43,7 +43,7 @@
         "precipitacion_total_mm": 0.0,
         "viento_max_kmh": 4.4,
         "rachas_max_kmh": 10.4,
-        "uv_max": 2.4,
+        "uv_max": 2.5,
         "amanecer": "08:22",
         "atardecer": "17:48",
         "codigo_wmo": 45,
@@ -65,7 +65,7 @@
             "rachas_viento_kmh": 7.9,
             "direccion_viento_grados": 158,
             "direccion_viento": "S",
-            "indice_uv": 2.4,
+            "indice_uv": 2.5,
             "visibilidad_km": 1.3,
             "es_dia": true,
             "codigo_wmo": 1,
@@ -87,7 +87,7 @@
             "rachas_viento_kmh": 8.6,
             "direccion_viento_grados": 172,
             "direccion_viento": "S",
-            "indice_uv": 2.2,
+            "indice_uv": 2.1,
             "visibilidad_km": 2.2,
             "es_dia": true,
             "codigo_wmo": 1,
