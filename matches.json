@@ -219,7 +219,7 @@
             "homeScore": 1,
             "awayScore": 0,
             "status": "UPCOMING",
-            "statusApi": "PAUSED",
+            "statusApi": "IN_PLAY",
             "dateText": "2026-12-05T15:15:00Z",
             "competition": "Primera Division",
             "round": "Jornada 15",
