@@ -161,6 +161,20 @@
         },
         {
             "position": 12,
+            "teamName": "Rayo Vallecano de Madrid",
+            "shortName": "Rayo Vallecano",
+            "crest": "https://crests.football-data.org/87.png",
+            "playedGames": 14,
+            "won": 5,
+            "draw": 3,
+            "lost": 6,
+            "points": 18,
+            "goalsFor": 18,
+            "goalsAgainst": 23,
+            "goalDifference": -5
+        },
+        {
+            "position": 13,
             "teamName": "RCD Espanyol de Barcelona",
             "shortName": "Espanyol",
             "crest": "https://crests.football-data.org/80.png",
@@ -174,7 +188,7 @@
             "goalDifference": 0
         },
         {
-            "position": 13,
+            "position": 14,
             "teamName": "CA Osasuna",
             "shortName": "Osasuna",
             "crest": "https://crests.football-data.org/79.png",
@@ -186,20 +200,6 @@
             "goalsFor": 14,
             "goalsAgainst": 24,
             "goalDifference": -10
-        },
-        {
-            "position": 14,
-            "teamName": "Rayo Vallecano de Madrid",
-            "shortName": "Rayo Vallecano",
-            "crest": "https://crests.football-data.org/87.png",
-            "playedGames": 13,
-            "won": 4,
-            "draw": 3,
-            "lost": 6,
-            "points": 15,
-            "goalsFor": 16,
-            "goalsAgainst": 22,
-            "goalDifference": -6
         },
         {
             "position": 15,
@@ -248,14 +248,14 @@
             "teamName": "Levante UD",
             "shortName": "Levante",
             "crest": "https://crests.football-data.org/88.png",
-            "playedGames": 14,
+            "playedGames": 15,
             "won": 2,
             "draw": 6,
-            "lost": 6,
+            "lost": 7,
             "points": 12,
-            "goalsFor": 18,
-            "goalsAgainst": 25,
-            "goalDifference": -7
+            "goalsFor": 19,
+            "goalsAgainst": 27,
+            "goalDifference": -8
         },
         {
             "position": 19,
