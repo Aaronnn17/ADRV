@@ -1,7 +1,18 @@
 {
-    "updatedAt": "2026-12-05T23:30:51.829488",
+    "updatedAt": "2026-12-05T23:45:46.051051",
     "totalNews": 60,
     "news": [
+        {
+            "id": "dd27ed02-7636-4106-8810-8dfde21c9803",
+            "title": "Rayo Vallecano 2 - Levante UD 1",
+            "link": "https://www.rayovallecano.es/noticias/rayo-vallecano-2-levante-ud-1",
+            "published": "Sat, 05 Dec 2026 23:16:07 +0000",
+            "summary": "",
+            "content": "<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Victoria del Rayo vallecano ante el Levante UD en partido de la jornada 15 de LALIGA EA SPORTS disputado en Vallecas.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Importantísimo y merecido triunfo que se cimentó en una gran actuación de todo el equipo, que fue superior al conjunto granota. Con la niebla como invitada comenzó el choque en el que el equipo de Beñat buscaría mandar desde el comienzo.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Pedro Díaz y Unai López serían los primeros en rondar un gol que firmaría finalmente Jorge de Frutos en el minuto 24. Gran remate del 19 rayista para poner el 1-0 en el marcador.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Álvaro García pudo ampliar la cuenta goleadora, antes del descanso, pero el marcador no se volvería a mover hasta el segundo acto.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Tras una ocasión de Pedro Díaz, Álvaro García rubricaba con un gran remate con su pierna derecha el 2-0 en el minuto 56.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">El Rayo seguiría buscando ampliar la ventaja y tendría ocasiones muy claras para conseguirlo. Pedro Díaz, Pathé Ciss y Randy Nteka estuvieron muy cerca de poner el 3-0, pero sería Etta Eyong el que acortaría distancias en el minuto 78.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Una gran jugada de Fran Pérez finalizaría con un zurdazo a la escuadra de la meta defendida por Ryan sería la última ocasión destacada antes del pitido final.</span></p>\n<p> </p>",
+            "categories": [],
+            "image": "https://statics-maker.llt-services.com/ray/images/2026/12/05/original/ed47ab9d-eb20-4bf6-954e-9e5b48c5f96f-517.jpg",
+            "fuente": "Oficial"
+        },
         {
             "id": "78fe158c-c101-44a9-91fc-e714623aeddc",
             "title": "Beñat San José: Hemos hecho un partido extraordinario",
@@ -621,17 +632,6 @@
                 "Crónica"
             ],
             "image": "https://statics-maker.llt-services.com/ray/images/2026/10/28/original/171e1859-eda9-45aa-8a6a-40392c2dbe6e-191.jpg",
-            "fuente": "Oficial"
-        },
-        {
-            "id": "5d3c8d15-72cc-4eac-b7ca-d7c6f5ab7229",
-            "title": "Información de las entradas para el Real Sociedad - Rayo Vallecano",
-            "link": "https://www.rayovallecano.es/noticias/informacion-de-las-entradas-para-el-real-sociedad-rayo-vallecano-2026",
-            "published": "Tue, 27 Oct 2026 20:54:36 +0000",
-            "summary": "Estadio de Anoeta. Domingo 8 de noviembre a las 16:15 horas.",
-            "content": "<p style=\"text-align: justify;\">El <strong>Rayo Vallecano</strong> informa que las entradas para el partido ante la <strong>Real Sociedad</strong>, del domingo 8 de noviembre en el Estadio de Anoeta, se podrán adquirir<strong> </strong>en la taquilla central del Estadio de Vallecas<strong> </strong>el<strong> </strong>miércoles 28 de octubre en horario de 11:00 a 19:00 horas.</p>\n<p style=\"text-align: justify;\">El precio de cada entrada será de<strong> 40 €. </strong><span style=\"text-decoration: underline;\">La venta será exclusivamente para abonados del Rayo Vallecano de esta temporada</span> deberá presentarse DNI, el abono e indicar un correo electrónico en el momento de la compra.</p>",
-            "categories": [],
-            "image": "https://statics-maker.llt-services.com/ray/images/2025/10/06/original/0612e84a-6f57-4176-9112-1e8734ecc851-751.jpg",
             "fuente": "Oficial"
         },
         {
