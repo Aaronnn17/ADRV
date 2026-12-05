@@ -1,7 +1,21 @@
 {
-    "updatedAt": "2026-12-05T21:00:54.966132",
+    "updatedAt": "2026-12-05T21:15:40.528267",
     "totalNews": 60,
     "news": [
+        {
+            "id": "78fe158c-c101-44a9-91fc-e714623aeddc",
+            "title": "Beñat San José: Hemos hecho un partido extraordinario",
+            "link": "https://www.rayovallecano.es/noticias/benat-san-jose-hemos-hecho-un-partido-extraordinario",
+            "published": "Sat, 05 Dec 2026 20:29:56 +0000",
+            "summary": "Rayo Vallecano 2 - Levante UD 1",
+            "content": "<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Rueda de prensa de Beñat San José tras el Rayo Vallecano 2 - Levante UD 1 de la jornada 15 de LALIGA EA SPORTS.</span></p>",
+            "categories": [
+                "primer equipo",
+                "Ruedas de prensa"
+            ],
+            "image": "https://statics-maker.llt-services.com/ray/images/2026/12/05/original/fb9f6985-8bef-4919-9a69-81fcf4ada317-886.jpg",
+            "fuente": "Oficial"
+        },
         {
             "id": "https://unionrayo.es/?p=404541",
             "title": "Beñat San José destaca el «fútbol extraordinario» del Rayo ante la niebla y aplaude el respaldo de Vallecas",
@@ -618,19 +632,6 @@
             "content": "<p style=\"text-align: justify;\">El <strong>Rayo Vallecano</strong> informa que las entradas para el partido ante la <strong>Real Sociedad</strong>, del domingo 8 de noviembre en el Estadio de Anoeta, se podrán adquirir<strong> </strong>en la taquilla central del Estadio de Vallecas<strong> </strong>el<strong> </strong>miércoles 28 de octubre en horario de 11:00 a 19:00 horas.</p>\n<p style=\"text-align: justify;\">El precio de cada entrada será de<strong> 40 €. </strong><span style=\"text-decoration: underline;\">La venta será exclusivamente para abonados del Rayo Vallecano de esta temporada</span> deberá presentarse DNI, el abono e indicar un correo electrónico en el momento de la compra.</p>",
             "categories": [],
             "image": "https://statics-maker.llt-services.com/ray/images/2025/10/06/original/0612e84a-6f57-4176-9112-1e8734ecc851-751.jpg",
-            "fuente": "Oficial"
-        },
-        {
-            "id": "2a985b26-87ae-470f-a2bb-4bf206d21743",
-            "title": "Beñat San José: Afrontamos la Copa con muchísima ilusión",
-            "link": "https://www.rayovallecano.es/noticias/benat-san-jose-afrontamos-la-copa-con-muchisima-ilusion",
-            "published": "Mon, 26 Oct 2026 19:00:43 +0000",
-            "summary": "",
-            "content": "<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Valoraciones de Beñat San José en rueda de prensa analizando el Recreativo de Huelva - Rayo Vallecano de la primera eliminatoria de Copa del Rey.</span></p>",
-            "categories": [
-                "Ruedas de prensa"
-            ],
-            "image": "https://statics-maker.llt-services.com/ray/images/2026/10/26/original/3153bf73-3737-4852-9219-3d3477cbebcb-782.jpg",
             "fuente": "Oficial"
         },
         {
