@@ -82,6 +82,13 @@
         ],
         "visitante": [
             {
+                "fecha": "6/12/26",
+                "local": "ATH",
+                "resultado": "0 - 0",
+                "visitante": "RMA",
+                "estado": "E"
+            },
+            {
                 "fecha": "28/11/26",
                 "local": "MGA",
                 "resultado": "3 - 4",
@@ -107,13 +114,6 @@
                 "local": "ATH",
                 "resultado": "2 - 1",
                 "visitante": "RSO",
-                "estado": "V"
-            },
-            {
-                "fecha": "25/10/26",
-                "local": "ATH",
-                "resultado": "4 - 0",
-                "visitante": "GET",
                 "estado": "V"
             }
         ]
