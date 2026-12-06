@@ -24,13 +24,13 @@
             "teamName": "Real Madrid CF",
             "shortName": "Real Madrid",
             "crest": "https://crests.football-data.org/86.png",
-            "playedGames": 15,
+            "playedGames": 16,
             "won": 12,
-            "draw": 0,
+            "draw": 1,
             "lost": 3,
-            "points": 36,
-            "goalsFor": 38,
-            "goalsAgainst": 13,
+            "points": 37,
+            "goalsFor": 39,
+            "goalsAgainst": 14,
             "goalDifference": 25
         },
         {
@@ -105,6 +105,20 @@
         },
         {
             "position": 8,
+            "teamName": "Athletic Club",
+            "shortName": "Athletic",
+            "crest": "https://crests.football-data.org/77.png",
+            "playedGames": 14,
+            "won": 5,
+            "draw": 5,
+            "lost": 4,
+            "points": 20,
+            "goalsFor": 20,
+            "goalsAgainst": 16,
+            "goalDifference": 4
+        },
+        {
+            "position": 9,
             "teamName": "Deportivo Alavés",
             "shortName": "Alavés",
             "crest": "https://crests.football-data.org/263.png",
@@ -118,7 +132,7 @@
             "goalDifference": 1
         },
         {
-            "position": 9,
+            "position": 10,
             "teamName": "Real Racing Club de Santander",
             "shortName": "Santander",
             "crest": "https://crests.football-data.org/5335.png",
@@ -130,20 +144,6 @@
             "goalsFor": 24,
             "goalsAgainst": 35,
             "goalDifference": -11
-        },
-        {
-            "position": 10,
-            "teamName": "Athletic Club",
-            "shortName": "Athletic",
-            "crest": "https://crests.football-data.org/77.png",
-            "playedGames": 13,
-            "won": 5,
-            "draw": 4,
-            "lost": 4,
-            "points": 19,
-            "goalsFor": 19,
-            "goalsAgainst": 15,
-            "goalDifference": 4
         },
         {
             "position": 11,
