@@ -1,18 +1,7 @@
 {
-    "updatedAt": "2026-12-06T00:00:40.004895",
+    "updatedAt": "2026-12-06T00:16:12.471079",
     "totalNews": 60,
     "news": [
-        {
-            "id": "dd27ed02-7636-4106-8810-8dfde21c9803",
-            "title": "Rayo Vallecano 2 - Levante UD 1",
-            "link": "https://www.rayovallecano.es/noticias/rayo-vallecano-2-levante-ud-1",
-            "published": "Sat, 05 Dec 2026 23:16:07 +0000",
-            "summary": "",
-            "content": "<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Victoria del Rayo vallecano ante el Levante UD en partido de la jornada 15 de LALIGA EA SPORTS disputado en Vallecas.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Importantísimo y merecido triunfo que se cimentó en una gran actuación de todo el equipo, que fue superior al conjunto granota. Con la niebla como invitada comenzó el choque en el que el equipo de Beñat buscaría mandar desde el comienzo.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Pedro Díaz y Unai López serían los primeros en rondar un gol que firmaría finalmente Jorge de Frutos en el minuto 24. Gran remate del 19 rayista para poner el 1-0 en el marcador.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Álvaro García pudo ampliar la cuenta goleadora, antes del descanso, pero el marcador no se volvería a mover hasta el segundo acto.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Tras una ocasión de Pedro Díaz, Álvaro García rubricaba con un gran remate con su pierna derecha el 2-0 en el minuto 56.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">El Rayo seguiría buscando ampliar la ventaja y tendría ocasiones muy claras para conseguirlo. Pedro Díaz, Pathé Ciss y Randy Nteka estuvieron muy cerca de poner el 3-0, pero sería Etta Eyong el que acortaría distancias en el minuto 78.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Una gran jugada de Fran Pérez finalizaría con un zurdazo a la escuadra de la meta defendida por Ryan sería la última ocasión destacada antes del pitido final.</span></p>\n<p> </p>",
-            "categories": [],
-            "image": "https://statics-maker.llt-services.com/ray/images/2026/12/05/original/ed47ab9d-eb20-4bf6-954e-9e5b48c5f96f-517.jpg",
-            "fuente": "Oficial"
-        },
         {
             "id": "78fe158c-c101-44a9-91fc-e714623aeddc",
             "title": "Beñat San José: Hemos hecho un partido extraordinario",
@@ -25,6 +14,20 @@
                 "Ruedas de prensa"
             ],
             "image": "https://statics-maker.llt-services.com/ray/images/2026/12/05/original/fb9f6985-8bef-4919-9a69-81fcf4ada317-886.jpg",
+            "fuente": "Oficial"
+        },
+        {
+            "id": "dd27ed02-7636-4106-8810-8dfde21c9803",
+            "title": "Rayo Vallecano 2 - Levante UD 1",
+            "link": "https://www.rayovallecano.es/noticias/rayo-vallecano-2-levante-ud-1",
+            "published": "Sat, 05 Dec 2026 19:45:00 +0000",
+            "summary": "",
+            "content": "<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Victoria del Rayo vallecano ante el Levante UD en partido de la jornada 15 de LALIGA EA SPORTS disputado en Vallecas.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Importantísimo y merecido triunfo que se cimentó en una gran actuación de todo el equipo, que fue superior al conjunto granota. Con la niebla como invitada comenzó el choque en el que el equipo de Beñat buscaría mandar desde el comienzo.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Pedro Díaz y Unai López serían los primeros en rondar un gol que firmaría finalmente Jorge de Frutos en el minuto 24. Gran remate del 19 rayista para poner el 1-0 en el marcador.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Álvaro García pudo ampliar la cuenta goleadora, antes del descanso, pero el marcador no se volvería a mover hasta el segundo acto.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Tras una ocasión de Pedro Díaz, Álvaro García rubricaba con un gran remate con su pierna derecha el 2-0 en el minuto 56.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">El Rayo seguiría buscando ampliar la ventaja y tendría ocasiones muy claras para conseguirlo. Pedro Díaz, Pathé Ciss y Randy Nteka estuvieron muy cerca de poner el 3-0, pero sería Etta Eyong el que acortaría distancias en el minuto 78.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Una gran jugada de Fran Pérez finalizaría con un zurdazo a la escuadra de la meta defendida por Ryan sería la última ocasión destacada antes del pitido final.</span></p>\n<p> </p>",
+            "categories": [
+                "primer equipo",
+                "Crónica"
+            ],
+            "image": "https://statics-maker.llt-services.com/ray/images/2026/12/05/original/40f15ba6-dc67-45c6-8816-28d29bc1ffec-810.jpg",
             "fuente": "Oficial"
         },
         {
