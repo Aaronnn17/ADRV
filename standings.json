@@ -203,6 +203,20 @@
         },
         {
             "position": 15,
+            "teamName": "Valencia CF",
+            "shortName": "Valencia",
+            "crest": "https://crests.football-data.org/95.png",
+            "playedGames": 15,
+            "won": 4,
+            "draw": 4,
+            "lost": 7,
+            "points": 16,
+            "goalsFor": 13,
+            "goalsAgainst": 21,
+            "goalDifference": -8
+        },
+        {
+            "position": 16,
             "teamName": "RC Celta de Vigo",
             "shortName": "Celta",
             "crest": "https://crests.football-data.org/558.png",
@@ -216,32 +230,18 @@
             "goalDifference": -5
         },
         {
-            "position": 16,
-            "teamName": "Valencia CF",
-            "shortName": "Valencia",
-            "crest": "https://crests.football-data.org/95.png",
-            "playedGames": 14,
-            "won": 3,
-            "draw": 4,
-            "lost": 7,
-            "points": 13,
-            "goalsFor": 10,
-            "goalsAgainst": 21,
-            "goalDifference": -11
-        },
-        {
             "position": 17,
             "teamName": "Getafe CF",
             "shortName": "Getafe",
             "crest": "https://crests.football-data.org/82.png",
-            "playedGames": 14,
+            "playedGames": 15,
             "won": 3,
             "draw": 4,
-            "lost": 7,
+            "lost": 8,
             "points": 13,
             "goalsFor": 8,
-            "goalsAgainst": 21,
-            "goalDifference": -13
+            "goalsAgainst": 24,
+            "goalDifference": -16
         },
         {
             "position": 18,
