@@ -147,6 +147,20 @@
         },
         {
             "position": 11,
+            "teamName": "CA Osasuna",
+            "shortName": "Osasuna",
+            "crest": "https://crests.football-data.org/79.png",
+            "playedGames": 15,
+            "won": 5,
+            "draw": 4,
+            "lost": 6,
+            "points": 19,
+            "goalsFor": 16,
+            "goalsAgainst": 24,
+            "goalDifference": -8
+        },
+        {
+            "position": 12,
             "teamName": "RC Deportivo La Coruña",
             "shortName": "Deportivo",
             "crest": "https://crests.football-data.org/560.png",
@@ -160,7 +174,7 @@
             "goalDifference": -4
         },
         {
-            "position": 12,
+            "position": 13,
             "teamName": "Rayo Vallecano de Madrid",
             "shortName": "Rayo Vallecano",
             "crest": "https://crests.football-data.org/87.png",
@@ -174,7 +188,7 @@
             "goalDifference": -5
         },
         {
-            "position": 13,
+            "position": 14,
             "teamName": "RCD Espanyol de Barcelona",
             "shortName": "Espanyol",
             "crest": "https://crests.football-data.org/80.png",
@@ -186,20 +200,6 @@
             "goalsFor": 16,
             "goalsAgainst": 16,
             "goalDifference": 0
-        },
-        {
-            "position": 14,
-            "teamName": "CA Osasuna",
-            "shortName": "Osasuna",
-            "crest": "https://crests.football-data.org/79.png",
-            "playedGames": 14,
-            "won": 4,
-            "draw": 4,
-            "lost": 6,
-            "points": 16,
-            "goalsFor": 14,
-            "goalsAgainst": 24,
-            "goalDifference": -10
         },
         {
             "position": 15,
@@ -262,14 +262,14 @@
             "teamName": "Elche CF",
             "shortName": "Elche",
             "crest": "https://crests.football-data.org/285.png",
-            "playedGames": 14,
+            "playedGames": 15,
             "won": 2,
             "draw": 5,
-            "lost": 7,
+            "lost": 8,
             "points": 11,
             "goalsFor": 17,
-            "goalsAgainst": 24,
-            "goalDifference": -7
+            "goalsAgainst": 26,
+            "goalDifference": -9
         },
         {
             "position": 20,
