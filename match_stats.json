@@ -126,8 +126,8 @@
         },
         {
             "estadistica": "Goles",
-            "media_local": "1.1",
-            "local": "16",
+            "media_local": "1.2",
+            "local": "18",
             "visitante": "19",
             "media_visitante": "1.4"
         },
@@ -140,15 +140,15 @@
         },
         {
             "estadistica": "Disparos",
-            "media_local": "10.5",
-            "local": "147",
+            "media_local": "10.9",
+            "local": "164",
             "visitante": "155",
             "media_visitante": "11.1"
         },
         {
             "estadistica": "Disparos a puerta",
-            "media_local": "4.5",
-            "local": "63",
+            "media_local": "4.7",
+            "local": "70",
             "visitante": "58",
             "media_visitante": "4.1"
         },
@@ -159,8 +159,8 @@
         },
         {
             "estadistica": "Pases totales",
-            "media_local": "409.7",
-            "local": "5,736",
+            "media_local": "405.3",
+            "local": "6,079",
             "visitante": "6,506",
             "media_visitante": "464.7"
         },
@@ -171,28 +171,28 @@
         },
         {
             "estadistica": "Córners",
-            "media_local": "4.9",
-            "local": "69",
+            "media_local": "5.3",
+            "local": "79",
             "visitante": "79",
             "media_visitante": "5.6"
         },
         {
             "estadistica": "Faltas",
-            "media_local": "11",
-            "local": "154",
+            "media_local": "11.1",
+            "local": "167",
             "visitante": "167",
             "media_visitante": "11.9"
         },
         {
             "estadistica": "Fuera de juego",
             "media_local": "1.6",
-            "local": "23",
+            "local": "24",
             "visitante": "17",
             "media_visitante": "1.2"
         },
         {
             "estadistica": "Tarjetas amarillas",
-            "local": "30",
+            "local": "32",
             "visitante": "26"
         },
         {
