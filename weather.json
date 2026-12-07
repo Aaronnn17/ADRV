@@ -1,5 +1,5 @@
 {
-    "actualizado_en": "2026-12-07T13:01:15.442659+01:00",
+    "actualizado_en": "2026-12-07T13:31:18.806303+01:00",
     "disponible": true,
     "partido": {
         "id": "match_564698",
@@ -176,7 +176,7 @@
             "direccion_viento_grados": 355,
             "direccion_viento": "N",
             "indice_uv": 0.0,
-            "visibilidad_km": 47.6,
+            "visibilidad_km": 43.9,
             "es_dia": false,
             "codigo_wmo": 45,
             "descripcion": "Niebla",
