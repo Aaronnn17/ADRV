@@ -1,5 +1,5 @@
 {
-    "actualizado_en": "2026-12-07T19:31:14.488688+01:00",
+    "actualizado_en": "2026-12-07T20:02:21.111393+01:00",
     "disponible": true,
     "partido": {
         "id": "match_564698",
@@ -176,7 +176,7 @@
             "direccion_viento_grados": 350,
             "direccion_viento": "N",
             "indice_uv": 0.0,
-            "visibilidad_km": 43.9,
+            "visibilidad_km": 47.6,
             "es_dia": false,
             "codigo_wmo": 0,
             "descripcion": "Despejado",
