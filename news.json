@@ -1,7 +1,18 @@
 {
-    "updatedAt": "2026-12-07T14:30:44.397882",
+    "updatedAt": "2026-12-07T15:00:40.119311",
     "totalNews": 60,
     "news": [
+        {
+            "id": "ad49055b-cfb0-4d78-a1df-f581df0beca7",
+            "title": "Beñat San José: No contar con nuestra afición el miércoles nos entristece mucho",
+            "link": "https://www.rayovallecano.es/noticias/benat-san-jose-no-contar-con-nuestra-aficion-el-miercoles-nos-entristece-mucho",
+            "published": "Mon, 07 Dec 2026 14:30:52 +0000",
+            "summary": "",
+            "content": "<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Rueda de prensa de Beñat San José analizando el partido del próximo miércoles entre el Rayo Vallecano y el Athleic Club.</span></p>",
+            "categories": [],
+            "image": "https://statics-maker.llt-services.com/ray/images/2026/12/07/original/c1d66a65-407a-4f6d-84ec-03f79adb5298-103.jpg",
+            "fuente": "Oficial"
+        },
         {
             "id": "https://unionrayo.es/el-rayo-de-benat-encadena-su-primera-racha-de-victorias-en-laliga/",
             "title": "El Rayo de Beñat encadena su primera racha de victorias en LaLiga",
@@ -621,20 +632,6 @@
                 "afición"
             ],
             "image": "https://statics-maker.llt-services.com/ray/images/2025/08/29/original/d9d97791-8413-44ae-9474-a8fc7fee9392-110.jpg",
-            "fuente": "Oficial"
-        },
-        {
-            "id": "8257b905-cbb9-42dc-bdb0-39c5b7a4593a",
-            "title": "RC Recreativo de Huelva 2 - Rayo Vallecano 3",
-            "link": "https://www.rayovallecano.es/noticias/rc-recreativo-de-huelva-2-rayo-vallecano-3",
-            "published": "Wed, 28 Oct 2026 00:40:26 +0000",
-            "summary": "",
-            "content": "<p style=\"text-align: justify;\">Victoria del Rayo Vallecano por 2-3 ante el RC Recreativo de Huelva en la primera eliminatoria de Copa del Rey.</p>\n<p style=\"text-align: justify;\">Debut de <strong>Kumbulla</strong> e <strong>Iván Alonso </strong>en el once inicial del Rayo Vallecano en un intenso partido que se decidiría finalmente en la prórroga.</p>\n<p style=\"text-align: justify;\">Sería Kumbulla quien tendría la primera ocasión de gol en un remate cruzado que detuvo Padilla en una gran intervención. Unos minutos después <strong>Jozhua V.</strong> también probaría fortuna, pero el guardameta rival detenía en dos tiempos su disparo. En el minuto 23, el Recreativo de Huelva se adelantaba en el marcador gracias al gol de Ale Marín. Ya en los minutos finales, el conjunto onubense se quedaría con un jugador menos por la expulsión de Roan Riera, en una jugada en la que el colegiado decretó un penalti que materializó <strong>Alemão (1-1).</strong></p>\n<p style=\"text-align: justify;\">En la segunda mitad, Beñat introdujo varios cambios en el equipo. Ocasiones para <strong>Tsitaishvili,</strong> <strong>De Frutos,</strong> y de nuevo <strong>Tsitaishvili </strong>pudieron firmar el 1-2, pero faltó el acierto final.<strong> </strong><strong>Nteka</strong>, <strong>Camello</strong> y <strong>Alemão</strong> también tendrían en sus botas el gol del triunfo en una triple ocasión que el Recreativo defendió bajo palos con éxito para llevar la eliminatoria a la prórroga.</p>\n<p style=\"text-align: justify;\">En la primera mitad, <strong>Álvaro</strong> sería decisivo. Primero, asistiendo a <strong>Alemão</strong> en el 96' para poner el 1-2 en el marcador. Solo tres minutos después, la asistencia del sevillano sería para que <strong>Jorge de Frutos</strong> hiciera el tercero de la noche.</p>\n<p style=\"text-align: justify;\">En los últimos minutos, Lejeune sería expulsado y el Recreativo conseguía el 2-3 definitivo desde el punto de penalti. Resultado final que supone el pase a la siguiente ronda de Copa del Rey para el Rayo Vallecano.</p>",
-            "categories": [
-                "primer equipo",
-                "Crónica"
-            ],
-            "image": "https://statics-maker.llt-services.com/ray/images/2026/10/28/original/171e1859-eda9-45aa-8a6a-40392c2dbe6e-191.jpg",
             "fuente": "Oficial"
         },
         {
