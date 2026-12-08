@@ -1,5 +1,5 @@
 {
-    "actualizado_en": "2026-12-08T07:01:09.121018+01:00",
+    "actualizado_en": "2026-12-08T07:31:11.470619+01:00",
     "disponible": true,
     "partido": {
         "id": "match_564698",
@@ -38,7 +38,7 @@
         "temp_max": 10.1,
         "temp_min": -0.7,
         "sensacion_max": 7.9,
-        "sensacion_min": -3.2,
+        "sensacion_min": -3.3,
         "prob_lluvia_max": 0,
         "precipitacion_total_mm": 0.0,
         "viento_max_kmh": 4.0,
