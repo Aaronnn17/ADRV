@@ -4,6 +4,17 @@ Todas las actualizaciones, características, mejoras y correcciones notables de 
 
 ---
 
+## [0.5.0] - 2026-12-10
+
+### 🚀 Nuevas Funcionalidades y Mejoras Principales
+
+* **Actualización desde la Propia App:**
+  * Nueva opción integrada en la aplicación para comprobar y descargar actualizaciones directamente sin tener que buscarlas manualmente.
+* **Abono Digital Validado en Estadio:**
+  * Confirmado el funcionamiento real del pase digital y su código de barras en los tornos del estadio tras probarlo en partido oficial (Rayo - Levante), manteniendo la detección de formato, nitidez sin difuminado y modo a pantalla completa con brillo alto.
+
+---
+
 ## [0.4.0] - 2026-11-23
 
 ### 🚀 Nuevas Funcionalidades y Mejoras Principales
