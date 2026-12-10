@@ -1,7 +1,34 @@
 {
-    "updatedAt": "2026-12-10T00:01:29.725679",
+    "updatedAt": "2026-12-10T00:30:50.767640",
     "totalNews": 60,
     "news": [
+        {
+            "id": "ce110095-e803-4d84-90b3-74aee29c85af",
+            "title": "Beñat San José: Tenemos que ser muy autocríticos y analizar las cosas que hemos hecho bien",
+            "link": "https://www.rayovallecano.es/noticias/benat-san-jose-tenemos-que-ser-muy-autocriticos-y-analizar-las-cosas-que-hemos-hecho-bien",
+            "published": "Thu, 10 Dec 2026 00:16:21 +0000",
+            "summary": "",
+            "content": "<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Valoraciones de Beñat San José en rueda de prensa tras el Rayo Vallecano 0 - Athletic Club 5.</span></p>",
+            "categories": [
+                "Ruedas de prensa"
+            ],
+            "image": "https://statics-maker.llt-services.com/ray/images/2026/12/10/original/65e91706-c8e7-4541-b816-5aa86fa3376e-796.jpg",
+            "fuente": "Oficial"
+        },
+        {
+            "id": "c1a49b74-c16b-45d6-b756-4069781d5f68",
+            "title": "Rayo Vallecano 0 - Athletic Club 5",
+            "link": "https://www.rayovallecano.es/noticias/rayo-vallecano-0-athletic-club-5",
+            "published": "Thu, 10 Dec 2026 00:01:38 +0000",
+            "summary": "",
+            "content": "<p style=\"text-align: justify;\">El Athletic Club se impuso por 0-5 al Rayo Vallecano en partido aplazado de la jornada 8 disputado a puerta cerrada en el Estadio de Vallecas.</p>\n<p style=\"text-align: justify;\">El partido se reanudó en el minuto 24 y tendría un arranque intenso con ambos conjuntos buscando el gol. En el minuto 36 Gerenabarrena adelantaba al Athletic tras las primeras llegadas del Rayo.</p>\n<p style=\"text-align: justify;\">Isi estaría muy cerca del empate poco antes de que el Athletic golpeara de nuevo, en esta ocasión con un gol de O.Sancet ya en el descuento del primer tiempo.</p>\n<p style=\"text-align: justify;\">Poco antes del descanso, un remate de Andrei se marcharía muy cerca del larguero.</p>\n<p style=\"text-align: justify;\">Tras la reanudación el equipo de Beñat San José seguiría buscando sus opciones para meterse en el partido. De Frutos y Camello serían los primeros en intentarlo, pero la efectividad volvería a ser rojiblanca con el 0-3 de Ruiz de Galarreta (min.64).</p>\n<p style=\"text-align: justify;\">En el tramo final, Laporte (min.72) y Berenguer (min.90) cerrarían el encuentro con dos tantos más.</p>",
+            "categories": [
+                "primer equipo",
+                "Crónica"
+            ],
+            "image": "https://statics-maker.llt-services.com/ray/images/2026/12/09/original/5183b3ab-4ee7-4d66-a844-8481cefa4593-999.jpg",
+            "fuente": "Oficial"
+        },
         {
             "id": "https://unionrayo.es/?p=404627",
             "title": "Irene Ferreras, nueva entrenadora del Cruz Azul",
@@ -641,32 +668,6 @@
             ],
             "image": "https://bukaneros.org/wp-content/uploads/2026/10/1-18.jpg",
             "fuente": "Bukaneros"
-        },
-        {
-            "id": "521a7b97-03a8-4b9a-b2cc-0882cfd15047",
-            "title": "Beñat San José: Ante el Celta necesitamos nuestra mejor versión",
-            "link": "https://www.rayovallecano.es/noticias/benat-san-jose-ante-el-celta-necesitamos-nuestra-mejor-version",
-            "published": "Thu, 29 Oct 2026 14:35:06 +0000",
-            "summary": "",
-            "content": "<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Valoraciones de Beñat San José analizando el partido del próximo sábado ante el RC Celta correspondiente a la jornada 11 correspondiente a LALIGA EA SPORTS.</span></p>",
-            "categories": [
-                "Ruedas de prensa"
-            ],
-            "image": "https://statics-maker.llt-services.com/ray/images/2026/10/29/original/08d0df3d-8d4e-4ca1-b341-d03e6d2d7985-504.jpg",
-            "fuente": "Oficial"
-        },
-        {
-            "id": "d9fcf6d0-d3dd-4a89-a448-de511cafc1ab",
-            "title": "Entradas para el Rayo Vallecano - RC Celta",
-            "link": "https://www.rayovallecano.es/noticias/entradas-para-el-rayo-vallecano-rc-celta-2026",
-            "published": "Thu, 29 Oct 2026 07:02:20 +0000",
-            "summary": "Sábado 31 de octubre a las 16:15 horas",
-            "content": "<p style=\"text-align: justify;\">Información de las entradas para el <strong>Rayo Vallecano</strong> - <strong>RC Celta</strong> de la jornada 11 de LALIGA EA SPORTS que se disputará e sábado 31 de octubre en el Estadio de Vallecas.</p>",
-            "categories": [
-                "afición"
-            ],
-            "image": "https://statics-maker.llt-services.com/ray/images/2025/08/29/original/d9d97791-8413-44ae-9474-a8fc7fee9392-110.jpg",
-            "fuente": "Oficial"
         },
         {
             "id": "https://matagigantes.net/?p=43543",
