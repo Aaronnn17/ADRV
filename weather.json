@@ -1,5 +1,5 @@
 {
-    "actualizado_en": "2026-12-10T06:31:30.200961+01:00",
+    "actualizado_en": "2026-12-10T07:01:22.719970+01:00",
     "disponible": true,
     "partido": {
         "id": "match_564784",
@@ -43,7 +43,7 @@
         "precipitacion_total_mm": 0.0,
         "viento_max_kmh": 9.7,
         "rachas_max_kmh": 20.2,
-        "uv_max": 2.6,
+        "uv_max": 2.5,
         "amanecer": "08:12",
         "atardecer": "17:35",
         "codigo_wmo": 3,
