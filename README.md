@@ -67,10 +67,10 @@
 * [x] **Notificaciones Push:** Avisos en tiempo real para alineaciones, goles y pitido inicial. **(v0.3)**
 * [x] **Historial de enfrentamientos directos:** Estadísticas contra el próximo rival de la jornada. **(v0.3)**
 * [x] **Addon de pronóstico de tiempo:** Poder ver de forma visual el pronóstico del tiempo para los partidos cercanos. **(v0.4)**
+* [x] **Opción de actualizar desde la propia app:** Poder actualizar desde la propia app siempre a la última versión disponible. **(v0.5)**
 * [ ] **Widgets para la pantalla de inicio:** Widgets rápidos de Android para ver el próximo partido del Rayo de un vistazo.
 * [ ] **Traducción a más idiomas:** Soporte para inglés y otros idiomas para peñas rayistas de fuera de Madrid.
 * [ ] **Estadísticas ampliadas de cada jugador:** Desplegable de cada jugador con datos y estadísticas personales.
-* [ ] **Opción de actualizar desde la propia app:** Poder actualizar desde la propia app siempre a la última versión disponible.
 
 ---
 
