@@ -1,6 +1,7 @@
 package com.example.adrv.ui.components
 
 import android.content.Context
+import android.widget.Toast
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.animateContentSize
@@ -38,21 +39,25 @@ import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.DarkMode
 import androidx.compose.material.icons.filled.Newspaper
 import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material.icons.filled.SystemUpdate
 import androidx.compose.material.icons.filled.WbSunny
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -64,7 +69,11 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.adrv.BuildConfig
+import com.example.adrv.data.AppUpdateInfo
+import com.example.adrv.data.AppUpdateManager
 import com.example.adrv.ui.theme.RayoRed
+import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -74,12 +83,16 @@ fun SettingsBottomSheet(
     onDismiss: () -> Unit
 ) {
     val context = LocalContext.current
+    val scope = rememberCoroutineScope()
     val prefs = remember { context.getSharedPreferences("adrv_prefs", Context.MODE_PRIVATE) }
 
     var notificationsEnabled by remember { mutableStateOf(prefs.getBoolean("notifications_enabled", true)) }
     var notifyMatches by remember { mutableStateOf(prefs.getBoolean("notify_matches", true)) }
     var notifyNews by remember { mutableStateOf(prefs.getBoolean("notify_news", true)) }
     var allowedSources by remember { mutableStateOf(prefs.getStringSet("notify_sources", emptySet()) ?: emptySet()) }
+
+    var isCheckingUpdate by remember { mutableStateOf(false) }
+    var updateInfoToDisplay by remember { mutableStateOf<AppUpdateInfo?>(null) }
 
     val availableSources = listOf("Unión Rayo", "Oficial", "Matagigantes", "Bukaneros")
 
@@ -152,7 +165,7 @@ fun SettingsBottomSheet(
                 }
             }
 
-            // --- TARJETA 1: APARIENCIA (MODO OSCURO CON SOL/LUNA ANIMADO) ---
+            // --- TARJETA 1: APARIENCIA ---
             SettingsSectionCard {
                 val iconRotation by animateFloatAsState(
                     targetValue = if (isDarkTheme) 0f else 180f,
@@ -217,7 +230,7 @@ fun SettingsBottomSheet(
                 }
             }
 
-            // --- TARJETA 2: NOTIFICACIONES CON CAMPANA VIVA Y CHIPS JELLY ---
+            // --- TARJETA 2: NOTIFICACIONES ---
             SettingsSectionCard {
                 Column(
                     modifier = Modifier
@@ -229,7 +242,6 @@ fun SettingsBottomSheet(
                             )
                         )
                 ) {
-                    // Cabecera de notificaciones
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
@@ -286,7 +298,6 @@ fun SettingsBottomSheet(
                         )
                     }
 
-                    // Subopciones animadas
                     AnimatedVisibility(
                         visible = notificationsEnabled,
                         enter = fadeIn(tween(200)) + expandVertically(),
@@ -300,7 +311,6 @@ fun SettingsBottomSheet(
                         ) {
                             HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.25f))
 
-                            // Opción: Partidos y horarios
                             SettingsOptionRow(
                                 icon = Icons.Default.CalendarMonth,
                                 title = "Horarios y partidos",
@@ -312,7 +322,6 @@ fun SettingsBottomSheet(
                                 }
                             )
 
-                            // Opción: Nuevas noticias
                             SettingsOptionRow(
                                 icon = Icons.Default.Newspaper,
                                 title = "Nuevas noticias",
@@ -324,7 +333,6 @@ fun SettingsBottomSheet(
                                 }
                             )
 
-                            // Selector de fuentes con chips Jelly (2x2 simétrico)
                             AnimatedVisibility(
                                 visible = notifyNews,
                                 enter = fadeIn() + expandVertically(),
@@ -393,7 +401,98 @@ fun SettingsBottomSheet(
                     }
                 }
             }
+
+            // --- TARJETA 3: ACTUALIZACIÓN DE LA APP ---
+            SettingsSectionCard {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .bounceClick {
+                            if (!isCheckingUpdate) {
+                                scope.launch {
+                                    isCheckingUpdate = true
+                                    val update = AppUpdateManager.checkForUpdates()
+                                    isCheckingUpdate = false
+                                    if (update.isUpdateAvailable) {
+                                        updateInfoToDisplay = update
+                                    } else {
+                                        Toast.makeText(
+                                            context,
+                                            "¡Estás en la última versión de ADRV (v${BuildConfig.VERSION_NAME})!",
+                                            Toast.LENGTH_SHORT
+                                        ).show()
+                                    }
+                                }
+                            }
+                        }
+                        .padding(horizontal = 16.dp, vertical = 14.dp),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        modifier = Modifier.weight(1f)
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .size(38.dp)
+                                .clip(RoundedCornerShape(12.dp))
+                                .background(RayoRed.copy(alpha = 0.15f)),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            if (isCheckingUpdate) {
+                                CircularProgressIndicator(
+                                    modifier = Modifier.size(18.dp),
+                                    color = RayoRed,
+                                    strokeWidth = 2.dp
+                                )
+                            } else {
+                                Icon(
+                                    imageVector = Icons.Default.SystemUpdate,
+                                    contentDescription = null,
+                                    tint = RayoRed,
+                                    modifier = Modifier.size(20.dp)
+                                )
+                            }
+                        }
+                        Spacer(modifier = Modifier.width(12.dp))
+                        Column {
+                            Text(
+                                text = "Buscar actualizaciones",
+                                fontWeight = FontWeight.Bold,
+                                fontSize = 15.sp,
+                                color = MaterialTheme.colorScheme.onSurface
+                            )
+                            Text(
+                                text = "Versión instalada: v${BuildConfig.VERSION_NAME}",
+                                fontSize = 12.sp,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
+                    }
+
+                    Surface(
+                        color = RayoRed.copy(alpha = 0.15f),
+                        shape = RoundedCornerShape(50.dp)
+                    ) {
+                        Text(
+                            text = if (isCheckingUpdate) "Buscando..." else "Comprobar",
+                            modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
+                            fontSize = 11.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = RayoRed
+                        )
+                    }
+                }
+            }
         }
+    }
+
+    updateInfoToDisplay?.let { info ->
+        AppUpdateDialog(
+            updateInfo = info,
+            onDismiss = { updateInfoToDisplay = null }
+        )
     }
 }
 
@@ -485,7 +584,6 @@ private fun SettingsOptionRow(
     }
 }
 
-// INTERRUPTOR ELÁSTICO ESTILO "STRETCH TOGGLE"
 @Composable
 private fun ElasticToggleSwitch(
     checked: Boolean,
