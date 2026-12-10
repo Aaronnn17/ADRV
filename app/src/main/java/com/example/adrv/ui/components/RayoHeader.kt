@@ -37,6 +37,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.adrv.R
+import com.example.adrv.data.PremiumManager
+import androidx.compose.ui.platform.LocalContext
 import kotlinx.coroutines.launch
 
 @Composable
@@ -45,6 +47,10 @@ fun RayoHeader(
     onSettingsClick: () -> Unit = {},
     unreadCount: Int = 0
 ) {
+    val context = LocalContext.current
+    val premiumManager = remember { PremiumManager.getInstance(context) }
+    val isPremium = premiumManager.isPremium()
+
     val scope = rememberCoroutineScope()
     val settingsRotation = remember { Animatable(0f) }
     val bellRotation = remember { Animatable(0f) }
@@ -117,6 +123,11 @@ fun RayoHeader(
                 style = MaterialTheme.typography.labelSmall,
                 color = MaterialTheme.colorScheme.primary
             )
+
+            if (isPremium) {
+                Spacer(modifier = Modifier.height(2.dp))
+                PremiumBadge()
+            }
 
             Spacer(modifier = Modifier.height(2.dp))
             Text(

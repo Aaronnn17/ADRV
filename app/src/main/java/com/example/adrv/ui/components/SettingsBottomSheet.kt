@@ -39,6 +39,7 @@ import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.DarkMode
 import androidx.compose.material.icons.filled.Newspaper
 import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material.icons.filled.Star
 import androidx.compose.material.icons.filled.SystemUpdate
 import androidx.compose.material.icons.filled.WbSunny
 import androidx.compose.material3.Card
@@ -72,6 +73,8 @@ import androidx.compose.ui.unit.sp
 import com.example.adrv.BuildConfig
 import com.example.adrv.data.AppUpdateInfo
 import com.example.adrv.data.AppUpdateManager
+import com.example.adrv.data.PremiumManager
+import com.example.adrv.ui.theme.GoldAccent
 import com.example.adrv.ui.theme.RayoRed
 import kotlinx.coroutines.launch
 
@@ -85,6 +88,7 @@ fun SettingsBottomSheet(
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val prefs = remember { context.getSharedPreferences("adrv_prefs", Context.MODE_PRIVATE) }
+    val premiumManager = remember { PremiumManager.getInstance(context) }
 
     var notificationsEnabled by remember { mutableStateOf(prefs.getBoolean("notifications_enabled", true)) }
     var notifyMatches by remember { mutableStateOf(prefs.getBoolean("notify_matches", true)) }
@@ -93,6 +97,8 @@ fun SettingsBottomSheet(
 
     var isCheckingUpdate by remember { mutableStateOf(false) }
     var updateInfoToDisplay by remember { mutableStateOf<AppUpdateInfo?>(null) }
+    var showPremiumDialog by remember { mutableStateOf(false) }
+    var isPremiumActive by remember { mutableStateOf(premiumManager.isPremium()) }
 
     val availableSources = listOf("Unión Rayo", "Oficial", "Matagigantes", "Bukaneros")
 
@@ -162,6 +168,69 @@ fun SettingsBottomSheet(
                         tint = MaterialTheme.colorScheme.onSurfaceVariant,
                         modifier = Modifier.size(18.dp)
                     )
+                }
+            }
+
+            // --- TARJETA 0: ESTADO PREMIUM ⚡ ---
+            SettingsSectionCard {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .bounceClick { showPremiumDialog = true }
+                        .padding(horizontal = 16.dp, vertical = 14.dp),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        modifier = Modifier.weight(1f)
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .size(38.dp)
+                                .clip(RoundedCornerShape(12.dp))
+                                .background(RayoRed.copy(alpha = 0.15f)),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            androidx.compose.foundation.Image(
+                                painter = androidx.compose.ui.res.painterResource(id = com.example.adrv.R.drawable.logo_adrv),
+                                contentDescription = null,
+                                modifier = Modifier.size(24.dp)
+                            )
+                        }
+                        Spacer(modifier = Modifier.width(12.dp))
+                        Column {
+                            Text(
+                                text = "Suscripción ADRV Premium ⚡",
+                                fontWeight = FontWeight.Black,
+                                fontSize = 15.sp,
+                                color = MaterialTheme.colorScheme.onSurface
+                            )
+                            Text(
+                                text = if (isPremiumActive) "Socio Premium Activo" else "Desbloquea ventajas exclusivas",
+                                fontSize = 12.sp,
+                                color = if (isPremiumActive) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant,
+                                fontWeight = if (isPremiumActive) FontWeight.Bold else FontWeight.Normal
+                            )
+                        }
+                    }
+
+                    if (isPremiumActive) {
+                        PremiumBadge()
+                    } else {
+                        Surface(
+                            color = RayoRed,
+                            shape = RoundedCornerShape(50.dp)
+                        ) {
+                            Text(
+                                text = "Ver ventajas",
+                                modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
+                                fontSize = 11.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = Color.White
+                            )
+                        }
+                    }
                 }
             }
 
@@ -486,6 +555,16 @@ fun SettingsBottomSheet(
                 }
             }
         }
+    }
+
+    if (showPremiumDialog) {
+        PremiumUnlockDialog(
+            premiumManager = premiumManager,
+            onDismiss = {
+                showPremiumDialog = false
+                isPremiumActive = premiumManager.isPremium()
+            }
+        )
     }
 
     updateInfoToDisplay?.let { info ->

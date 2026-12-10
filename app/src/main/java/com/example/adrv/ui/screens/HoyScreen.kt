@@ -104,6 +104,9 @@ fun HoyScreen() {
     var showMatchStatsSheet by remember { mutableStateOf(false) }
     var matchStatsData by remember { mutableStateOf<com.example.adrv.model.MatchStatsResponse?>(null) }
 
+    // Auto-update check state
+    var autoAppUpdateInfo by remember { mutableStateOf<com.example.adrv.data.AppUpdateInfo?>(null) }
+
     // Variables para el menú de Ajustes y el controlador del tema global
     var showSettingsDialog by remember { mutableStateOf(false) }
     val themeController = com.example.adrv.LocalThemeController.current
@@ -171,6 +174,16 @@ fun HoyScreen() {
             weatherData = RayoRepository.fetchWeatherData()
             novedadesHistorial = sharedPrefs.getStringSet("history_alerts", emptySet())?.toList() ?: emptyList()
             isLoading = false
+
+            // Comprobación automática de nueva versión de la app en GitHub al iniciar
+            try {
+                val update = com.example.adrv.data.AppUpdateManager.checkForUpdates()
+                if (update.isUpdateAvailable) {
+                    autoAppUpdateInfo = update
+                }
+            } catch (e: Exception) {
+                e.printStackTrace()
+            }
         }
     }
 
@@ -519,6 +532,14 @@ fun HoyScreen() {
                 }
             }
         }
+    }
+
+    // Diálogo emergente automático al haber nueva versión en GitHub
+    autoAppUpdateInfo?.let { updateInfo ->
+        com.example.adrv.ui.components.AppUpdateDialog(
+            updateInfo = updateInfo,
+            onDismiss = { autoAppUpdateInfo = null }
+        )
     }
 
     // EL PANEL INFERIOR SUAVE PARA LAS ESTADÍSTICAS DEL PARTIDO
