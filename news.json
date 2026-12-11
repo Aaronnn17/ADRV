@@ -1,7 +1,21 @@
 {
-    "updatedAt": "2026-12-11T13:30:55.623256",
+    "updatedAt": "2026-12-11T14:00:44.518975",
     "totalNews": 60,
     "news": [
+        {
+            "id": "7cd42aec-f189-499c-b87f-8c9494da8bcf",
+            "title": "Beñat San José: Necesitamos nuestra mejor versión ante el Villarreal",
+            "link": "https://www.rayovallecano.es/noticias/benat-san-jose-necesitamos-nuestra-mejor-version-ante-el-villarreal",
+            "published": "Fri, 11 Dec 2026 13:18:12 +0000",
+            "summary": "",
+            "content": "<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Rueda de prensa de Beñat San José en la previa del Villarreal CF - Rayo Vallecano de la jornada 16 de LALIGA EA SPORTS.</span></p>",
+            "categories": [
+                "primer equipo",
+                "Ruedas de prensa"
+            ],
+            "image": "https://statics-maker.llt-services.com/ray/images/2026/12/11/original/8db67799-b90f-41df-8706-649029a6c6c4-636.jpg",
+            "fuente": "Oficial"
+        },
         {
             "id": "https://unionrayo.es/?p=404674",
             "title": "El Rayo suma tres derrotas en Vallecas y todas han sido sin marcar",
@@ -639,19 +653,6 @@
                 "Crónica"
             ],
             "image": "https://statics-maker.llt-services.com/ray/images/2026/11/01/original/4580b58e-0043-4dd2-b7e1-596e4ad5ce64-920.png",
-            "fuente": "Oficial"
-        },
-        {
-            "id": "a6c62989-8e4a-4793-b126-b044d61f8f48",
-            "title": "Comunicado oficial",
-            "link": "https://www.rayovallecano.es/noticias/comunicado-oficial-30-10-2026",
-            "published": "Fri, 30 Oct 2026 19:08:06 +0000",
-            "summary": "",
-            "content": "<p style=\"text-align: justify;\">Rayo Vallecano de Madrid comunica que en la tarde de ayer se mantuvo una reunión con representantes de la afición, con la firme intención de alcanzar una situación de normalidad en la relación entre el Club y sus aficionados que permita a la plantilla contar con su apoyo, algo indispensable para lograr los objetivos deportivos.</p>\n<p style=\"text-align: justify;\">En esta reunión, además de los acuerdos alcanzados y que expondremos a continuación, se asumió el compromiso de seguir manteniendo una comunicación fluida que permita también avanzar en otros puntos clave de interés para ambas partes.</p>\n<p style=\"text-align: justify;\">En el encuentro se trataron los siguientes puntos:</p>\n<p style=\"text-align: justify;\">- La compensación por los partidos que, por causas ajenas al Club, tuvimos que disputar en el Estadio Ontime Butarque se calculará dividiendo el precio total de cada abono en cada sector entre el número de partidos incluidos y multiplicando el resultado por el número de encuentros a los que el abonado no pudo acudir en Leganés. El Club sigue trabajando en la operativa que permita llevar a cabo dicha compensación de la manera más cómoda para el abonado. Tal y como acordamos ayer, esperamos tener en los próximos días una propuesta clara que podamos comunicar y hacer efectiva.</p>\n<p style=\"text-align: justify;\">- Las tres equipaciones de la temporada 27/28 contarán con la franja como elemento protagonista.</p>\n<p style=\"text-align: justify;\">- En la reunión de ayer el Club se comprometió a mantener una reunión mensual con representantes de la afición con el fin de afianzar una comunicación cercana que nos permita, a unos y a otros, conocer las inquietudes y realidades que nos afectan.</p>\n<p style=\"text-align: justify;\">Además, como anunciábamos al inicio, en las próximas reuniones se seguirá trabajando en otros puntos de interés para ambas partes.</p>\n<p style=\"text-align: justify;\">Esta reunión ha supuesto un paso más hacia delante en la creación de una relación positiva entre el Club y sus aficionados, que esperamos que tendrá su eco mañana con el apoyo al equipo en el partido frente al Real Club Celta de Vigo.</p>\n<p style=\"text-align: justify;\">No queremos concluir el comunicado sin agradecer a todos los aficionados del Rayo Vallecano que el otro día acudieron el lugar del terrible accidente para prestar su ayuda. Ayer pudimos transmitírselo en persona, y es justo poder volver a mencionarlo. Gracias.</p>",
-            "categories": [
-                "club"
-            ],
-            "image": "https://statics-maker.llt-services.com/ray/images/2023/06/09/optimized/3c0ea6c4-1260-4d16-9fc4-06053d190d83-404.jpg",
             "fuente": "Oficial"
         },
         {
