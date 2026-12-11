@@ -116,6 +116,14 @@ class AdrvUpdateWorker(
                 }
             }
 
+            // --- 3. ACTUALIZACIÓN AUTOMÁTICA DE LOS WIDGETS DE ESCRITORIO ---
+            try {
+                com.example.adrv.widget.NextMatchWidgetProvider.updateAllWidgets(context)
+                com.example.adrv.widget.MiniStandingsWidgetProvider.updateAllWidgets(context)
+            } catch (e: Exception) {
+                e.printStackTrace()
+            }
+
             Result.success()
         } catch (e: Exception) {
             Result.retry()

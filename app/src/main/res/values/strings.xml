@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">ADRV</string>
+    <string name="shortcut_torno_short">Abono Torno</string>
+    <string name="shortcut_torno_long">Abrir Abono Digital (Torno)</string>
 </resources>

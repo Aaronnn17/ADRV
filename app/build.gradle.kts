@@ -1,7 +1,16 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
 }
+
+val localProperties = Properties()
+val localPropertiesFile = rootProject.file("local.properties")
+if (localPropertiesFile.exists()) {
+    localProperties.load(localPropertiesFile.inputStream())
+}
+val promoCode = localProperties.getProperty("PREMIUM_PROMO_CODE") ?: "VALLEKAS1924"
 
 android {
     namespace = "com.example.adrv"
@@ -13,8 +22,10 @@ android {
         applicationId = "com.example.adrv"
         minSdk = 24
         targetSdk = 37
-        versionCode = 5
-        versionName = "0.5.0"
+        versionCode = 6
+        versionName = "0.6.0"
+
+        buildConfigField("String", "PREMIUM_PROMO_CODE", "\"$promoCode\"")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

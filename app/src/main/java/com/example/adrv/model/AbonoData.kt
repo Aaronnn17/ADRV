@@ -1,6 +1,23 @@
 package com.example.adrv.model
 
+import java.util.UUID
+
+enum class CardSkin(
+    val id: String,
+    val title: String,
+    val isPremium: Boolean
+) {
+    OFFICIAL("official", "Oficial", false),
+    FRANJA_ROJA("franja_roja", "Franjirrojo (Blanco)", true),
+    NEGRA_FRANJA("negra_franja", "Franjirrojo (Negro)", true),
+    ESTRASBURGO_BUKANEROS("estrasburgo_bukaneros", "Estrasburgo Bukaneros", true),
+    CENTENARIO("centenario", "Edición Centenario", true),
+    GRADA("grada", "Edición Grada", true)
+}
+
 data class AbonoData(
+    val id: String = UUID.randomUUID().toString(),
+    val alias: String = "Mi Abono",
     val abonadoNo: String = "",
     val nombre: String = "",
     val apellidos: String = "",
@@ -14,6 +31,7 @@ data class AbonoData(
     val barcodeNumber: String = "",
     val barcodeFormat: String = "CODE_128",
     val sponsorText: String = "DIGI",
+    val skinId: String = CardSkin.OFFICIAL.id,
     val frontPhotoPath: String? = null,
     val backPhotoPath: String? = null
 ) {

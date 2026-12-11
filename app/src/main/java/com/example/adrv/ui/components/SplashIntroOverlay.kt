@@ -23,9 +23,11 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.withTransform
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import com.example.adrv.R
+import com.example.adrv.data.AppIconManager
 import com.example.adrv.ui.theme.RayoRed
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.delay
@@ -38,6 +40,13 @@ fun AppIntroContainer(
     content: @Composable () -> Unit
 ) {
     var isFinished by remember { mutableStateOf(false) }
+
+    val context = LocalContext.current
+    val currentIconOption = remember(context) { AppIconManager.getCurrentIcon(context) }
+    val logoResId = remember(context, currentIconOption) {
+        val id = context.resources.getIdentifier(currentIconOption.drawableName, "drawable", context.packageName)
+        if (id != 0) id else R.drawable.logo_adrv
+    }
 
     val logoAlpha = remember { Animatable(0f) }
     val logoScale = remember { Animatable(0.88f) }
@@ -235,9 +244,9 @@ fun AppIntroContainer(
                         )
                 )
 
-                // Escudo oficial centrado
+                // Escudo sincronizado con la elección del usuario
                 Image(
-                    painter = painterResource(id = R.drawable.logo_adrv),
+                    painter = painterResource(id = logoResId),
                     contentDescription = "Escudo ADRV",
                     modifier = Modifier
                         .size(132.dp)

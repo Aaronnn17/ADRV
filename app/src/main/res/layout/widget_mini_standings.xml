@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_background"
+    android:orientation="vertical"
+    android:padding="5dp">
+
+    <!-- Normal Premium Content Container -->
+    <LinearLayout
+        android:id="@+id/layout_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="MINI-CLASIFICACIÓN"
+                android:textColor="#D3141E"
+                android:textSize="9.5sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="LALIGA ⚡"
+                android:textColor="#9CA3AF"
+                android:textSize="9.5sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="2dp"
+            android:background="#26FFFFFF"
+            android:contentDescription="@null" />
+
+        <!-- Table Header Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="3dp">
+
+            <TextView
+                android:layout_width="24dp"
+                android:layout_height="wrap_content"
+                android:text="POS"
+                android:textColor="#9CA3AF"
+                android:textSize="8.5sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="EQUIPO"
+                android:textColor="#9CA3AF"
+                android:textSize="8.5sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="22dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="PJ"
+                android:textColor="#9CA3AF"
+                android:textSize="8.5sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="24dp"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:text="PTS"
+                android:textColor="#9CA3AF"
+                android:textSize="8.5sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Row Above 2 -->
+        <LinearLayout
+            android:id="@+id/row_above_2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="3dp">
+
+            <TextView
+                android:id="@+id/tv_above_2_pos"
+                android:layout_width="24dp"
+                android:layout_height="wrap_content"
+                android:text="11º"
+                android:textColor="#D1D5DB"
+                android:textSize="9.5sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_above_2_team"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Osasuna"
+                android:textColor="#E5E7EB"
+                android:textSize="9.5sp" />
+
+            <TextView
+                android:id="@+id/tv_above_2_pj"
+                android:layout_width="22dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="15"
+                android:textColor="#D1D5DB"
+                android:textSize="9.5sp" />
+
+            <TextView
+                android:id="@+id/tv_above_2_pts"
+                android:layout_width="24dp"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:text="19"
+                android:textColor="#FFFFFF"
+                android:textSize="9.5sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Row Above 1 -->
+        <LinearLayout
+            android:id="@+id/row_above_1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="3dp">
+
+            <TextView
+                android:id="@+id/tv_above_1_pos"
+                android:layout_width="24dp"
+                android:layout_height="wrap_content"
+                android:text="12º"
+                android:textColor="#D1D5DB"
+                android:textSize="9.5sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_above_1_team"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Deportivo"
+                android:textColor="#E5E7EB"
+                android:textSize="9.5sp" />
+
+            <TextView
+                android:id="@+id/tv_above_1_pj"
+                android:layout_width="22dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="15"
+                android:textColor="#D1D5DB"
+                android:textSize="9.5sp" />
+
+            <TextView
+                android:id="@+id/tv_above_1_pts"
+                android:layout_width="24dp"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:text="18"
+                android:textColor="#FFFFFF"
+                android:textSize="9.5sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Row Rayo (Highlighted) -->
+        <LinearLayout
+            android:id="@+id/row_rayo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/widget_rayo_row_bg"
+            android:orientation="horizontal"
+            android:paddingHorizontal="3dp"
+            android:paddingVertical="1dp">
+
+            <TextView
+                android:id="@+id/tv_rayo_pos"
+                android:layout_width="24dp"
+                android:layout_height="wrap_content"
+                android:text="13º"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_rayo_team"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="⚡ Rayo Vallecano"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_rayo_pj"
+                android:layout_width="22dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="15"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_rayo_pts"
+                android:layout_width="24dp"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:text="18"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Row Below 1 -->
+        <LinearLayout
+            android:id="@+id/row_below_1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="3dp">
+
+            <TextView
+                android:id="@+id/tv_below_1_pos"
+                android:layout_width="24dp"
+                android:layout_height="wrap_content"
+                android:text="14º"
+                android:textColor="#D1D5DB"
+                android:textSize="9.5sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_below_1_team"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Espanyol"
+                android:textColor="#E5E7EB"
+                android:textSize="9.5sp" />
+
+            <TextView
+                android:id="@+id/tv_below_1_pj"
+                android:layout_width="22dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="15"
+                android:textColor="#D1D5DB"
+                android:textSize="9.5sp" />
+
+            <TextView
+                android:id="@+id/tv_below_1_pts"
+                android:layout_width="24dp"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:text="17"
+                android:textColor="#FFFFFF"
+                android:textSize="9.5sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Row Below 2 -->
+        <LinearLayout
+            android:id="@+id/row_below_2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="3dp">
+
+            <TextView
+                android:id="@+id/tv_below_2_pos"
+                android:layout_width="24dp"
+                android:layout_height="wrap_content"
+                android:text="15º"
+                android:textColor="#D1D5DB"
+                android:textSize="9.5sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_below_2_team"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Valencia"
+                android:textColor="#E5E7EB"
+                android:textSize="9.5sp" />
+
+            <TextView
+                android:id="@+id/tv_below_2_pj"
+                android:layout_width="22dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="15"
+                android:textColor="#D1D5DB"
+                android:textSize="9.5sp" />
+
+            <TextView
+                android:id="@+id/tv_below_2_pts"
+                android:layout_width="24dp"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:text="16"
+                android:textColor="#FFFFFF"
+                android:textSize="9.5sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Locked Non-Premium Container -->
+    <LinearLayout
+        android:id="@+id/layout_locked"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚡ ADRV Premium"
+            android:textColor="#D3141E"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="2dp"
+            android:text="🔒 Widget Exclusivo PRO"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="2dp"
+            android:text="Pulsa aquí para desbloquear"
+            android:textColor="#9CA3AF"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+</LinearLayout>

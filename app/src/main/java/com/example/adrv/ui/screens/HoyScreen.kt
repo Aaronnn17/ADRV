@@ -109,6 +109,7 @@ fun HoyScreen() {
 
     // Variables para el menú de Ajustes y el controlador del tema global
     var showSettingsDialog by remember { mutableStateOf(false) }
+    var showDirectPremiumDialog by remember { mutableStateOf(false) }
     val themeController = com.example.adrv.LocalThemeController.current
 
     // VARIABLES PARA CONTROLAR LOS DIÁLOGOS Y VISOR WEB
@@ -118,6 +119,7 @@ fun HoyScreen() {
 
     val context = LocalContext.current
     val sharedPrefs = remember { context.getSharedPreferences("RayoAlerts", Context.MODE_PRIVATE) }
+    val premiumManager = remember { com.example.adrv.data.PremiumManager.getInstance(context) }
 
     var dynamicNotifications by remember { mutableStateOf<List<String>>(emptyList()) }
     val unreadCount = dynamicNotifications.size
@@ -130,6 +132,11 @@ fun HoyScreen() {
     val refreshState = rememberPullToRefreshState()
 
     LaunchedEffect(Unit) {
+        if (NotificationNavigator.pendingOpenPremium) {
+            NotificationNavigator.pendingOpenPremium = false
+            showDirectPremiumDialog = true
+        }
+
         val type = NotificationNavigator.pendingTargetType
         val data = NotificationNavigator.pendingTargetData
 
@@ -174,6 +181,14 @@ fun HoyScreen() {
             weatherData = RayoRepository.fetchWeatherData()
             novedadesHistorial = sharedPrefs.getStringSet("history_alerts", emptySet())?.toList() ?: emptyList()
             isLoading = false
+
+            // Forzamos actualización de los widgets de escritorio con datos reales frescos
+            try {
+                com.example.adrv.widget.NextMatchWidgetProvider.updateAllWidgets(context)
+                com.example.adrv.widget.MiniStandingsWidgetProvider.updateAllWidgets(context)
+            } catch (e: Exception) {
+                e.printStackTrace()
+            }
 
             // Comprobación automática de nueva versión de la app en GitHub al iniciar
             try {
@@ -465,6 +480,13 @@ fun HoyScreen() {
                             isDarkTheme = themeController.isDarkTheme,
                             onToggleTheme = { themeController.toggleTheme() },
                             onDismiss = { showSettingsDialog = false }
+                        )
+                    }
+
+                    if (showDirectPremiumDialog) {
+                        com.example.adrv.ui.components.PremiumUnlockDialog(
+                            premiumManager = premiumManager,
+                            onDismiss = { showDirectPremiumDialog = false }
                         )
                     }
 
