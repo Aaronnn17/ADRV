@@ -68,6 +68,13 @@ fun MainScreen() {
     val tabs = listOf(NavTab.Hoy, NavTab.Noticias, NavTab.Equipo, NavTab.Abono)
     var selectedTabIndex by remember { mutableIntStateOf(0) }
 
+    // Detección de acceso directo desde acceso rápido / notificación
+    LaunchedEffect(Unit) {
+        if (com.example.adrv.NotificationNavigator.pendingTargetType == "torno" || com.example.adrv.NotificationNavigator.pendingOpenTorno) {
+            selectedTabIndex = 3
+        }
+    }
+
     Scaffold(
         bottomBar = {
             ElasticBottomBar(

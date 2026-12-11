@@ -39,6 +39,7 @@ import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.DarkMode
 import androidx.compose.material.icons.filled.Newspaper
 import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material.icons.filled.Star
 import androidx.compose.material.icons.filled.SystemUpdate
 import androidx.compose.material.icons.filled.WbSunny
 import androidx.compose.material3.Card
@@ -72,6 +73,8 @@ import androidx.compose.ui.unit.sp
 import com.example.adrv.BuildConfig
 import com.example.adrv.data.AppUpdateInfo
 import com.example.adrv.data.AppUpdateManager
+import com.example.adrv.data.PremiumManager
+import com.example.adrv.ui.theme.GoldAccent
 import com.example.adrv.ui.theme.RayoRed
 import kotlinx.coroutines.launch
 
@@ -85,6 +88,7 @@ fun SettingsBottomSheet(
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val prefs = remember { context.getSharedPreferences("adrv_prefs", Context.MODE_PRIVATE) }
+    val premiumManager = remember { PremiumManager.getInstance(context) }
 
     var notificationsEnabled by remember { mutableStateOf(prefs.getBoolean("notifications_enabled", true)) }
     var notifyMatches by remember { mutableStateOf(prefs.getBoolean("notify_matches", true)) }
@@ -93,6 +97,8 @@ fun SettingsBottomSheet(
 
     var isCheckingUpdate by remember { mutableStateOf(false) }
     var updateInfoToDisplay by remember { mutableStateOf<AppUpdateInfo?>(null) }
+    var showPremiumDialog by remember { mutableStateOf(false) }
+    var isPremiumActive by remember { mutableStateOf(premiumManager.isPremium()) }
 
     val availableSources = listOf("Unión Rayo", "Oficial", "Matagigantes", "Bukaneros")
 
@@ -165,21 +171,12 @@ fun SettingsBottomSheet(
                 }
             }
 
-            // --- TARJETA 1: APARIENCIA ---
+            // --- TARJETA 0: ESTADO PREMIUM ⚡ ---
             SettingsSectionCard {
-                val iconRotation by animateFloatAsState(
-                    targetValue = if (isDarkTheme) 0f else 180f,
-                    animationSpec = spring(
-                        dampingRatio = Spring.DampingRatioMediumBouncy,
-                        stiffness = Spring.StiffnessLow
-                    ),
-                    label = "themeIconRot"
-                )
-
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .bounceClick { onToggleTheme() }
+                        .bounceClick { showPremiumDialog = true }
                         .padding(horizontal = 16.dp, vertical = 14.dp),
                     horizontalArrangement = Arrangement.SpaceBetween,
                     verticalAlignment = Alignment.CenterVertically
@@ -192,41 +189,379 @@ fun SettingsBottomSheet(
                             modifier = Modifier
                                 .size(38.dp)
                                 .clip(RoundedCornerShape(12.dp))
-                                .background(
-                                    if (isDarkTheme) Color(0xFF6366F1).copy(alpha = 0.16f)
-                                    else Color(0xFFF59E0B).copy(alpha = 0.16f)
-                                ),
+                                .background(RayoRed.copy(alpha = 0.15f)),
                             contentAlignment = Alignment.Center
                         ) {
-                            Icon(
-                                imageVector = if (isDarkTheme) Icons.Default.DarkMode else Icons.Default.WbSunny,
+                            androidx.compose.foundation.Image(
+                                painter = androidx.compose.ui.res.painterResource(id = com.example.adrv.R.drawable.logo_adrv),
                                 contentDescription = null,
-                                tint = if (isDarkTheme) Color(0xFF818CF8) else Color(0xFFF59E0B),
-                                modifier = Modifier
-                                    .size(20.dp)
-                                    .graphicsLayer { rotationZ = iconRotation }
+                                modifier = Modifier.size(24.dp)
                             )
                         }
                         Spacer(modifier = Modifier.width(12.dp))
                         Column {
                             Text(
-                                text = "Modo Oscuro",
-                                fontWeight = FontWeight.Bold,
+                                text = "Suscripción ADRV Premium ⚡",
+                                fontWeight = FontWeight.Black,
                                 fontSize = 15.sp,
                                 color = MaterialTheme.colorScheme.onSurface
                             )
                             Text(
-                                text = if (isDarkTheme) "Tema oscuro activado" else "Tema claro activado",
+                                text = if (isPremiumActive) "Socio Premium Activo" else "Desbloquea ventajas exclusivas",
                                 fontSize = 12.sp,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                                color = if (isPremiumActive) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant,
+                                fontWeight = if (isPremiumActive) FontWeight.Bold else FontWeight.Normal
                             )
                         }
                     }
 
-                    ElasticToggleSwitch(
-                        checked = isDarkTheme,
-                        onCheckedChange = { onToggleTheme() }
-                    )
+                    if (isPremiumActive) {
+                        PremiumBadge()
+                    } else {
+                        Surface(
+                            color = RayoRed,
+                            shape = RoundedCornerShape(50.dp)
+                        ) {
+                            Text(
+                                text = "Ver ventajas",
+                                modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
+                                fontSize = 11.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = Color.White
+                            )
+                        }
+                    }
+                }
+            }
+
+            // --- TARJETA 1: APARIENCIA (MODO OSCURO & MODO AMOLED PRO) ---
+            SettingsSectionCard {
+                val themeController = com.example.adrv.LocalThemeController.current
+                val iconRotation by animateFloatAsState(
+                    targetValue = if (isDarkTheme) 0f else 180f,
+                    animationSpec = spring(
+                        dampingRatio = Spring.DampingRatioMediumBouncy,
+                        stiffness = Spring.StiffnessLow
+                    ),
+                    label = "themeIconRot"
+                )
+
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .animateContentSize(
+                            animationSpec = spring(
+                                dampingRatio = Spring.DampingRatioLowBouncy,
+                                stiffness = Spring.StiffnessMediumLow
+                            )
+                        )
+                ) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .bounceClick { onToggleTheme() }
+                            .padding(horizontal = 16.dp, vertical = 14.dp),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            modifier = Modifier.weight(1f)
+                        ) {
+                            Box(
+                                modifier = Modifier
+                                    .size(38.dp)
+                                    .clip(RoundedCornerShape(12.dp))
+                                    .background(
+                                        if (isDarkTheme) Color(0xFF6366F1).copy(alpha = 0.16f)
+                                        else Color(0xFFF59E0B).copy(alpha = 0.16f)
+                                    ),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                Icon(
+                                    imageVector = if (isDarkTheme) Icons.Default.DarkMode else Icons.Default.WbSunny,
+                                    contentDescription = null,
+                                    tint = if (isDarkTheme) Color(0xFF818CF8) else Color(0xFFF59E0B),
+                                    modifier = Modifier
+                                        .size(20.dp)
+                                        .graphicsLayer { rotationZ = iconRotation }
+                                )
+                            }
+                            Spacer(modifier = Modifier.width(12.dp))
+                            Column {
+                                Text(
+                                    text = "Modo Oscuro",
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 15.sp,
+                                    color = MaterialTheme.colorScheme.onSurface
+                                )
+                                Text(
+                                    text = if (isDarkTheme) {
+                                        if (themeController.isAmoledTheme && isPremiumActive) "Modo AMOLED (Negro Puro)" else "Tema oscuro estándar"
+                                    } else "Tema claro activado",
+                                    fontSize = 12.sp,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                            }
+                        }
+
+                        ElasticToggleSwitch(
+                            checked = isDarkTheme,
+                            onCheckedChange = { onToggleTheme() }
+                        )
+                    }
+
+                    // Opción Exclusiva PRO: Modo AMOLED (Negros Puros)
+                    AnimatedVisibility(
+                        visible = isDarkTheme,
+                        enter = fadeIn(tween(200)) + expandVertically(),
+                        exit = fadeOut(tween(150)) + shrinkVertically()
+                    ) {
+                        Column(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(start = 16.dp, end = 16.dp, bottom = 14.dp),
+                            verticalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.25f))
+
+                            Row(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .clip(RoundedCornerShape(12.dp))
+                                    .background(
+                                        if (themeController.isAmoledTheme && isPremiumActive) Color.Black else MaterialTheme.colorScheme.surface.copy(alpha = 0.45f)
+                                    )
+                                    .jellyClick {
+                                        if (!isPremiumActive) {
+                                            showPremiumDialog = true
+                                        } else {
+                                            themeController.toggleAmoledTheme()
+                                            Toast.makeText(
+                                                context,
+                                                if (!themeController.isAmoledTheme) "Modo AMOLED Negro Puro activado ⚡" else "Modo Oscuro Estándar activado",
+                                                Toast.LENGTH_SHORT
+                                            ).show()
+                                        }
+                                    }
+                                    .padding(horizontal = 12.dp, vertical = 10.dp),
+                                horizontalArrangement = Arrangement.SpaceBetween,
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                    Text(
+                                        text = "Modo AMOLED (Negros Puros)",
+                                        fontSize = 13.sp,
+                                        fontWeight = FontWeight.SemiBold,
+                                        color = MaterialTheme.colorScheme.onSurface
+                                    )
+                                    if (!isPremiumActive) {
+                                        Spacer(modifier = Modifier.width(6.dp))
+                                        Surface(
+                                            color = GoldAccent.copy(alpha = 0.2f),
+                                            shape = RoundedCornerShape(50.dp)
+                                        ) {
+                                            Text(
+                                                text = "PRO ⚡",
+                                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp),
+                                                fontSize = 9.sp,
+                                                fontWeight = FontWeight.Black,
+                                                color = GoldAccent
+                                            )
+                                        }
+                                    }
+                                }
+
+                                ElasticToggleSwitch(
+                                    checked = themeController.isAmoledTheme && isPremiumActive,
+                                    onCheckedChange = { checked ->
+                                        if (!isPremiumActive) {
+                                            showPremiumDialog = true
+                                        } else {
+                                            themeController.toggleAmoledTheme()
+                                        }
+                                    }
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+
+            // --- TARJETA 1.5: ICONO DE LA APLICACIÓN (PRO ⚡) ---
+            SettingsSectionCard {
+                var isCustomIconEnabled by remember { mutableStateOf(com.example.adrv.data.AppIconManager.isCustomIconEnabled(context)) }
+                var currentIconOption by remember { mutableStateOf(com.example.adrv.data.AppIconManager.getCurrentIcon(context)) }
+
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .animateContentSize(
+                            animationSpec = spring(
+                                dampingRatio = Spring.DampingRatioLowBouncy,
+                                stiffness = Spring.StiffnessMediumLow
+                            )
+                        )
+                ) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .bounceClick {
+                                if (!isPremiumActive) {
+                                    showPremiumDialog = true
+                                } else {
+                                    isCustomIconEnabled = !isCustomIconEnabled
+                                    com.example.adrv.data.AppIconManager.setCustomIconEnabled(context, isCustomIconEnabled)
+                                    if (isCustomIconEnabled) {
+                                        Toast.makeText(context, "Personalización de icono activada", Toast.LENGTH_SHORT).show()
+                                    } else {
+                                        currentIconOption = com.example.adrv.data.AppIconOption.DEFAULT
+                                        Toast.makeText(context, "Icono restaurado al predeterminado", Toast.LENGTH_SHORT).show()
+                                    }
+                                }
+                            }
+                            .padding(horizontal = 16.dp, vertical = 14.dp),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            modifier = Modifier.weight(1f)
+                        ) {
+                            Box(
+                                modifier = Modifier
+                                    .size(38.dp)
+                                    .clip(RoundedCornerShape(12.dp))
+                                    .background(RayoRed.copy(alpha = 0.15f)),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Default.Star,
+                                    contentDescription = null,
+                                    tint = GoldAccent,
+                                    modifier = Modifier.size(20.dp)
+                                )
+                            }
+                            Spacer(modifier = Modifier.width(12.dp))
+                            Column {
+                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                    Text(
+                                        text = "Icono de la App",
+                                        fontWeight = FontWeight.Bold,
+                                        fontSize = 15.sp,
+                                        color = MaterialTheme.colorScheme.onSurface
+                                    )
+                                    if (!isPremiumActive) {
+                                        Spacer(modifier = Modifier.width(6.dp))
+                                        Surface(
+                                            color = GoldAccent.copy(alpha = 0.2f),
+                                            shape = RoundedCornerShape(50.dp)
+                                        ) {
+                                            Text(
+                                                text = "PRO ⚡",
+                                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp),
+                                                fontSize = 9.sp,
+                                                fontWeight = FontWeight.Black,
+                                                color = GoldAccent
+                                            )
+                                        }
+                                    }
+                                }
+                                Text(
+                                    text = if (isCustomIconEnabled) "Lanzador personalizado activo" else "Icono oficial predeterminado",
+                                    fontSize = 12.sp,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                            }
+                        }
+
+                        ElasticToggleSwitch(
+                            checked = isCustomIconEnabled && isPremiumActive,
+                            onCheckedChange = { checked ->
+                                if (!isPremiumActive) {
+                                    showPremiumDialog = true
+                                } else {
+                                    isCustomIconEnabled = checked
+                                    com.example.adrv.data.AppIconManager.setCustomIconEnabled(context, checked)
+                                    if (!checked) {
+                                        currentIconOption = com.example.adrv.data.AppIconOption.DEFAULT
+                                    }
+                                }
+                            }
+                        )
+                    }
+
+                    AnimatedVisibility(
+                        visible = isCustomIconEnabled && isPremiumActive,
+                        enter = fadeIn(tween(200)) + expandVertically(),
+                        exit = fadeOut(tween(150)) + shrinkVertically()
+                    ) {
+                        Column(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(start = 16.dp, end = 16.dp, bottom = 16.dp),
+                            verticalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.25f))
+
+                            Text(
+                                text = "Elige tu escudo histórico de la Franja:",
+                                fontSize = 11.5.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+
+                            com.example.adrv.data.AppIconOption.entries.forEach { option ->
+                                val isSelected = option == currentIconOption
+                                val drawableResId = remember(option.drawableName) {
+                                    context.resources.getIdentifier(option.drawableName, "drawable", context.packageName)
+                                }
+
+                                Row(
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .clip(RoundedCornerShape(12.dp))
+                                        .background(
+                                            if (isSelected) RayoRed.copy(alpha = 0.15f) else MaterialTheme.colorScheme.surface.copy(alpha = 0.45f)
+                                        )
+                                        .jellyClick {
+                                            currentIconOption = option
+                                            com.example.adrv.data.AppIconManager.setAppIcon(context, option)
+                                            Toast.makeText(context, "Icono cambiado a '${option.title}'", Toast.LENGTH_SHORT).show()
+                                        }
+                                        .padding(horizontal = 12.dp, vertical = 8.dp),
+                                    horizontalArrangement = Arrangement.SpaceBetween,
+                                    verticalAlignment = Alignment.CenterVertically
+                                ) {
+                                    Row(verticalAlignment = Alignment.CenterVertically) {
+                                        if (drawableResId != 0) {
+                                            androidx.compose.foundation.Image(
+                                                painter = androidx.compose.ui.res.painterResource(id = drawableResId),
+                                                contentDescription = null,
+                                                modifier = Modifier.size(30.dp)
+                                            )
+                                            Spacer(modifier = Modifier.width(12.dp))
+                                        }
+                                        Text(
+                                            text = option.title,
+                                            fontSize = 13.sp,
+                                            fontWeight = if (isSelected) FontWeight.Bold else FontWeight.Medium,
+                                            color = MaterialTheme.colorScheme.onSurface
+                                        )
+                                    }
+
+                                    if (isSelected) {
+                                        Icon(
+                                            imageVector = Icons.Default.Check,
+                                            contentDescription = null,
+                                            tint = RayoRed,
+                                            modifier = Modifier.size(18.dp)
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    }
                 }
             }
 
@@ -486,6 +821,16 @@ fun SettingsBottomSheet(
                 }
             }
         }
+    }
+
+    if (showPremiumDialog) {
+        PremiumUnlockDialog(
+            premiumManager = premiumManager,
+            onDismiss = {
+                showPremiumDialog = false
+                isPremiumActive = premiumManager.isPremium()
+            }
+        )
     }
 
     updateInfoToDisplay?.let { info ->

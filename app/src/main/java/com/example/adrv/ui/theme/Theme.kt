@@ -27,6 +27,21 @@ private val DarkColorScheme = darkColorScheme(
     onSurfaceVariant = Color(0xFFE2E8F0)
 )
 
+private val AmoledColorScheme = darkColorScheme(
+    primary = RayoRed,
+    onPrimary = Color.White,
+    primaryContainer = RayoRedDark,
+    onPrimaryContainer = Color.White,
+    secondary = RayoRedLight,
+    onSecondary = Color.White,
+    background = Color(0xFF000000),
+    onBackground = Color.White,
+    surface = Color(0xFF08090A),
+    onSurface = Color.White,
+    surfaceVariant = Color(0xFF121418),
+    onSurfaceVariant = Color(0xFFE2E8F0)
+)
+
 private val LightColorScheme = lightColorScheme(
     primary = RayoRed,
     onPrimary = Color.White,
@@ -45,9 +60,14 @@ private val LightColorScheme = lightColorScheme(
 @Composable
 fun ADRVTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
+    amoledTheme: Boolean = false,
     content: @Composable () -> Unit
 ) {
-    val colorScheme = if (darkTheme) DarkColorScheme else LightColorScheme
+    val colorScheme = when {
+        darkTheme && amoledTheme -> AmoledColorScheme
+        darkTheme -> DarkColorScheme
+        else -> LightColorScheme
+    }
 
     val view = LocalView.current
     if (!view.isInEditMode) {

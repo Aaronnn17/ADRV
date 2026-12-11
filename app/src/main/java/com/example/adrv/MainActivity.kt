@@ -2,6 +2,7 @@ package com.example.adrv
 
 import android.Manifest
 import android.content.Context
+import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Build
 import android.os.Bundle
@@ -28,17 +29,21 @@ val LocalThemeController = staticCompositionLocalOf<ThemeController> {
 
 interface ThemeController {
     val isDarkTheme: Boolean
+    val isAmoledTheme: Boolean
     fun toggleTheme()
+    fun toggleAmoledTheme()
 }
 
-// Variable global temporal para saber si la app se abrió desde una notificación
+// Variable global temporal para saber si la app se abrió desde una notificación o acceso directo
 object NotificationNavigator {
     var pendingTargetType: String? = null
     var pendingTargetData: String? = null
+    var pendingOpenTorno: Boolean = false
+    var pendingOpenPremium: Boolean = false
 }
+
 class MainActivity : ComponentActivity() {
 
-    // Lanzador para pedir permisos de notificación en Android 13+
     private val requestPermissionLauncher = registerForActivityResult(
         ActivityResultContracts.RequestPermission()
     ) { isGranted: Boolean ->
@@ -48,27 +53,16 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         val splashScreen = installSplashScreen()
         splashScreen.setOnExitAnimationListener { splashScreenView ->
-            // Quita el splash nativo al instante para dar paso directo a nuestra animación Compose
             splashScreenView.remove()
         }
 
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
 
-        // Capturamos los datos si el usuario pulsó la notificación
-        intent?.let {
-            val type = it.getStringExtra("target_type")
-            val data = it.getStringExtra("target_data")
-            if (!type.isNullOrEmpty()) {
-                NotificationNavigator.pendingTargetType = type
-                NotificationNavigator.pendingTargetData = data
-                it.removeExtra("target_type") // Limpiamos para no repetirlo
-            }
-        }
+        handleIntentExtras(intent)
 
         val sharedPrefs = getSharedPreferences("adrv_prefs", Context.MODE_PRIVATE)
 
-        // Comprobamos permisos y arrancamos la comprobación de fondo
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             if (ContextCompat.checkSelfPermission(this, Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED) {
                 startBackgroundWorker()
@@ -82,19 +76,25 @@ class MainActivity : ComponentActivity() {
         setContent {
             val systemTheme = isSystemInDarkTheme()
             var isDarkTheme by remember { mutableStateOf(sharedPrefs.getBoolean("is_dark_theme", systemTheme)) }
+            var isAmoledTheme by remember { mutableStateOf(sharedPrefs.getBoolean("is_amoled_theme", false)) }
 
             val themeController = remember {
                 object : ThemeController {
                     override val isDarkTheme: Boolean get() = isDarkTheme
+                    override val isAmoledTheme: Boolean get() = isAmoledTheme
                     override fun toggleTheme() {
                         isDarkTheme = !isDarkTheme
                         sharedPrefs.edit().putBoolean("is_dark_theme", isDarkTheme).apply()
+                    }
+                    override fun toggleAmoledTheme() {
+                        isAmoledTheme = !isAmoledTheme
+                        sharedPrefs.edit().putBoolean("is_amoled_theme", isAmoledTheme).apply()
                     }
                 }
             }
 
             CompositionLocalProvider(LocalThemeController provides themeController) {
-                ADRVTheme(darkTheme = isDarkTheme) {
+                ADRVTheme(darkTheme = isDarkTheme, amoledTheme = isAmoledTheme) {
                     AppIntroContainer {
                         MainScreen()
                     }
@@ -103,8 +103,31 @@ class MainActivity : ComponentActivity() {
         }
     }
 
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        handleIntentExtras(intent)
+    }
+
+    private fun handleIntentExtras(intent: Intent?) {
+        intent?.let {
+            if (it.getBooleanExtra("open_torno", false)) {
+                NotificationNavigator.pendingOpenTorno = true
+            }
+            if (it.getBooleanExtra("open_premium_dialog", false)) {
+                NotificationNavigator.pendingOpenPremium = true
+            }
+            val type = it.getStringExtra("target_type")
+            val data = it.getStringExtra("target_data")
+            if (!type.isNullOrEmpty()) {
+                NotificationNavigator.pendingTargetType = type
+                NotificationNavigator.pendingTargetData = data
+                it.removeExtra("target_type")
+            }
+        }
+    }
+
     private fun startBackgroundWorker() {
-        // Programa la tarea para ejecutarse aprox cada 15 minutos en segundo plano
         val workRequest = PeriodicWorkRequestBuilder<AdrvUpdateWorker>(15, TimeUnit.MINUTES).build()
         WorkManager.getInstance(this).enqueueUniquePeriodicWork(
             "AdrvUpdates",

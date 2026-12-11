@@ -39,9 +39,12 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.adrv.BuildConfig
@@ -109,35 +112,21 @@ fun AppUpdateDialog(
                     .verticalScroll(rememberScrollState()),
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                if (updateInfo.releaseTitle.isNotBlank()) {
-                    Text(
-                        text = updateInfo.releaseTitle,
-                        fontWeight = FontWeight.Bold,
-                        fontSize = 14.sp,
-                        color = MaterialTheme.colorScheme.onSurface
-                    )
-                }
-
                 if (updateInfo.changelog.isNotBlank()) {
                     Surface(
                         modifier = Modifier.fillMaxWidth(),
                         color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f),
                         shape = RoundedCornerShape(12.dp)
                     ) {
-                        Column(modifier = Modifier.padding(12.dp)) {
+                        Column(modifier = Modifier.padding(14.dp)) {
                             Text(
                                 text = "Novedades:",
-                                fontWeight = FontWeight.Bold,
-                                fontSize = 12.sp,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant
-                            )
-                            Spacer(modifier = Modifier.height(4.dp))
-                            Text(
-                                text = updateInfo.changelog,
+                                fontWeight = FontWeight.Black,
                                 fontSize = 13.sp,
-                                lineHeight = 18.sp,
-                                color = MaterialTheme.colorScheme.onSurface
+                                color = MaterialTheme.colorScheme.primary
                             )
+                            Spacer(modifier = Modifier.height(6.dp))
+                            FormattedChangelogText(changelog = updateInfo.changelog)
                         }
                     }
                 }
@@ -245,4 +234,66 @@ fun AppUpdateDialog(
         containerColor = MaterialTheme.colorScheme.background,
         shape = RoundedCornerShape(24.dp)
     )
+}
+
+@Composable
+fun FormattedChangelogText(changelog: String) {
+    val primaryColor = MaterialTheme.colorScheme.primary
+
+    val annotatedString = remember(changelog, primaryColor) {
+        buildAnnotatedString {
+            val lines = changelog.lines()
+            var isFirstLine = true
+
+            lines.forEach { line ->
+                val trimmed = line.trim()
+                if (trimmed.isEmpty()) return@forEach
+
+                if (!isFirstLine) {
+                    append("\n")
+                }
+                isFirstLine = false
+
+                when {
+                    trimmed.startsWith("#") -> {
+                        val cleanHeader = trimmed.replace(Regex("""^#+\s*"""), "")
+                            .replace("[", "").replace("]", "").trim()
+                        withStyle(SpanStyle(fontWeight = FontWeight.Bold, color = primaryColor)) {
+                            append(cleanHeader)
+                        }
+                    }
+                    trimmed.startsWith("*") || trimmed.startsWith("-") -> {
+                        append("• ")
+                        val body = trimmed.substring(1).trim()
+                        appendMarkdownLine(this, body)
+                    }
+                    else -> {
+                        appendMarkdownLine(this, trimmed)
+                    }
+                }
+            }
+        }
+    }
+
+    Text(
+        text = annotatedString,
+        fontSize = 13.sp,
+        lineHeight = 19.sp,
+        color = MaterialTheme.colorScheme.onSurface
+    )
+}
+
+private fun appendMarkdownLine(builder: AnnotatedString.Builder, line: String) {
+    val parts = line.split("**")
+    parts.forEachIndexed { index, part ->
+        if (part.isNotEmpty()) {
+            if (index % 2 == 1) { // Odd index = inside **bold**
+                builder.withStyle(SpanStyle(fontWeight = FontWeight.Bold)) {
+                    append(part)
+                }
+            } else {
+                builder.append(part)
+            }
+        }
+    }
 }

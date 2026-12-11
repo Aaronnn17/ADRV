@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="abono_torno"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_torno_short"
+        android:shortcutLongLabel="@string/shortcut_torno_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.example.adrv"
+            android:targetClass="com.example.adrv.MainActivity">
+            <extra android:name="open_torno" android:value="true" />
+        </intent>
+    </shortcut>
+</shortcuts>
