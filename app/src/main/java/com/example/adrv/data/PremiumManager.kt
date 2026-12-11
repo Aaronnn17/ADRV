@@ -72,7 +72,7 @@ class PremiumManager(context: Context) {
     fun activateWithCode(code: String): Boolean {
         val cleanInput = code.trim().uppercase()
         val secretPromoCode = com.example.adrv.BuildConfig.PREMIUM_PROMO_CODE.trim().uppercase()
-        if (cleanInput == secretPromoCode || cleanInput == "VALLEKAS1924") {
+        if (cleanInput.isNotBlank() && cleanInput == secretPromoCode) {
             setPremiumStatus(true)
             return true
         }
