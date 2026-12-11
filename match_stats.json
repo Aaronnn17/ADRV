@@ -142,15 +142,15 @@
             "estadistica": "Disparos",
             "media_local": "10.9",
             "local": "163",
-            "visitante": "164",
-            "media_visitante": "10.9"
+            "visitante": "176",
+            "media_visitante": "11.7"
         },
         {
             "estadistica": "Disparos a puerta",
             "media_local": "5.4",
             "local": "81",
-            "visitante": "70",
-            "media_visitante": "4.7"
+            "visitante": "75",
+            "media_visitante": "5"
         },
         {
             "estadistica": "Precisión de disparo",
@@ -161,8 +161,8 @@
             "estadistica": "Pases totales",
             "media_local": "541.5",
             "local": "8,123",
-            "visitante": "6,079",
-            "media_visitante": "405.3"
+            "visitante": "6,429",
+            "media_visitante": "428.6"
         },
         {
             "estadistica": "Precisión en los pases",
@@ -173,27 +173,27 @@
             "estadistica": "Córners",
             "media_local": "6.6",
             "local": "99",
-            "visitante": "79",
-            "media_visitante": "5.3"
+            "visitante": "81",
+            "media_visitante": "5.4"
         },
         {
             "estadistica": "Faltas",
             "media_local": "11.6",
             "local": "174",
-            "visitante": "167",
-            "media_visitante": "11.1"
+            "visitante": "182",
+            "media_visitante": "12.1"
         },
         {
             "estadistica": "Fuera de juego",
             "media_local": "2.2",
             "local": "33",
-            "visitante": "24",
-            "media_visitante": "1.6"
+            "visitante": "28",
+            "media_visitante": "1.9"
         },
         {
             "estadistica": "Tarjetas amarillas",
             "local": "35",
-            "visitante": "32"
+            "visitante": "33"
         },
         {
             "estadistica": "Tarjetas rojas",
