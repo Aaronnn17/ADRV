@@ -1,0 +1,57 @@
+name: Compilar y Publicar APK Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+jobs:
+  build-apk:
+    name: Compilar APK con Secreto
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout del Repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Java JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'zulu'
+          java-version: '17'
+          cache: 'gradle'
+
+      - name: Crear local.properties con Secreto
+        run: |
+          echo "sdk.dir=$ANDROID_HOME" > local.properties
+          echo "PREMIUM_PROMO_CODE=${{ secrets.PREMIUM_PROMO_CODE }}" >> local.properties
+
+      - name: Dar permisos de ejecución a Gradle Wrapper
+        run: chmod +x gradlew
+
+      - name: Compilar APK Release
+        run: ./gradlew :app:assembleRelease
+
+      - name: Renombrar APK compilado
+        run: |
+          cp app/build/outputs/apk/release/app-release.apk ADRV-v0.6.0.apk
+
+      - name: Crear Release en GitHub
+        uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/') || github.event_name == 'workflow_dispatch'
+        with:
+          name: ADRV v0.6.0
+          tag_name: ${{ github.ref_name }}
+          draft: false
+          prerelease: false
+          files: ADRV-v0.6.0.apk
+          body: |
+            🚀 **Novedades de ADRV v0.6.0:**
+            
+            * 💳 **Abono Digital Pro & Multi-Carnet:** Guarda múltiples carnets familiares y elige entre 6 skins coleccionables.
+            * 📱 **Widgets para la Pantalla de Inicio:** Widget de Próximo Partido y Mini-Clasificación de 5 equipos en formato compacto.
+            * 🎨 **Personalización Exclusiva:** Modo Oscuro AMOLED (Negro Puro) y selector de 11 Escudos Históricos del Rayo Vallecano.
+            * ⚡ **Acceso Rápido:** Acceso directo desde la pantalla de inicio con apertura instantánea del pase a brillo máximo.
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
