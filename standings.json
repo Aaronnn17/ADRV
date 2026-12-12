@@ -122,13 +122,13 @@
             "teamName": "Deportivo Alavés",
             "shortName": "Alavés",
             "crest": "https://crests.football-data.org/263.png",
-            "playedGames": 15,
+            "playedGames": 16,
             "won": 5,
-            "draw": 5,
+            "draw": 6,
             "lost": 5,
-            "points": 20,
-            "goalsFor": 22,
-            "goalsAgainst": 21,
+            "points": 21,
+            "goalsFor": 25,
+            "goalsAgainst": 24,
             "goalDifference": 1
         },
         {
@@ -231,6 +231,20 @@
         },
         {
             "position": 17,
+            "teamName": "Levante UD",
+            "shortName": "Levante",
+            "crest": "https://crests.football-data.org/88.png",
+            "playedGames": 16,
+            "won": 2,
+            "draw": 7,
+            "lost": 7,
+            "points": 13,
+            "goalsFor": 22,
+            "goalsAgainst": 30,
+            "goalDifference": -8
+        },
+        {
+            "position": 18,
             "teamName": "Getafe CF",
             "shortName": "Getafe",
             "crest": "https://crests.football-data.org/82.png",
@@ -242,20 +256,6 @@
             "goalsFor": 8,
             "goalsAgainst": 24,
             "goalDifference": -16
-        },
-        {
-            "position": 18,
-            "teamName": "Levante UD",
-            "shortName": "Levante",
-            "crest": "https://crests.football-data.org/88.png",
-            "playedGames": 15,
-            "won": 2,
-            "draw": 6,
-            "lost": 7,
-            "points": 12,
-            "goalsFor": 19,
-            "goalsAgainst": 27,
-            "goalDifference": -8
         },
         {
             "position": 19,

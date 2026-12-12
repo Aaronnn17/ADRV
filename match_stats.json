@@ -45,6 +45,13 @@
     "racha_ultimos_partidos": {
         "local": [
             {
+                "fecha": "12/12/26",
+                "local": "VIL",
+                "resultado": "0 - 0",
+                "visitante": "RAY",
+                "estado": "E"
+            },
+            {
                 "fecha": "5/12/26",
                 "local": "VIL",
                 "resultado": "3 - 1",
@@ -71,16 +78,16 @@
                 "resultado": "2 - 0",
                 "visitante": "GET",
                 "estado": "V"
-            },
-            {
-                "fecha": "30/10/26",
-                "local": "VIL",
-                "resultado": "0 - 1",
-                "visitante": "ESP",
-                "estado": "D"
             }
         ],
         "visitante": [
+            {
+                "fecha": "12/12/26",
+                "local": "VIL",
+                "resultado": "0 - 0",
+                "visitante": "RAY",
+                "estado": "E"
+            },
             {
                 "fecha": "9/12/26",
                 "local": "RAY",
@@ -107,13 +114,6 @@
                 "local": "RAY",
                 "resultado": "0 - 1",
                 "visitante": "VAL",
-                "estado": "D"
-            },
-            {
-                "fecha": "8/11/26",
-                "local": "RSO",
-                "resultado": "1 - 0",
-                "visitante": "RAY",
                 "estado": "D"
             }
         ]
