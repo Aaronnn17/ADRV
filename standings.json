@@ -77,6 +77,20 @@
         },
         {
             "position": 6,
+            "teamName": "Villarreal CF",
+            "shortName": "Villarreal",
+            "crest": "https://crests.football-data.org/94.png",
+            "playedGames": 16,
+            "won": 7,
+            "draw": 3,
+            "lost": 6,
+            "points": 24,
+            "goalsFor": 26,
+            "goalsAgainst": 20,
+            "goalDifference": 6
+        },
+        {
+            "position": 7,
             "teamName": "Athletic Club",
             "shortName": "Athletic",
             "crest": "https://crests.football-data.org/77.png",
@@ -90,7 +104,7 @@
             "goalDifference": 9
         },
         {
-            "position": 7,
+            "position": 8,
             "teamName": "Real Sociedad de Fútbol",
             "shortName": "Real Sociedad",
             "crest": "https://crests.football-data.org/92.png",
@@ -102,20 +116,6 @@
             "goalsFor": 26,
             "goalsAgainst": 34,
             "goalDifference": -8
-        },
-        {
-            "position": 8,
-            "teamName": "Villarreal CF",
-            "shortName": "Villarreal",
-            "crest": "https://crests.football-data.org/94.png",
-            "playedGames": 15,
-            "won": 6,
-            "draw": 3,
-            "lost": 6,
-            "points": 21,
-            "goalsFor": 24,
-            "goalsAgainst": 20,
-            "goalDifference": 4
         },
         {
             "position": 9,
@@ -178,14 +178,14 @@
             "teamName": "Rayo Vallecano de Madrid",
             "shortName": "Rayo Vallecano",
             "crest": "https://crests.football-data.org/87.png",
-            "playedGames": 15,
+            "playedGames": 16,
             "won": 5,
             "draw": 3,
-            "lost": 7,
+            "lost": 8,
             "points": 18,
             "goalsFor": 18,
-            "goalsAgainst": 28,
-            "goalDifference": -10
+            "goalsAgainst": 30,
+            "goalDifference": -12
         },
         {
             "position": 14,
