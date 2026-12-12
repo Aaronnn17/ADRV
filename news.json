@@ -1,7 +1,21 @@
 {
-    "updatedAt": "2026-12-12T23:00:53.638872",
+    "updatedAt": "2026-12-12T23:15:55.835819",
     "totalNews": 60,
     "news": [
+        {
+            "id": "26aa7f45-8d08-412a-a1e6-4eb5a888e077",
+            "title": "Beñat San José: La clave ha sido que no hemos metido las ocasiones que creamos",
+            "link": "https://www.rayovallecano.es/noticias/benat-san-jose-la-clave-ha-sido-que-no-hemos-metido-las-ocasiones-que-creamos",
+            "published": "Sat, 12 Dec 2026 22:33:17 +0000",
+            "summary": "Rueda de prensa de Beñat San José tras el Villarreal CF 2 - Rayo Vallecano 0",
+            "content": "<p style=\"text-align: justify;\">Valoraciones de Beñat San José en rueda de prensa tras el Villarreal CF 2 - Rayo Vallecano 0 correspondiente a la jornada 16 de LALIGA EA SPORTS.</p>",
+            "categories": [
+                "primer equipo",
+                "Ruedas de prensa"
+            ],
+            "image": "https://statics-maker.llt-services.com/ray/images/2026/12/12/original/0d7bdc84-56be-47b0-a4af-202feaae9ac4-697.jpg",
+            "fuente": "Oficial"
+        },
         {
             "id": "https://unionrayo.es/oscar-valentin-tras-el-rayo-0-2-villarreal-cada-partido-en-este-club-para-mi-es-un-regalo/",
             "title": "Óscar Valentín, tras el Villarreal 2-0 Rayo: «Cada partido en este club para mí es un regalo»",
@@ -14,6 +28,20 @@
             ],
             "image": "",
             "fuente": "Unión Rayo"
+        },
+        {
+            "id": "a9a96257-4db0-4e40-b0fd-cdb4240c83a1",
+            "title": "Villarreal CF 2 - Rayo Vallecano 0",
+            "link": "https://www.rayovallecano.es/noticias/villarreal-cf-2-rayo-vallecano-0",
+            "published": "Sat, 12 Dec 2026 19:00:00 +0000",
+            "summary": "",
+            "content": "<p style=\"text-align: justify;\">El Villarreal CF se impuso por 2-0 al Rayo Vallecano en partido de la jornada 16 de LALIGA EA SPORTS disputado en el Estadio de la Cerámica.</p>\n<p style=\"text-align: justify;\">Partido muy intenso en el que ambos conjuntos buscarían el gol desde el inicio. El primero en llegar a la meta rival sería el Rayo por mediación de Andrei Ratiu en un remate que se marcharía alto tras un pase de Álvaro García. Poco despúes el propio Álvaro lo intentaría desde la frontal, pero sería el Villarreal el que encontraría el camino del gol en el minuto 18. Pepe ponía el 1-0 con una gran definición ante la salida de Emil Audero.</p>\n<p style=\"text-align: justify;\">La pegada le daba a los locales la ventaja ante el equipo de Beñat San José. Andrei en un disparo que se marchó por muy poco y Pedro en un remate desde la frontal seguirían intentándolo en una primera parte que se cerraría con una triple buena intervención de Emil Audero.</p>\n<p style=\"text-align: justify;\">Tras el descanso, volvería a ser el Rayo el que generaría peligro sobre la meta del Villarreal buscando las tablas en el marcador. Isi, Pedro, Nteka y Lejeune estarían muy cerca del objetivo, pero el gol no llegó.</p>\n<p style=\"text-align: justify;\">Ya en el tramo final del choque, Pedro veía la segunda amarilla  (min.80) y Gueye cerraba el partido con el segundo tanto local, en el tiempo de añadido.</p>",
+            "categories": [
+                "primer equipo",
+                "Crónica"
+            ],
+            "image": "https://statics-maker.llt-services.com/ray/images/2026/12/12/original/75419f81-c3eb-4b1c-b851-a06d99b4a1e3-667.jpg",
+            "fuente": "Oficial"
         },
         {
             "id": "https://unionrayo.es/emil-audero-tras-el-villarreal-2-0-rayo-tenemos-que-seguir-trabajando-y-creyendo-en-lo-que-hacemos/",
@@ -655,30 +683,6 @@
             "content": "<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">El Rayo Vallecano decreta tres días de luto oficial en señal de duelo y respeto por el fallecimiento de Jesús de Miguel Alameda. </span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Durante este periodo, las banderas de nuestras instalaciones ondearán a media asta como muestra de condolencia y solidaridad con su familia, allegados y el CD Tenerife.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\"> Descanse en paz.</span></p>",
             "categories": [],
             "image": "https://statics-maker.llt-services.com/ray/images/2026/11/03/original/20062695-288b-420c-b436-85f0fae28341-909.jpg",
-            "fuente": "Oficial"
-        },
-        {
-            "id": "c9d85714-062b-4266-b918-b3d96b8b4bd1",
-            "title": "Beñat San José: Muy felices por la victoria. Hicimos un partido muy completo",
-            "link": "https://www.rayovallecano.es/noticias/benat-san-jose-muy-felices-por-la-victoria-hicimos-un-partido-muy-completo",
-            "published": "Sun, 01 Nov 2026 00:43:36 +0000",
-            "summary": "",
-            "content": "<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Valoraciones de Beñat San José en rueda de prensa tras el Rayo Vallecano 3 - RC Celta 0, en partido de la jornada 11 de LALIGA EA SPORTS.</span></p>",
-            "categories": [],
-            "image": "https://statics-maker.llt-services.com/ray/images/2026/11/01/original/55a5108e-4ad9-4ce5-98a1-4e5bdc209134-980.jpg",
-            "fuente": "Oficial"
-        },
-        {
-            "id": "8be7233a-8016-4384-af3a-ab05551ff341",
-            "title": "Rayo Vallecano 3 - RC Celta 0",
-            "link": "https://www.rayovallecano.es/noticias/rayo-vallecano-3-rc-celta-0",
-            "published": "Sat, 31 Oct 2026 21:30:00 +0000",
-            "summary": "Victoria en Vallecas con dos goles de Jorge de Frutos y otro de Unai López.",
-            "content": "<p style=\"text-align: justify;\">Gran victoria del <strong>Rayo Vallecano </strong>por 3-0 ante el <strong>RC Celta</strong> en partido de la jornada 11 de <strong>LALIGA EA SPORTS</strong> disputado en <strong>Vallecas</strong>. </p>\n<p style=\"text-align: justify;\">Sólido triunfo del equipo de Beñat San José en un encuentro que el Rayo dominó desde el principio. En el minuto 15, <strong>Camello</strong> obligaba a Radu a sacar la primera gran ocación del choque.</p>\n<p style=\"text-align: justify;\">El dominio rayista seguiría creciendo con el paso de los minutos, hasta que en el 35 <strong>De Frutos</strong> lograba abrir el marcador tras un pase de <strong>Sergio Camello</strong>.</p>\n<p style=\"text-align: justify;\">Tras el descanso, <strong>De Frutos</strong> volvería a ser protagonista por partida doble. Primero en una ocasión que no entraría por poco y posteriormente por una de las acciones más brillanes del partido. Tras una jugada llena de calidad de <strong>Andrei Ratiu</strong>, el delantero segoviano subía el 2-0 con un gran disparo (min.54).</p>\n<p style=\"text-align: justify;\">El Celta no encontraría respuesta al juego de un Rayo que concedería muy poco atrás. Una buena mano de Audero y un remate de Tsitaishvili serían el preámbulo de otro gran gol en Vallecas. En el minuto 73, <strong>Unai López</strong> firmaba un golazo con una jugada que le define. Control, visión y calidad en el remate desde fuera del área.</p>\n<p style=\"text-align: justify;\">Isi pudo poco después poner el broche del cuarto tanto, pero finalmente el marcador no se volvería a mover.</p>\n<p> </p>\n<p> </p>",
-            "categories": [
-                "Crónica"
-            ],
-            "image": "https://statics-maker.llt-services.com/ray/images/2026/11/01/original/4580b58e-0043-4dd2-b7e1-596e4ad5ce64-920.png",
             "fuente": "Oficial"
         },
         {
