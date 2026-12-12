@@ -46,6 +46,13 @@
         ],
         "visitante": [
             {
+                "fecha": "12/12/26",
+                "local": "MGA",
+                "resultado": "0 - 0",
+                "visitante": "BAR",
+                "estado": "E"
+            },
+            {
                 "fecha": "7/12/26",
                 "local": "SEV",
                 "resultado": "6 - 1",
@@ -71,13 +78,6 @@
                 "local": "MGA",
                 "resultado": "1 - 2",
                 "visitante": "RAC",
-                "estado": "D"
-            },
-            {
-                "fecha": "31/10/26",
-                "local": "BET",
-                "resultado": "2 - 1",
-                "visitante": "MGA",
                 "estado": "D"
             }
         ]
