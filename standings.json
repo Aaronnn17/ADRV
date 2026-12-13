@@ -24,14 +24,14 @@
             "teamName": "Real Madrid CF",
             "shortName": "Real Madrid",
             "crest": "https://crests.football-data.org/86.png",
-            "playedGames": 16,
-            "won": 12,
+            "playedGames": 17,
+            "won": 13,
             "draw": 1,
             "lost": 3,
-            "points": 37,
-            "goalsFor": 39,
+            "points": 40,
+            "goalsFor": 44,
             "goalsAgainst": 14,
-            "goalDifference": 25
+            "goalDifference": 30
         },
         {
             "position": 3,
@@ -164,14 +164,14 @@
             "teamName": "CA Osasuna",
             "shortName": "Osasuna",
             "crest": "https://crests.football-data.org/79.png",
-            "playedGames": 15,
+            "playedGames": 16,
             "won": 5,
             "draw": 4,
-            "lost": 6,
+            "lost": 7,
             "points": 19,
             "goalsFor": 16,
-            "goalsAgainst": 24,
-            "goalDifference": -8
+            "goalsAgainst": 29,
+            "goalDifference": -13
         },
         {
             "position": 13,
