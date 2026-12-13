@@ -85,12 +85,12 @@
     "estadisticas_temporada": [
         {
             "estadistica": "Posesión",
-            "local": "51%",
+            "local": "50%",
             "visitante": "49%"
         },
         {
             "estadistica": "Goles",
-            "media_local": "1.2",
+            "media_local": "1.1",
             "local": "18",
             "visitante": "13",
             "media_visitante": "0.9"
@@ -104,27 +104,27 @@
         },
         {
             "estadistica": "Disparos",
-            "media_local": "11.7",
-            "local": "176",
+            "media_local": "11.6",
+            "local": "186",
             "visitante": "129",
             "media_visitante": "8.6"
         },
         {
             "estadistica": "Disparos a puerta",
-            "media_local": "5",
-            "local": "75",
+            "media_local": "4.8",
+            "local": "77",
             "visitante": "49",
             "media_visitante": "3.3"
         },
         {
             "estadistica": "Precisión de disparo",
-            "local": "42%",
+            "local": "41%",
             "visitante": "37%"
         },
         {
             "estadistica": "Pases totales",
-            "media_local": "428.5",
-            "local": "6,428",
+            "media_local": "422.3",
+            "local": "6,756",
             "visitante": "7,006",
             "media_visitante": "467.1"
         },
@@ -136,32 +136,32 @@
         {
             "estadistica": "Córners",
             "media_local": "5.4",
-            "local": "81",
+            "local": "86",
             "visitante": "76",
             "media_visitante": "5.1"
         },
         {
             "estadistica": "Faltas",
             "media_local": "12.1",
-            "local": "182",
+            "local": "194",
             "visitante": "166",
             "media_visitante": "11.1"
         },
         {
             "estadistica": "Fuera de juego",
-            "media_local": "1.9",
-            "local": "28",
+            "media_local": "1.8",
+            "local": "29",
             "visitante": "31",
             "media_visitante": "2.1"
         },
         {
             "estadistica": "Tarjetas amarillas",
-            "local": "33",
+            "local": "35",
             "visitante": "34"
         },
         {
             "estadistica": "Tarjetas rojas",
-            "local": "2",
+            "local": "3",
             "visitante": "1"
         }
     ],
