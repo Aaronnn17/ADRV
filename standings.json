@@ -77,6 +77,20 @@
         },
         {
             "position": 6,
+            "teamName": "Real Sociedad de Fútbol",
+            "shortName": "Real Sociedad",
+            "crest": "https://crests.football-data.org/92.png",
+            "playedGames": 17,
+            "won": 8,
+            "draw": 1,
+            "lost": 8,
+            "points": 25,
+            "goalsFor": 28,
+            "goalsAgainst": 34,
+            "goalDifference": -6
+        },
+        {
+            "position": 7,
             "teamName": "Athletic Club",
             "shortName": "Athletic",
             "crest": "https://crests.football-data.org/77.png",
@@ -90,7 +104,7 @@
             "goalDifference": 9
         },
         {
-            "position": 7,
+            "position": 8,
             "teamName": "Villarreal CF",
             "shortName": "Villarreal",
             "crest": "https://crests.football-data.org/94.png",
@@ -102,20 +116,6 @@
             "goalsFor": 26,
             "goalsAgainst": 20,
             "goalDifference": 6
-        },
-        {
-            "position": 8,
-            "teamName": "Real Sociedad de Fútbol",
-            "shortName": "Real Sociedad",
-            "crest": "https://crests.football-data.org/92.png",
-            "playedGames": 16,
-            "won": 7,
-            "draw": 1,
-            "lost": 8,
-            "points": 22,
-            "goalsFor": 26,
-            "goalsAgainst": 34,
-            "goalDifference": -8
         },
         {
             "position": 9,
@@ -248,14 +248,14 @@
             "teamName": "Getafe CF",
             "shortName": "Getafe",
             "crest": "https://crests.football-data.org/82.png",
-            "playedGames": 15,
+            "playedGames": 16,
             "won": 3,
             "draw": 4,
-            "lost": 8,
+            "lost": 9,
             "points": 13,
             "goalsFor": 8,
-            "goalsAgainst": 24,
-            "goalDifference": -16
+            "goalsAgainst": 26,
+            "goalDifference": -18
         },
         {
             "position": 19,
