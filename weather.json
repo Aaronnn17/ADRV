@@ -1,5 +1,5 @@
 {
-    "actualizado_en": "2026-12-15T16:01:35.509550+01:00",
+    "actualizado_en": "2026-12-15T16:31:13.380883+01:00",
     "disponible": true,
     "partido": {
         "id": "match_564795",
@@ -39,7 +39,7 @@
         "temp_min": 4.5,
         "sensacion_max": 6.8,
         "sensacion_min": 1.9,
-        "prob_lluvia_max": 28,
+        "prob_lluvia_max": 37,
         "precipitacion_total_mm": 0.3,
         "viento_max_kmh": 23.7,
         "rachas_max_kmh": 55.1,
@@ -56,7 +56,7 @@
             "temperatura": 10.3,
             "sensacion_termica": 5.7,
             "humedad": 54,
-            "probabilidad_lluvia": 14,
+            "probabilidad_lluvia": 10,
             "precipitacion_mm": 0.0,
             "lluvia_mm": 0.0,
             "chubascos_mm": 0.0,
@@ -78,7 +78,7 @@
             "temperatura": 11.5,
             "sensacion_termica": 6.0,
             "humedad": 46,
-            "probabilidad_lluvia": 13,
+            "probabilidad_lluvia": 11,
             "precipitacion_mm": 0.0,
             "lluvia_mm": 0.0,
             "chubascos_mm": 0.0,
