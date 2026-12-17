@@ -1,7 +1,21 @@
 {
-    "updatedAt": "2026-12-17T11:00:53.853177",
+    "updatedAt": "2026-12-17T11:30:48.965585",
     "totalNews": 60,
     "news": [
+        {
+            "id": "c7dcb4b9-ad05-42ce-ac49-b9e87f72d30e",
+            "title": "Entradas para el Rayo Vallecano - Málaga CF",
+            "link": "https://www.rayovallecano.es/noticias/entradas-para-el-rayo-vallecano-malaga-cf-2026",
+            "published": "Thu, 17 Dec 2026 11:06:04 +0000",
+            "summary": "Domingo 20 de diciembre a las 14:00 horas.",
+            "content": "<p style=\"text-align: justify;\">Información sobre las entradas para el Rayo Vallecano-Málaga CF, correspondiente a la jornada 17 de LALIGA EA SPORTS, que se disputará el domingo 20 de diciembre a las 14:00 horas en el Estadio de Vallecas.</p>",
+            "categories": [
+                "afición",
+                "entradas"
+            ],
+            "image": "https://statics-maker.llt-services.com/ray/images/2025/08/29/original/d9d97791-8413-44ae-9474-a8fc7fee9392-110.jpg",
+            "fuente": "Oficial"
+        },
         {
             "id": "https://unionrayo.es/las-penas-del-rayo-ofrecen-ayuda-a-los-abonados-para-solicitar-la-devolucion-del-dinero-de-butarque/",
             "title": "Las peñas del Rayo ofrecen ayuda a los abonados para solicitar la devolución del dinero de Butarque",
@@ -662,19 +676,6 @@
             "content": "<p style=\"text-align: justify;\">Rueda de prensa de Beñat San José tras el Real Sociedad 1 - Rayo Vallecano 0.</p>",
             "categories": [],
             "image": "https://statics-maker.llt-services.com/ray/images/2026/11/08/original/b113529f-52dd-481f-8237-7f611c759e3b-312.jpg",
-            "fuente": "Oficial"
-        },
-        {
-            "id": "763475de-70ea-48d4-bcf5-db00fcda4bb2",
-            "title": "Real Sociedad 1 - Rayo Vallecano 0",
-            "link": "https://www.rayovallecano.es/noticias/real-sociedad-1-rayo-vallecano-0",
-            "published": "Sun, 08 Nov 2026 23:47:46 +0000",
-            "summary": "Un gol de Oskarsson decide el encuentro.",
-            "content": "<p style=\"text-align: justify;\">Derrota del Rayo Vallecano por 1-0 ante la Real Sociedad en partido de la jornada 12 de LALIGA EA SPORTS disputado en Anoeta.</p>\n<p style=\"text-align: justify;\">Partido en el que se rindió homenaje a Jesús de Miguel con un emotivo minuto de silencio antes de un encuentro en el que se detuvo el juego en el minuto 9 en su recuerdo.</p>\n<p style=\"text-align: justify;\">En lo futbolístico, el Rayo tendría las mejores ocasiones del partido pero sin el acierto necesario de cara a gol.</p>\n<p style=\"text-align: justify;\">En el primer tiempo, la igualdad sería la nota predominante. Jorge de Frutos firmaría la más ocasión clara en un remate de voela que no cogió puerta.</p>\n<p style=\"text-align: justify;\">En el segundo tiempo se decidiría el choque. Cerca de la hora de juego, el equipo de Beñat San José generaría dos opciones muy claras para marcar. Primero De Frutos y luego Pedro Díaz, pudiero adelantar al Rayo. Poco después, llegaría el gol local. En el minuto 67, Oskarsson acertaba en una contra.</p>\n<p style=\"text-align: justify;\">Cambios en el Rayo y más ocasones hasta el final. Mujaid, Lejeune e Isi pudieron conseguir el empate, pero faltó el acierto final.</p>\n<p> </p>\n<p> </p>",
-            "categories": [
-                "Crónica"
-            ],
-            "image": "https://statics-maker.llt-services.com/ray/images/2026/11/08/original/25c81fec-2253-4677-8178-f4088cc080ce-654.jpg",
             "fuente": "Oficial"
         },
         {
