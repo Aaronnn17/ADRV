@@ -1,7 +1,20 @@
 {
-    "updatedAt": "2026-12-18T16:31:29.280777",
+    "updatedAt": "2026-12-18T17:00:54.133861",
     "totalNews": 60,
     "news": [
+        {
+            "id": "55801bf8-3cf3-4381-aceb-47369251ce09",
+            "title": "Presentación del VII Villa de Vallecas Femenino",
+            "link": "https://www.rayovallecano.es/noticias/presentacion-del-vii-villa-de-vallecas-femenino",
+            "published": "Fri, 18 Dec 2026 16:24:16 +0000",
+            "summary": "El triangular, que enfrentará a Rayo Vallecano, Atlético de Madrid y Real Madrid, se disputará el 21 de diciembre en el Estadio de Vallecas.",
+            "content": "<p class=\"MsoNormal\" style=\"text-align: justify;\"><span lang=\"ES-TRAD\" style=\"font-family: 'Lato',sans-serif; mso-bidi-font-family: 'Times New Roman'; color: black; mso-fareast-language: ES-TRAD;\">El Estadio de Vallecas acogerá el próximo lunes, 21 de diciembre el <strong>VII Torneo Villa de Vallecas Femenino</strong>, un torneo triangular de fútbol femenino de carácter benéfico en el que participarán <strong>Fundación Rayo Vallecano</strong>, <strong>Real Madrid </strong>y <strong>Atlético de Madrid</strong>. La competición, que se celebra en el marco de colaboración entre el Ayuntamiento de Madrid y el Rayo Vallecano, comenzará a las 16:00 horas y tendrá una entrada solidaria de <strong>3 euros</strong>, destinada a dos proyectos sociales vinculados al distrito.</span></p>\n<p class=\"MsoNormal\" style=\"text-align: justify;\"><span lang=\"ES-TRAD\" style=\"font-family: 'Lato',sans-serif; mso-bidi-font-family: 'Times New Roman'; color: black; mso-fareast-language: ES-TRAD;\">El torneo se desarrollará a lo largo de la tarde con tres encuentros. El primero se disputará entre Fundación Rayo Vallecano y Real Madrid, entre las 16:00 y las 17:00 horas. A continuación, de 17:30 a 19:00h h, jugarán Real Madrid y Atlético de Madrid y el tercer partido, entre la Fundación Rayo Vallecano y el Atlético de Madrid, tendrá lugar de 19:00 a 20:30 h. Las entradas podrán adquirirse en las <strong>taquillas centrales</strong> del Estadio de Vallecas <strong>a partir de las 15:00 h</strong> del mismo día de la competición.</span></p>\n<p class=\"MsoNormal\" style=\"text-align: justify;\"><span lang=\"ES-TRAD\" style=\"font-family: 'Lato',sans-serif; mso-bidi-font-family: 'Times New Roman'; color: black; mso-fareast-language: ES-TRAD;\">Como en ediciones anteriores, la recaudación del VII Trofeo Villa de Vallecas tendrá fines solidarios y en esta edición beneficiará a la <strong>parroquia de San Pedro Ad Víncula</strong> y al proyecto ‘Camino de la Esperanza’, del <strong>Hospital Universitario Infanta Leonor</strong>.</span></p>",
+            "categories": [
+                "club"
+            ],
+            "image": "https://statics-maker.llt-services.com/ray/images/2026/12/18/original/0bd34f5c-b19f-4500-8a5f-873397be87de-596.jpg",
+            "fuente": "Oficial"
+        },
         {
             "id": "https://unionrayo.es/lejeune-estara-entre-dos-y-tres-semanas-de-baja-y-alemao-es-duda-ante-el-malaga/",
             "title": "Lejeune estará entre dos y tres semanas de baja y Alemão es duda ante el Málaga",
@@ -666,17 +679,6 @@
             "content": "<p style=\"text-align: justify;\"><strong>Andrei Ratiu, Jorge de Frutos y Giorgi Tsitaishvili  </strong>han sido convocados por sus respectivas selecciones nacionales para la disputa de partidos oficiales.</p>\n<p style=\"text-align: justify;\"><strong>Andrei Ratiu</strong> convocado por la selección de<strong> Rumanía </strong>para dos partidos de la UEFA NATIONS LEAGUE.</p>\n<ul>\n<li style=\"text-align: justify;\">Rumanía - Polonia: 14 de noviembre a las 20:45 horas.</li>\n<li style=\"text-align: justify;\">Bosnia-Herzegovina - Rumanía: 17 de noviembre a las 20:45 horas.</li>\n</ul>\n<p style=\"text-align: justify;\"><strong>Jorge de Frutos </strong>convocado por la selección de<strong> España </strong>para dos partidos de la UEFA NATIONS LEAGUE.</p>\n<ul>\n<li style=\"text-align: justify;\">República Checa - España: 12 de noviembre a las 20:45 horas.</li>\n<li style=\"text-align: justify;\">España - Inglaterra: 15 de noviembre a las 20:45 horas.</li>\n</ul>\n<p style=\"text-align: justify;\"><strong>Giorgi Tsitaishvili </strong>convocado con la selección de<strong> Georgia </strong>para dos partidos de la UEFA NATIONS LEAGUE.</p>\n<ul>\n<li style=\"text-align: justify;\">Georgia - Hungría: 14 de noviembre a las 18:00 horas.</li>\n<li style=\"text-align: justify;\">Ucrania - Georgia: 17 de noviembre a las 20:45 horas.</li>\n</ul>\n<p style=\"text-align: justify;\">Os deseamos suerte en vuestros partidos.</p>",
             "categories": [],
             "image": "https://statics-maker.llt-services.com/ray/images/2026/11/10/original/74ec630f-3440-46bc-bde6-b421f345934e-636.jpg",
-            "fuente": "Oficial"
-        },
-        {
-            "id": "cd5b39b2-1737-46c9-82b9-3b0b10520765",
-            "title": "Beñat San José: Creo que no merecimos la derrota",
-            "link": "https://www.rayovallecano.es/noticias/benat-san-jose-creo-que-no-merecimos-la-derrota",
-            "published": "Sun, 08 Nov 2026 23:57:29 +0000",
-            "summary": "",
-            "content": "<p style=\"text-align: justify;\">Rueda de prensa de Beñat San José tras el Real Sociedad 1 - Rayo Vallecano 0.</p>",
-            "categories": [],
-            "image": "https://statics-maker.llt-services.com/ray/images/2026/11/08/original/b113529f-52dd-481f-8237-7f611c759e3b-312.jpg",
             "fuente": "Oficial"
         },
         {
