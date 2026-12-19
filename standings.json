@@ -77,6 +77,20 @@
         },
         {
             "position": 6,
+            "teamName": "Villarreal CF",
+            "shortName": "Villarreal",
+            "crest": "https://crests.football-data.org/94.png",
+            "playedGames": 17,
+            "won": 8,
+            "draw": 3,
+            "lost": 6,
+            "points": 27,
+            "goalsFor": 29,
+            "goalsAgainst": 21,
+            "goalDifference": 8
+        },
+        {
+            "position": 7,
             "teamName": "Real Sociedad de Fútbol",
             "shortName": "Real Sociedad",
             "crest": "https://crests.football-data.org/92.png",
@@ -90,7 +104,7 @@
             "goalDifference": -6
         },
         {
-            "position": 7,
+            "position": 8,
             "teamName": "Athletic Club",
             "shortName": "Athletic",
             "crest": "https://crests.football-data.org/77.png",
@@ -102,20 +116,6 @@
             "goalsFor": 26,
             "goalsAgainst": 17,
             "goalDifference": 9
-        },
-        {
-            "position": 8,
-            "teamName": "Villarreal CF",
-            "shortName": "Villarreal",
-            "crest": "https://crests.football-data.org/94.png",
-            "playedGames": 16,
-            "won": 7,
-            "draw": 3,
-            "lost": 6,
-            "points": 24,
-            "goalsFor": 26,
-            "goalsAgainst": 20,
-            "goalDifference": 6
         },
         {
             "position": 9,
@@ -178,14 +178,14 @@
             "teamName": "CA Osasuna",
             "shortName": "Osasuna",
             "crest": "https://crests.football-data.org/79.png",
-            "playedGames": 16,
+            "playedGames": 17,
             "won": 5,
             "draw": 4,
-            "lost": 7,
+            "lost": 8,
             "points": 19,
-            "goalsFor": 16,
-            "goalsAgainst": 29,
-            "goalDifference": -13
+            "goalsFor": 17,
+            "goalsAgainst": 32,
+            "goalDifference": -15
         },
         {
             "position": 14,
