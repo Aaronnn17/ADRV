@@ -1,5 +1,5 @@
 {
-    "actualizado_en": "2026-12-19T06:16:20.596648+01:00",
+    "actualizado_en": "2026-12-19T06:31:15.786635+01:00",
     "disponible": true,
     "partido": {
         "id": "match_564795",
@@ -65,7 +65,7 @@
             "rachas_viento_kmh": 37.4,
             "direccion_viento_grados": 251,
             "direccion_viento": "O",
-            "indice_uv": 1.6,
+            "indice_uv": 1.9,
             "visibilidad_km": 24.8,
             "es_dia": true,
             "codigo_wmo": 2,
