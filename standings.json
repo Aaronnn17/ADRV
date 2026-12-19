@@ -10,14 +10,14 @@
             "teamName": "FC Barcelona",
             "shortName": "Barça",
             "crest": "https://crests.football-data.org/81.png",
-            "playedGames": 17,
-            "won": 16,
+            "playedGames": 18,
+            "won": 17,
             "draw": 0,
             "lost": 1,
-            "points": 48,
-            "goalsFor": 68,
+            "points": 51,
+            "goalsFor": 71,
             "goalsAgainst": 18,
-            "goalDifference": 50
+            "goalDifference": 53
         },
         {
             "position": 2,
@@ -94,14 +94,14 @@
             "teamName": "Real Sociedad de Fútbol",
             "shortName": "Real Sociedad",
             "crest": "https://crests.football-data.org/92.png",
-            "playedGames": 17,
+            "playedGames": 18,
             "won": 8,
             "draw": 1,
-            "lost": 8,
+            "lost": 9,
             "points": 25,
             "goalsFor": 28,
-            "goalsAgainst": 34,
-            "goalDifference": -6
+            "goalsAgainst": 37,
+            "goalDifference": -9
         },
         {
             "position": 8,
