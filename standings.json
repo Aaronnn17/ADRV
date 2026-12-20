@@ -38,14 +38,14 @@
             "teamName": "Club Atlético de Madrid",
             "shortName": "Atleti",
             "crest": "https://crests.football-data.org/78.png",
-            "playedGames": 17,
-            "won": 11,
+            "playedGames": 18,
+            "won": 12,
             "draw": 2,
             "lost": 4,
-            "points": 35,
-            "goalsFor": 37,
+            "points": 38,
+            "goalsFor": 39,
             "goalsAgainst": 22,
-            "goalDifference": 15
+            "goalDifference": 17
         },
         {
             "position": 4,
@@ -220,14 +220,14 @@
             "teamName": "RC Celta de Vigo",
             "shortName": "Celta",
             "crest": "https://crests.football-data.org/558.png",
-            "playedGames": 16,
+            "playedGames": 17,
             "won": 2,
             "draw": 8,
-            "lost": 6,
+            "lost": 7,
             "points": 14,
             "goalsFor": 14,
-            "goalsAgainst": 19,
-            "goalDifference": -5
+            "goalsAgainst": 21,
+            "goalDifference": -7
         },
         {
             "position": 17,
