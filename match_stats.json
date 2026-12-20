@@ -1,55 +1,19 @@
 {
-    "match_center_url": "https://www.rayovallecano.es/partidos/temporada-2026-2027-laliga-ea-sports-18-rayo-vallecano-vs-atletico-de-madrid-3096",
+    "match_center_url": "https://www.rayovallecano.es/partidos/temporada-2026-2027-laliga-ea-sports-17-rayo-vallecano-vs-malaga-cf-3088",
     "cara_a_cara": {
-        "victorias_local": "1",
-        "empates": "2",
-        "victorias_visitante": "5"
+        "victorias_local": "0",
+        "empates": "0",
+        "victorias_visitante": "0"
     },
-    "enfrentamientos_recientes": [
-        {
-            "fecha": "15 feb 2026",
-            "local": "Rayo Vallecano",
-            "resultado": "3 - 0",
-            "visitante": "Atlético de Madrid",
-            "competicion": "LALIGA EA SPORTS"
-        },
-        {
-            "fecha": "24 sept 2025",
-            "local": "Atlético de Madrid",
-            "resultado": "3 - 2",
-            "visitante": "Rayo Vallecano",
-            "competicion": "LALIGA EA SPORTS"
-        },
-        {
-            "fecha": "24 abr 2025",
-            "local": "Atlético de Madrid",
-            "resultado": "3 - 0",
-            "visitante": "Rayo Vallecano",
-            "competicion": "LALIGA EA SPORTS"
-        },
-        {
-            "fecha": "22 sept 2024",
-            "local": "Rayo Vallecano",
-            "resultado": "1 - 1",
-            "visitante": "Atlético de Madrid",
-            "competicion": "LALIGA EA SPORTS"
-        },
-        {
-            "fecha": "31 ene 2024",
-            "local": "Atlético de Madrid",
-            "resultado": "2 - 1",
-            "visitante": "Rayo Vallecano",
-            "competicion": "LALIGA EA SPORTS"
-        }
-    ],
+    "enfrentamientos_recientes": [],
     "racha_ultimos_partidos": {
         "local": [
             {
                 "fecha": "20/12/26",
                 "local": "RAY",
-                "resultado": "0 - 0",
+                "resultado": "0 - 1",
                 "visitante": "MGA",
-                "estado": "E"
+                "estado": "D"
             },
             {
                 "fecha": "12/12/26",
@@ -82,39 +46,39 @@
         ],
         "visitante": [
             {
-                "fecha": "13/12/26",
-                "local": "ATM",
-                "resultado": "2 - 2",
-                "visitante": "VAL",
-                "estado": "E"
+                "fecha": "20/12/26",
+                "local": "RAY",
+                "resultado": "0 - 1",
+                "visitante": "MGA",
+                "estado": "V"
             },
             {
-                "fecha": "6/12/26",
-                "local": "ATM",
-                "resultado": "5 - 6",
-                "visitante": "BET",
+                "fecha": "12/12/26",
+                "local": "MGA",
+                "resultado": "0 - 6",
+                "visitante": "BAR",
                 "estado": "D"
             },
             {
-                "fecha": "2/12/26",
-                "local": "BAR",
-                "resultado": "2 - 1",
-                "visitante": "ATM",
+                "fecha": "7/12/26",
+                "local": "SEV",
+                "resultado": "6 - 1",
+                "visitante": "MGA",
                 "estado": "D"
             },
             {
                 "fecha": "28/11/26",
-                "local": "ELC",
-                "resultado": "2 - 3",
-                "visitante": "ATM",
-                "estado": "V"
+                "local": "MGA",
+                "resultado": "3 - 4",
+                "visitante": "ATH",
+                "estado": "D"
             },
             {
                 "fecha": "22/11/26",
-                "local": "GET",
-                "resultado": "0 - 3",
-                "visitante": "ATM",
-                "estado": "V"
+                "local": "OSA",
+                "resultado": "1 - 0",
+                "visitante": "MGA",
+                "estado": "D"
             }
         ]
     },
@@ -122,78 +86,78 @@
         {
             "estadistica": "Posesión",
             "local": "50%",
-            "visitante": "56%"
+            "visitante": "47%"
         },
         {
             "estadistica": "Goles",
             "media_local": "1.1",
             "local": "18",
-            "visitante": "37",
-            "media_visitante": "2.2"
+            "visitante": "13",
+            "media_visitante": "0.8"
         },
         {
             "estadistica": "Goles de penalti",
             "media_local": "0",
             "local": "0",
-            "visitante": "5",
-            "media_visitante": "0.3"
+            "visitante": "1",
+            "media_visitante": "0.1"
         },
         {
             "estadistica": "Disparos",
             "media_local": "11.6",
             "local": "186",
-            "visitante": "200",
-            "media_visitante": "11.8"
+            "visitante": "134",
+            "media_visitante": "8.4"
         },
         {
             "estadistica": "Disparos a puerta",
             "media_local": "4.8",
             "local": "77",
-            "visitante": "99",
-            "media_visitante": "5.8"
+            "visitante": "51",
+            "media_visitante": "3.2"
         },
         {
             "estadistica": "Precisión de disparo",
             "local": "41%",
-            "visitante": "49%"
+            "visitante": "38%"
         },
         {
             "estadistica": "Pases totales",
             "media_local": "422.3",
             "local": "6,756",
-            "visitante": "9,886",
-            "media_visitante": "581.5"
+            "visitante": "7,220",
+            "media_visitante": "451.3"
         },
         {
             "estadistica": "Precisión en los pases",
             "local": "83%",
-            "visitante": "87%"
+            "visitante": "85%"
         },
         {
             "estadistica": "Córners",
             "media_local": "5.4",
             "local": "86",
-            "visitante": "93",
-            "media_visitante": "5.5"
+            "visitante": "78",
+            "media_visitante": "4.9"
         },
         {
             "estadistica": "Faltas",
             "media_local": "12.1",
             "local": "194",
-            "visitante": "182",
-            "media_visitante": "10.7"
+            "visitante": "172",
+            "media_visitante": "10.8"
         },
         {
             "estadistica": "Fuera de juego",
             "media_local": "1.8",
             "local": "29",
-            "visitante": "40",
+            "visitante": "38",
             "media_visitante": "2.4"
         },
         {
             "estadistica": "Tarjetas amarillas",
             "local": "35",
-            "visitante": "37"
+            "visitante": "38"
         },
         {
             "estadistica": "Tarjetas rojas",
