@@ -1,5 +1,5 @@
 {
-    "actualizado_en": "2026-12-20T10:31:17.891594+01:00",
+    "actualizado_en": "2026-12-20T10:46:15.069316+01:00",
     "disponible": true,
     "partido": {
         "id": "match_564795",
@@ -15,8 +15,8 @@
     },
     "hora_partido": {
         "hora": "14:00",
-        "temperatura": 11.9,
-        "sensacion_termica": 7.3,
+        "temperatura": 12.2,
+        "sensacion_termica": 7.7,
         "humedad": 46,
         "probabilidad_lluvia": 0,
         "precipitacion_mm": 0.0,
@@ -35,9 +35,9 @@
         "icono": "clear"
     },
     "resumen_dia": {
-        "temp_max": 11.9,
+        "temp_max": 12.3,
         "temp_min": 5.3,
-        "sensacion_max": 7.3,
+        "sensacion_max": 7.7,
         "sensacion_min": 1.7,
         "prob_lluvia_max": 0,
         "precipitacion_total_mm": 0.0,
@@ -53,8 +53,8 @@
     "evolucion_horaria": [
         {
             "hora": "12:00",
-            "temperatura": 9.0,
-            "sensacion_termica": 5.3,
+            "temperatura": 9.1,
+            "sensacion_termica": 5.4,
             "humedad": 72,
             "probabilidad_lluvia": 0,
             "precipitacion_mm": 0.0,
@@ -75,8 +75,8 @@
         },
         {
             "hora": "13:00",
-            "temperatura": 10.8,
-            "sensacion_termica": 7.0,
+            "temperatura": 10.6,
+            "sensacion_termica": 6.8,
             "humedad": 63,
             "probabilidad_lluvia": 0,
             "precipitacion_mm": 0.0,
@@ -97,8 +97,8 @@
         },
         {
             "hora": "14:00",
-            "temperatura": 11.9,
-            "sensacion_termica": 7.3,
+            "temperatura": 12.2,
+            "sensacion_termica": 7.7,
             "humedad": 46,
             "probabilidad_lluvia": 0,
             "precipitacion_mm": 0.0,
@@ -119,8 +119,8 @@
         },
         {
             "hora": "15:00",
-            "temperatura": 11.8,
-            "sensacion_termica": 7.2,
+            "temperatura": 12.0,
+            "sensacion_termica": 7.3,
             "humedad": 45,
             "probabilidad_lluvia": 0,
             "precipitacion_mm": 0.0,
@@ -141,8 +141,8 @@
         },
         {
             "hora": "16:00",
-            "temperatura": 11.3,
-            "sensacion_termica": 7.0,
+            "temperatura": 11.2,
+            "sensacion_termica": 6.8,
             "humedad": 47,
             "probabilidad_lluvia": 0,
             "precipitacion_mm": 0.0,
@@ -163,7 +163,7 @@
         },
         {
             "hora": "17:00",
-            "temperatura": 10.6,
+            "temperatura": 10.5,
             "sensacion_termica": 6.5,
             "humedad": 49,
             "probabilidad_lluvia": 0,
