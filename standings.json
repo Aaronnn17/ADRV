@@ -24,14 +24,14 @@
             "teamName": "Real Madrid CF",
             "shortName": "Real Madrid",
             "crest": "https://crests.football-data.org/86.png",
-            "playedGames": 17,
-            "won": 13,
+            "playedGames": 18,
+            "won": 14,
             "draw": 1,
             "lost": 3,
-            "points": 40,
-            "goalsFor": 44,
+            "points": 43,
+            "goalsFor": 47,
             "goalsAgainst": 14,
-            "goalDifference": 30
+            "goalDifference": 33
         },
         {
             "position": 3,
@@ -178,14 +178,14 @@
             "teamName": "RC Deportivo La Coruña",
             "shortName": "Deportivo",
             "crest": "https://crests.football-data.org/560.png",
-            "playedGames": 16,
+            "playedGames": 17,
             "won": 4,
             "draw": 7,
-            "lost": 5,
+            "lost": 6,
             "points": 19,
             "goalsFor": 20,
-            "goalsAgainst": 24,
-            "goalDifference": -4
+            "goalsAgainst": 27,
+            "goalDifference": -7
         },
         {
             "position": 14,
