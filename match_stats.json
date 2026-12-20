@@ -1,11 +1,19 @@
 {
     "match_center_url": "https://www.rayovallecano.es/partidos/temporada-2026-2027-laliga-ea-sports-17-rayo-vallecano-vs-malaga-cf-3088",
     "cara_a_cara": {
-        "victorias_local": "0",
+        "victorias_local": "1",
         "empates": "0",
         "victorias_visitante": "0"
     },
-    "enfrentamientos_recientes": [],
+    "enfrentamientos_recientes": [
+        {
+            "fecha": "20 dic 2026",
+            "local": "Rayo Vallecano",
+            "resultado": "3 - 2",
+            "visitante": "Málaga CF",
+            "competicion": "LALIGA EA SPORTS"
+        }
+    ],
     "racha_ultimos_partidos": {
         "local": [
             {
