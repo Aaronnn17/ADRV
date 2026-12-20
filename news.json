@@ -1,7 +1,21 @@
 {
-    "updatedAt": "2026-12-20T21:20:01.355559",
+    "updatedAt": "2026-12-20T21:30:50.852743",
     "totalNews": 60,
     "news": [
+        {
+            "id": "1496085e-8cc7-4257-a8a9-5cf90ae1c8fc",
+            "title": "Rayo Vallecano 3 - Málaga CF 2",
+            "link": "https://www.rayovallecano.es/noticias/rayo-vallecano-3-malaga-cf-2",
+            "published": "Sun, 20 Dec 2026 21:20:26 +0000",
+            "summary": "Victoria para cerrar el año en Vallecas y sumar 21 puntos en la tabla.",
+            "content": "<p style=\"text-align: justify;\">Victoria del Rayo Vallecano por 3-2 ante el Málaga en partido de la jornada 17 de LALIGA EA SPORTS disputado en Vallecas. Antes del inicio, se guardó un minuto de silencio por el fallecimiento de Isabel Varo Campos, madre de nuestro compañero Antonio Ríos.</p>\n<p style=\"text-align: justify;\">Importantísimo triunfo en un encuentro que comenzaría con un gol de Niño en el minuto 3. El equipo de Beñat San José reaccionó pronto al tanto encajado generando ocasiones claras en los siguientes minutos por mediación de Jorge de Frutos y Sergio Camello.</p>\n<p style=\"text-align: justify;\">En el minuto 23 Unai López cogía por sorpresa a Herrero que no conseguía evitar el tanto del empate.</p>\n<p style=\"text-align: justify;\">Hasta el descanso, el Rayo buscaría el segundo tanto pero no sería hasta el arranque de la segunda parte cuando llegaría. Y lo haría pronto. En el minuto 51, Pedrosa firmaba la remontada tras una gran jugada de Camello.</p>\n<p style=\"text-align: justify;\">Dos minutos más tarde llegaría el tercero. Isi habilitaba al 19 rayista que no perdonaba en el área pequeña.</p>\n<p style=\"text-align: justify;\">El Rayo seguiría buscando una renta aún más amplia y sería el propio De Frutos el que estaría muy cerca de su doblete. Audero aparecería con brillantez en una clara ocasión visitante, hasta que en el minuto 82 Niño recortaba distancias (3-2, min.82).</p>\n<p style=\"text-align: justify;\">Al final, tras cinco minutos de añadido llegaría el pitido final.</p>",
+            "categories": [
+                "primer equipo",
+                "Crónica"
+            ],
+            "image": "https://statics-maker.llt-services.com/ray/images/2026/12/20/original/130a1adb-6765-451e-874f-890057f94235-307.jpg",
+            "fuente": "Oficial"
+        },
         {
             "id": "https://unionrayo.es/de-frutos-tras-el-rayo-3-2-malaga-cuando-te-pones-3-1-en-casa-tenemos-que-dar-un-paso-hacia-adelante-todos/",
             "title": "De Frutos, tras el Rayo 3-2 Málaga: «Cuando te pones 3-1 en casa, tenemos que dar un paso hacia adelante todos»",
@@ -619,17 +633,6 @@
             "content": "<p style=\"text-align: justify;\"><strong>Andrei Ratiu, Jorge de Frutos y Giorgi Tsitaishvili </strong>han finalizado los partidos internacionales con sus respectivas selecciones nacionales.</p>\n<p style=\"text-align: justify;\"><strong>Andrei Ratiu</strong> convocado por la selección de<strong> Rumanía </strong>para dos partidos de la UEFA NATIONS LEAGUE.</p>\n<ul>\n<li style=\"text-align: justify;\">Rumanía 2 - Polonia 1. Andrei disputó 81 minutos.</li>\n<li style=\"text-align: justify;\">Bosnia-Herzegovina 2 - Rumanía 1. Andrei jugó 64 minutos.</li>\n</ul>\n<p style=\"text-align: justify;\"><strong>Jorge de Frutos </strong>convocado por la selección de<strong> España </strong>para dos partidos de la UEFA NATIONS LEAGUE.</p>\n<ul>\n<li style=\"text-align: justify;\">República Checa 0 - España 2: Jorge entró al campo en el minuto 81.</li>\n<li style=\"text-align: justify;\">España 2 - Inglaterra 3.</li>\n</ul>\n<p style=\"text-align: justify;\"><strong>Giorgi Tsitaishvili </strong>convocado con la selección de<strong> Georgia </strong>para dos partidos de la UEFA NATIONS LEAGUE.</p>\n<ul>\n<li style=\"text-align: justify;\">Georgia 0 - Hungría 2. Giorgi jugó 63 minutos. </li>\n<li style=\"text-align: justify;\">Ucrania 1 - Georgia 0. </li>\n</ul>\n<p style=\"text-align: justify;\"> </p>",
             "categories": [],
             "image": "https://statics-maker.llt-services.com/ray/images/2026/11/10/original/bbae602f-cc31-48ad-91e7-c5c39b44934a-168.jpg",
-            "fuente": "Oficial"
-        },
-        {
-            "id": "76733bf7-783b-4bdf-96df-ddccd0588d35",
-            "title": "Información de las entradas para el Real Betis Balompié - Rayo Vallecano",
-            "link": "https://www.rayovallecano.es/noticias/informacion-de-las-entradas-para-el-real-betis-balompie-rayo-vallecano-2026",
-            "published": "Mon, 16 Nov 2026 20:03:30 +0000",
-            "summary": "",
-            "content": "<p style=\"text-align: justify;\">El <strong>Rayo Vallecano</strong> informa que las entradas para el partido ante el Real Betis Balompié, del sábado 28 de noviembre en el <strong>Estadio La Cartuja de Sevilla</strong>, se podrán adquirir<strong> </strong>en la taquilla central del Estadio de Vallecas<strong> </strong>el<strong> </strong>martes 17 de noviembre en horario de 11:00 a 20:00 horas.</p>\n<p style=\"text-align: justify;\">El precio de cada entrada será de<strong> 41,50 €. </strong>Deberá presentarse DNI en el momento de la compra.</p>",
-            "categories": [],
-            "image": "https://statics-maker.llt-services.com/ray/images/2026/11/16/original/966a7bae-2426-4ce9-875f-e306ee3b0640-539.jpg",
             "fuente": "Oficial"
         },
         {
