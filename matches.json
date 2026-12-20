@@ -267,7 +267,7 @@
             "homeScore": 1,
             "awayScore": 1,
             "status": "UPCOMING",
-            "statusApi": "IN_PLAY",
+            "statusApi": "PAUSED",
             "dateText": "2026-12-20T13:00:00Z",
             "competition": "Primera Division",
             "round": "Jornada 17",
