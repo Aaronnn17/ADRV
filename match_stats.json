@@ -121,14 +121,14 @@
     "estadisticas_temporada": [
         {
             "estadistica": "Posesión",
-            "local": "50%",
+            "local": "49%",
             "visitante": "56%"
         },
         {
             "estadistica": "Goles",
-            "media_local": "1.1",
-            "local": "18",
-            "visitante": "37",
+            "media_local": "1.2",
+            "local": "21",
+            "visitante": "39",
             "media_visitante": "2.2"
         },
         {
@@ -140,60 +140,60 @@
         },
         {
             "estadistica": "Disparos",
-            "media_local": "11.6",
-            "local": "186",
-            "visitante": "200",
+            "media_local": "11.9",
+            "local": "202",
+            "visitante": "212",
             "media_visitante": "11.8"
         },
         {
             "estadistica": "Disparos a puerta",
-            "media_local": "4.8",
-            "local": "77",
-            "visitante": "99",
+            "media_local": "5",
+            "local": "85",
+            "visitante": "105",
             "media_visitante": "5.8"
         },
         {
             "estadistica": "Precisión de disparo",
-            "local": "41%",
+            "local": "42%",
             "visitante": "49%"
         },
         {
             "estadistica": "Pases totales",
-            "media_local": "422.3",
-            "local": "6,756",
-            "visitante": "9,886",
-            "media_visitante": "581.5"
+            "media_local": "419.6",
+            "local": "7,134",
+            "visitante": "10,473",
+            "media_visitante": "581.8"
         },
         {
             "estadistica": "Precisión en los pases",
-            "local": "83%",
+            "local": "82%",
             "visitante": "87%"
         },
         {
             "estadistica": "Córners",
-            "media_local": "5.4",
-            "local": "86",
-            "visitante": "93",
-            "media_visitante": "5.5"
+            "media_local": "5.8",
+            "local": "98",
+            "visitante": "101",
+            "media_visitante": "5.6"
         },
         {
             "estadistica": "Faltas",
-            "media_local": "12.1",
-            "local": "194",
-            "visitante": "182",
-            "media_visitante": "10.7"
+            "media_local": "11.8",
+            "local": "201",
+            "visitante": "200",
+            "media_visitante": "11.1"
         },
         {
             "estadistica": "Fuera de juego",
-            "media_local": "1.8",
-            "local": "29",
+            "media_local": "2",
+            "local": "34",
             "visitante": "40",
-            "media_visitante": "2.4"
+            "media_visitante": "2.2"
         },
         {
             "estadistica": "Tarjetas amarillas",
-            "local": "35",
-            "visitante": "37"
+            "local": "38",
+            "visitante": "40"
         },
         {
             "estadistica": "Tarjetas rojas",
