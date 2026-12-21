@@ -1,7 +1,18 @@
 {
-    "updatedAt": "2026-12-21T21:01:03.500509",
+    "updatedAt": "2026-12-21T21:30:47.375708",
     "totalNews": 60,
     "news": [
+        {
+            "id": "eb2dfc7f-87da-4ba9-8dc8-7041c066e522",
+            "title": "Celebrado el VII Trofeo Villa de Vallecas Femenino",
+            "link": "https://www.rayovallecano.es/noticias/celebrado-el-vii-trofeo-villa-de-vallecas-femenino",
+            "published": "Mon, 21 Dec 2026 21:06:16 +0000",
+            "summary": "El Real Madrid se proclamó campeón del triangular disputado junto con Rayo Vallecano y Atlético de Madrid.",
+            "content": "<p style=\"text-align: justify;\">El Estadio de Vallecas acogía en la tarde del lunes 21 de diciembre el VIII Trofeo de Fútbol Femenino Villa de Vallecas.</p>\n<p style=\"text-align: justify;\">Los equipos femeninos de Fundaicón Rayo Vallecano, Real Madrid yl Atlético de Madrid se enfrentaron en formato triangular.</p>\n<p style=\"text-align: justify;\">En el primer encuentro de la tarde, el Real Madrid ha vencido al Fundación Rayo Vallecano por 1-4. A continuación, el conjunto blanco se ha medido al Atlético de Madrid y se ha impuesto por 1-0, lo que le ha dado su segunda victoria del día. Con estos dos resultados, el Real Madrid se proclamó campeón del torneo.</p>\n<p style=\"text-align: justify;\">En el último encuentro, el Fundación Rayo Vallecano se ha llevado la victoria por 2-1 contra el Atlético de Madrid, por lo que quedó en segunda posición.</p>\n<p style=\"text-align: justify;\">La Fundación Rayo Vallecano organiza cada año el Trofeo Villa de Vallecas junto a la Junta Municipal del Distrito de Villa de Vallecas con el objetivo de dar visibilidad al fútbol femenino y fomentar la práctica deportiva y la igualdad. El Club agradece al Real Madrid y al Atlético de Madrid su participación  y a todo el público su asistencia al estadio.</p>",
+            "categories": [],
+            "image": "https://statics-maker.llt-services.com/ray/images/2026/12/21/original/b2652e7e-a288-4d18-b101-eca59a42f56d-123.jpeg",
+            "fuente": "Oficial"
+        },
         {
             "id": "c3555580-4786-428f-b6e8-3f13c8183d12",
             "title": "Celebrado el partido benéfico y solidario a favor de Ayúdales divirtiéndote",
@@ -663,20 +674,6 @@
                 "Crónica"
             ],
             "image": "https://statics-maker.llt-services.com/ray/images/2026/11/22/original/8ef03c7e-a978-47e3-8d64-58886a5f4d0a-345.jpg",
-            "fuente": "Oficial"
-        },
-        {
-            "id": "ee0ff08a-46eb-4941-9182-c36e8f78c5ad",
-            "title": "Comunicado oficial",
-            "link": "https://www.rayovallecano.es/noticias/comunicado-oficial-20-noviembre-2026",
-            "published": "Fri, 20 Nov 2026 19:11:03 +0000",
-            "summary": "",
-            "content": "<p style=\"text-align: justify;\">En el marco del compromiso con las reuniones con representantes de la afición, el Rayo Vallecano de Madrid, S.A.D. informa de que está trabajando para avanzar en los asuntos tratados.</p>\n<p style=\"text-align: justify;\">Entre las actuaciones previstas figura la elaboración de un nuevo reglamento para la inscripción de peñas en el Club. El Club también está desarrollando una plataforma para gestionar las devoluciones a los abonados que no pudieron asistir a los partidos disputados esta temporada en el Estadio Ontime Butarque.</p>\n<p style=\"text-align: justify;\">Confiamos en poder poner en marcha la plataforma lo antes posible, con el firme objetivo de efectuar los abonos a finales de 2026.</p>",
-            "categories": [
-                "club",
-                "afición"
-            ],
-            "image": "https://statics-maker.llt-services.com/ray/images/2023/06/09/optimized/3c0ea6c4-1260-4d16-9fc4-06053d190d83-404.jpg",
             "fuente": "Oficial"
         },
         {
