@@ -1,7 +1,21 @@
 {
-    "updatedAt": "2026-12-23T08:30:55.837010",
+    "updatedAt": "2026-12-23T09:00:56.899625",
     "totalNews": 60,
     "news": [
+        {
+            "id": "0c51b5d3-2943-48e6-aecb-6eb07760cf11",
+            "title": "Información de entradas para el Rayo Vallecano-Atlético de Madrid",
+            "link": "https://www.rayovallecano.es/noticias/informacion-de-entradas-para-el-rayo-vallecano-atletico-de-madrid-2026",
+            "published": "Wed, 23 Dec 2026 08:07:29 +0000",
+            "summary": "Sábado 2 de enero de 2026 a las 14:00 horas",
+            "content": "",
+            "categories": [
+                "afición",
+                "entradas"
+            ],
+            "image": "https://statics-maker.llt-services.com/ray/images/2025/08/29/original/d9d97791-8413-44ae-9474-a8fc7fee9392-110.jpg",
+            "fuente": "Oficial"
+        },
         {
             "id": "https://unionrayo.es/?p=404902",
             "title": "Raúl de Tomás se aparta del mundo del toro y vende su ganadería",
@@ -661,19 +675,6 @@
             "content": "<div>Rueda de prensa de Beñat San José tras el Rayo Vallecano 0 - Valencia CF 1.</div>\n<div class=\"MuiInputAdornment-root MuiInputAdornment-positionStart MuiInputAdornment-filled MuiInputAdornment-sizeSmall css-es1obo\"> </div>",
             "categories": [],
             "image": "https://statics-maker.llt-services.com/ray/images/2026/11/22/original/94e3adc2-f56b-40cd-a758-2dc491d8050f-793.jpg",
-            "fuente": "Oficial"
-        },
-        {
-            "id": "2c85e9d9-a35f-43e8-8e86-bbc4e122efda",
-            "title": "Rayo Vallecano 0 - Valencia CF 1",
-            "link": "https://www.rayovallecano.es/noticias/rayo-vallecano-0-valencia-cf-1-2026",
-            "published": "Sun, 22 Nov 2026 00:19:03 +0000",
-            "summary": "",
-            "content": "<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Derrota del Rayo Vallecano por 0-1 ante el Valencia CF en partido de la jornada 13 de LALIGA EA SPORTS que se disputó en Vallecas.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Antes del encuentro se guardó un respetuoso minuto de silencio en memoria de Antonio Sabugueiro, fundador de la San Silvestre Vallecana, y del padre de Arnaut Danjuma, jugador del Valencia CF.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">En el primer tiempo las mejores ocasiones serían del Rayo. Isi y Lejeune serían los primeros en buscar la meta defendida por Dimitrievski. Superada la media hora de juego sería Jorge de Frutos el que estaría muy cerca de abrir el marcador. En una de las más claras Stole le sacaría a Jorge un gran remate con la zurda.</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">Por su parte, el Valencia aprovecharía al máximo sus llegadas a la meta de Audero. En el minuto 40, Copete marcaba de cabeza en una jugada de estrategia visitante. </span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\">En la segunda mitad se mantendrían los parámetros. Más llegadas del Rayo y ocasiones muy claras para Lejeune -en un libre directo- y Unai López en un disparo que se estrellaría con la cruceta.  El equipo de Beñat San José lo buscaría hasta el final, con un remate de Alemão, pero el gol finalmente no llegó.</span></p>",
-            "categories": [
-                "Crónica"
-            ],
-            "image": "https://statics-maker.llt-services.com/ray/images/2026/11/22/original/8ef03c7e-a978-47e3-8d64-58886a5f4d0a-345.jpg",
             "fuente": "Oficial"
         },
         {
