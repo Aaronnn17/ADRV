@@ -126,31 +126,31 @@
         },
         {
             "estadistica": "Goles",
-            "media_local": "1.2",
+            "media_local": "1,2",
             "local": "21",
             "visitante": "39",
-            "media_visitante": "2.2"
+            "media_visitante": "2,2"
         },
         {
             "estadistica": "Goles de penalti",
             "media_local": "0",
             "local": "0",
             "visitante": "5",
-            "media_visitante": "0.3"
+            "media_visitante": "0,3"
         },
         {
             "estadistica": "Disparos",
-            "media_local": "11.9",
+            "media_local": "11,9",
             "local": "202",
             "visitante": "212",
-            "media_visitante": "11.8"
+            "media_visitante": "11,8"
         },
         {
             "estadistica": "Disparos a puerta",
             "media_local": "5",
             "local": "85",
             "visitante": "105",
-            "media_visitante": "5.8"
+            "media_visitante": "5,8"
         },
         {
             "estadistica": "Precisión de disparo",
@@ -159,10 +159,10 @@
         },
         {
             "estadistica": "Pases totales",
-            "media_local": "419.6",
-            "local": "7,134",
-            "visitante": "10,473",
-            "media_visitante": "581.8"
+            "media_local": "419,6",
+            "local": "7134",
+            "visitante": "10.473",
+            "media_visitante": "581,8"
         },
         {
             "estadistica": "Precisión en los pases",
@@ -171,24 +171,24 @@
         },
         {
             "estadistica": "Córners",
-            "media_local": "5.8",
+            "media_local": "5,8",
             "local": "98",
             "visitante": "101",
-            "media_visitante": "5.6"
+            "media_visitante": "5,6"
         },
         {
             "estadistica": "Faltas",
-            "media_local": "11.8",
+            "media_local": "11,8",
             "local": "201",
             "visitante": "200",
-            "media_visitante": "11.1"
+            "media_visitante": "11,1"
         },
         {
             "estadistica": "Fuera de juego",
             "media_local": "2",
             "local": "34",
             "visitante": "40",
-            "media_visitante": "2.2"
+            "media_visitante": "2,2"
         },
         {
             "estadistica": "Tarjetas amarillas",
