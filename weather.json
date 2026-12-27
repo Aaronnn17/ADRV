@@ -1,5 +1,5 @@
 {
-    "actualizado_en": "2026-12-27T08:31:44.794201+01:00",
+    "actualizado_en": "2026-12-27T08:46:10.953809+01:00",
     "disponible": true,
     "partido": {
         "id": "match_564807",
@@ -28,11 +28,11 @@
         "direccion_viento_grados": 233,
         "direccion_viento": "SO",
         "indice_uv": 1.9,
-        "visibilidad_km": 3.6,
+        "visibilidad_km": 4.4,
         "es_dia": true,
-        "codigo_wmo": 2,
-        "descripcion": "Parcialmente nublado",
-        "icono": "partly_cloudy"
+        "codigo_wmo": 3,
+        "descripcion": "Nublado",
+        "icono": "cloudy"
     },
     "resumen_dia": {
         "temp_max": 9.5,
@@ -41,14 +41,14 @@
         "sensacion_min": -0.5,
         "prob_lluvia_max": 15,
         "precipitacion_total_mm": 0.03,
-        "viento_max_kmh": 15.3,
-        "rachas_max_kmh": 37.0,
+        "viento_max_kmh": 14.5,
+        "rachas_max_kmh": 36.8,
         "uv_max": 2.0,
         "amanecer": "08:37",
         "atardecer": "17:59",
-        "codigo_wmo": 3,
-        "descripcion": "Nublado",
-        "icono": "cloudy"
+        "codigo_wmo": 61,
+        "descripcion": "Lluvia débil",
+        "icono": "rain"
     },
     "evolucion_horaria": [
         {
@@ -66,7 +66,7 @@
             "direccion_viento_grados": 231,
             "direccion_viento": "SO",
             "indice_uv": 1.8,
-            "visibilidad_km": 2.7,
+            "visibilidad_km": 3.8,
             "es_dia": true,
             "codigo_wmo": 3,
             "descripcion": "Nublado",
@@ -88,7 +88,7 @@
             "direccion_viento_grados": 230,
             "direccion_viento": "SO",
             "indice_uv": 2.0,
-            "visibilidad_km": 3.2,
+            "visibilidad_km": 4.5,
             "es_dia": true,
             "codigo_wmo": 3,
             "descripcion": "Nublado",
@@ -110,11 +110,11 @@
             "direccion_viento_grados": 233,
             "direccion_viento": "SO",
             "indice_uv": 1.9,
-            "visibilidad_km": 3.6,
+            "visibilidad_km": 4.4,
             "es_dia": true,
-            "codigo_wmo": 2,
-            "descripcion": "Parcialmente nublado",
-            "icono": "partly_cloudy",
+            "codigo_wmo": 3,
+            "descripcion": "Nublado",
+            "icono": "cloudy",
             "etiqueta": "Inicio"
         },
         {
@@ -132,11 +132,11 @@
             "direccion_viento_grados": 236,
             "direccion_viento": "SO",
             "indice_uv": 1.6,
-            "visibilidad_km": 3.9,
+            "visibilidad_km": 4.3,
             "es_dia": true,
-            "codigo_wmo": 2,
-            "descripcion": "Parcialmente nublado",
-            "icono": "partly_cloudy",
+            "codigo_wmo": 3,
+            "descripcion": "Nublado",
+            "icono": "cloudy",
             "etiqueta": "2ª Parte"
         },
         {
@@ -154,11 +154,11 @@
             "direccion_viento_grados": 238,
             "direccion_viento": "SO",
             "indice_uv": 1.3,
-            "visibilidad_km": 4.3,
+            "visibilidad_km": 4.2,
             "es_dia": true,
-            "codigo_wmo": 2,
-            "descripcion": "Parcialmente nublado",
-            "icono": "partly_cloudy",
+            "codigo_wmo": 3,
+            "descripcion": "Nublado",
+            "icono": "cloudy",
             "etiqueta": "Final"
         },
         {
@@ -176,7 +176,7 @@
             "direccion_viento_grados": 238,
             "direccion_viento": "SO",
             "indice_uv": 0.8,
-            "visibilidad_km": 4.6,
+            "visibilidad_km": 4.1,
             "es_dia": true,
             "codigo_wmo": 3,
             "descripcion": "Nublado",
