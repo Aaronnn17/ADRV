@@ -1,5 +1,5 @@
 {
-    "actualizado_en": "2026-12-29T04:31:15.848585+01:00",
+    "actualizado_en": "2026-12-29T05:01:21.881942+01:00",
     "disponible": true,
     "partido": {
         "id": "match_564807",
@@ -39,7 +39,7 @@
         "temp_min": 4.1,
         "sensacion_max": 7.3,
         "sensacion_min": 1.8,
-        "prob_lluvia_max": 27,
+        "prob_lluvia_max": 25,
         "precipitacion_total_mm": 0.8,
         "viento_max_kmh": 24.4,
         "rachas_max_kmh": 64.8,
