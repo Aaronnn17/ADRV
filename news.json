@@ -1,7 +1,21 @@
 {
-    "updatedAt": "2026-12-31T18:30:46.620256",
+    "updatedAt": "2026-12-31T19:01:19.308588",
     "totalNews": 60,
     "news": [
+        {
+            "id": "46870a4f-a20d-4379-84f3-1c166dfd5509",
+            "title": "Beñat San José: Es muy importante empezar el año con una muy buena versión nuestra",
+            "link": "https://www.rayovallecano.es/noticias/benat-san-jose-es-muy-importante-empezar-el-ano-con-una-muy-buena-version-nuestra",
+            "published": "Thu, 31 Dec 2026 18:09:22 +0000",
+            "summary": "Rueda de prensa de Beñat San José analizando el Rayo Vallecano - Atlético de Madrid.",
+            "content": "<p style=\"text-align: justify;\">Valoraciones de Beñat San José en rueda de prensa analizando el Rayo Vallecano - Atlético de Madrid del próximo sábado en Vallecas.</p>",
+            "categories": [
+                "primer equipo",
+                "Ruedas de prensa"
+            ],
+            "image": "https://statics-maker.llt-services.com/ray/images/2026/12/31/original/774b0c6d-c25f-4999-91c5-db48fd61bb67-223.jpg",
+            "fuente": "Oficial"
+        },
         {
             "id": "https://unionrayo.es/paco-diez-confirma-que-la-federacion-madrilena-esta-dispuesta-a-asumir-la-gestion-del-estadio-de-vallecas/",
             "title": "Paco Díez confirma que la Federación Madrileña está dispuesta a asumir la gestión del Estadio de Vallecas",
@@ -728,17 +742,6 @@
             ],
             "image": "https://bukaneros.org/wp-content/uploads/2026/11/8-12.jpg",
             "fuente": "Bukaneros"
-        },
-        {
-            "id": "9decef77-29ab-47de-8e10-7d5e0af3abea",
-            "title": "Beñat San José: Tuvimos las ocasiones, pero no entraron",
-            "link": "https://www.rayovallecano.es/noticias/benat-san-jose-tuvimos-las-ocasiones-pero-no-entraron",
-            "published": "Sun, 22 Nov 2026 00:32:24 +0000",
-            "summary": "",
-            "content": "<div>Rueda de prensa de Beñat San José tras el Rayo Vallecano 0 - Valencia CF 1.</div>\n<div class=\"MuiInputAdornment-root MuiInputAdornment-positionStart MuiInputAdornment-filled MuiInputAdornment-sizeSmall css-es1obo\"> </div>",
-            "categories": [],
-            "image": "https://statics-maker.llt-services.com/ray/images/2026/11/22/original/94e3adc2-f56b-40cd-a758-2dc491d8050f-793.jpg",
-            "fuente": "Oficial"
         },
         {
             "id": "https://bukaneros.org/?p=22534",
