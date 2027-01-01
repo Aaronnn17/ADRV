@@ -1,5 +1,5 @@
 {
-    "actualizado_en": "2027-01-01T07:01:15.247089+01:00",
+    "actualizado_en": "2027-01-01T07:31:08.889138+01:00",
     "disponible": true,
     "partido": {
         "id": "match_564807",
@@ -36,9 +36,9 @@
     },
     "resumen_dia": {
         "temp_max": 11.1,
-        "temp_min": 5.8,
+        "temp_min": 6.1,
         "sensacion_max": 8.1,
-        "sensacion_min": 2.9,
+        "sensacion_min": 3.2,
         "prob_lluvia_max": 23,
         "precipitacion_total_mm": 0.8,
         "viento_max_kmh": 22.5,
