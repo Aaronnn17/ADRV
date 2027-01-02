@@ -47,9 +47,9 @@
             {
                 "fecha": "2/1/27",
                 "local": "RAY",
-                "resultado": "0 - 1",
+                "resultado": "1 - 1",
                 "visitante": "ATM",
-                "estado": "D"
+                "estado": "E"
             },
             {
                 "fecha": "20/12/26",
@@ -84,9 +84,9 @@
             {
                 "fecha": "2/1/27",
                 "local": "RAY",
-                "resultado": "0 - 1",
+                "resultado": "1 - 1",
                 "visitante": "ATM",
-                "estado": "V"
+                "estado": "E"
             },
             {
                 "fecha": "20/12/26",
