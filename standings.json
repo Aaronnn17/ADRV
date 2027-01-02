@@ -38,14 +38,14 @@
             "teamName": "Club Atlético de Madrid",
             "shortName": "Atleti",
             "crest": "https://crests.football-data.org/78.png",
-            "playedGames": 18,
-            "won": 12,
+            "playedGames": 19,
+            "won": 13,
             "draw": 2,
             "lost": 4,
-            "points": 38,
-            "goalsFor": 39,
-            "goalsAgainst": 22,
-            "goalDifference": 17
+            "points": 41,
+            "goalsFor": 41,
+            "goalsAgainst": 23,
+            "goalDifference": 18
         },
         {
             "position": 4,
@@ -150,14 +150,14 @@
             "teamName": "Rayo Vallecano de Madrid",
             "shortName": "Rayo Vallecano",
             "crest": "https://crests.football-data.org/87.png",
-            "playedGames": 17,
+            "playedGames": 18,
             "won": 6,
             "draw": 3,
-            "lost": 8,
+            "lost": 9,
             "points": 21,
-            "goalsFor": 21,
-            "goalsAgainst": 32,
-            "goalDifference": -11
+            "goalsFor": 22,
+            "goalsAgainst": 34,
+            "goalDifference": -12
         },
         {
             "position": 12,
