@@ -108,13 +108,13 @@
             "teamName": "Real Sociedad de Fútbol",
             "shortName": "Real Sociedad",
             "crest": "https://crests.football-data.org/92.png",
-            "playedGames": 18,
+            "playedGames": 19,
             "won": 8,
-            "draw": 1,
+            "draw": 2,
             "lost": 9,
-            "points": 25,
-            "goalsFor": 28,
-            "goalsAgainst": 37,
+            "points": 26,
+            "goalsFor": 29,
+            "goalsAgainst": 38,
             "goalDifference": -9
         },
         {
@@ -175,6 +175,20 @@
         },
         {
             "position": 13,
+            "teamName": "CA Osasuna",
+            "shortName": "Osasuna",
+            "crest": "https://crests.football-data.org/79.png",
+            "playedGames": 18,
+            "won": 5,
+            "draw": 5,
+            "lost": 8,
+            "points": 20,
+            "goalsFor": 18,
+            "goalsAgainst": 33,
+            "goalDifference": -15
+        },
+        {
+            "position": 14,
             "teamName": "RC Deportivo La Coruña",
             "shortName": "Deportivo",
             "crest": "https://crests.football-data.org/560.png",
@@ -186,20 +200,6 @@
             "goalsFor": 20,
             "goalsAgainst": 27,
             "goalDifference": -7
-        },
-        {
-            "position": 14,
-            "teamName": "CA Osasuna",
-            "shortName": "Osasuna",
-            "crest": "https://crests.football-data.org/79.png",
-            "playedGames": 17,
-            "won": 5,
-            "draw": 4,
-            "lost": 8,
-            "points": 19,
-            "goalsFor": 17,
-            "goalsAgainst": 32,
-            "goalDifference": -15
         },
         {
             "position": 15,
