@@ -90,28 +90,28 @@
         },
         {
             "estadistica": "Goles",
-            "media_local": "1.2",
+            "media_local": "1,2",
             "local": "20",
             "visitante": "21",
-            "media_visitante": "1.2"
+            "media_visitante": "1,2"
         },
         {
             "estadistica": "Goles de penalti",
-            "media_local": "0.1",
+            "media_local": "0,1",
             "local": "1",
             "visitante": "0",
             "media_visitante": "0"
         },
         {
             "estadistica": "Disparos",
-            "media_local": "8.6",
+            "media_local": "8,6",
             "local": "146",
             "visitante": "202",
-            "media_visitante": "11.9"
+            "media_visitante": "11,9"
         },
         {
             "estadistica": "Disparos a puerta",
-            "media_local": "4.2",
+            "media_local": "4,2",
             "local": "72",
             "visitante": "85",
             "media_visitante": "5"
@@ -123,10 +123,10 @@
         },
         {
             "estadistica": "Pases totales",
-            "media_local": "416.9",
-            "local": "7,087",
-            "visitante": "7,134",
-            "media_visitante": "419.6"
+            "media_local": "416,9",
+            "local": "7087",
+            "visitante": "7134",
+            "media_visitante": "419,6"
         },
         {
             "estadistica": "Precisión en los pases",
@@ -135,21 +135,21 @@
         },
         {
             "estadistica": "Córners",
-            "media_local": "5.1",
+            "media_local": "5,1",
             "local": "87",
             "visitante": "98",
-            "media_visitante": "5.8"
+            "media_visitante": "5,8"
         },
         {
             "estadistica": "Faltas",
-            "media_local": "11.9",
+            "media_local": "11,9",
             "local": "203",
             "visitante": "201",
-            "media_visitante": "11.8"
+            "media_visitante": "11,8"
         },
         {
             "estadistica": "Fuera de juego",
-            "media_local": "1.2",
+            "media_local": "1,2",
             "local": "21",
             "visitante": "34",
             "media_visitante": "2"
