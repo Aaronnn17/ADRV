@@ -280,17 +280,17 @@
             "id": "match_564807",
             "homeTeam": "Rayo Vallecano de Madrid",
             "awayTeam": "Club Atlético de Madrid",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "UPCOMING",
-            "statusApi": "TIMED",
+            "homeScore": 1,
+            "awayScore": 2,
+            "status": "FINISHED",
+            "statusApi": "FINISHED",
             "dateText": "2027-01-02T13:00:00Z",
             "competition": "Primera Division",
             "round": "Jornada 18",
             "homeLogoUrl": "https://crests.football-data.org/87.png",
             "awayLogoUrl": "https://crests.football-data.org/78.png",
             "venue": "Estadio de Vallecas",
-            "referee": "Por designar"
+            "referee": "Carlos Muñiz Muñoz"
         },
         {
             "id": "match_564812",
