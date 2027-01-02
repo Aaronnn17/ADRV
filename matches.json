@@ -283,7 +283,7 @@
             "homeScore": 1,
             "awayScore": 1,
             "status": "UPCOMING",
-            "statusApi": "PAUSED",
+            "statusApi": "IN_PLAY",
             "dateText": "2027-01-02T13:00:00Z",
             "competition": "Primera Division",
             "round": "Jornada 18",
